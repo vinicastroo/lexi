@@ -1,0 +1,362 @@
+{
+  "topic": "relationships",
+  "decks": [
+    {
+      "key": "relationships-basic",
+      "level": "basic",
+      "name": {
+        "en": "Family, friends and feelings",
+        "pt-BR": "Família, amigos e sentimentos"
+      },
+      "description": {
+        "en": "The words you need to talk about the people you love.",
+        "pt-BR": "As palavras para falar sobre as pessoas que você ama."
+      },
+      "cards": [
+        {
+          "front": "mother",
+          "back": "mãe",
+          "example": "My mother makes pancakes every Sunday morning.",
+          "phonetic": "/ˈmʌðɚ/",
+          "notes": null
+        },
+        {
+          "front": "father",
+          "back": "pai",
+          "example": "My father drives me to school on rainy days.",
+          "phonetic": "/ˈfɑːðɚ/",
+          "notes": null
+        },
+        {
+          "front": "sister",
+          "back": "irmã",
+          "example": "My little sister loves to draw with me.",
+          "phonetic": "/ˈsɪstɚ/",
+          "notes": null
+        },
+        {
+          "front": "brother",
+          "back": "irmão",
+          "example": "My brother and I play soccer in the park.",
+          "phonetic": "/ˈbrʌðɚ/",
+          "notes": null
+        },
+        {
+          "front": "grandmother",
+          "back": "avó",
+          "example": "My grandmother tells the best stories at night.",
+          "phonetic": "/ˈɡrænˌmʌðɚ/",
+          "notes": "Informalmente: grandma, nana ou granny."
+        },
+        {
+          "front": "parents",
+          "back": "pais (mãe e pai)",
+          "example": "My parents are proud of me.",
+          "phonetic": "/ˈpɛrənts/",
+          "notes": "Falso cognato: parents são os pais; parentes em inglês é relatives."
+        },
+        {
+          "front": "family",
+          "back": "família",
+          "example": "Our family eats dinner together every night.",
+          "phonetic": "/ˈfæməli/",
+          "notes": null
+        },
+        {
+          "front": "friend",
+          "back": "amigo; amiga",
+          "example": "She is my best friend and we talk every day.",
+          "phonetic": "/frɛnd/",
+          "notes": null
+        },
+        {
+          "front": "neighbor",
+          "back": "vizinho; vizinha",
+          "example": "Our neighbor brings us cookies on holidays.",
+          "phonetic": "/ˈneɪbɚ/",
+          "notes": "No inglês britânico escreve-se neighbour."
+        },
+        {
+          "front": "happy",
+          "back": "feliz",
+          "example": "I am happy when my friends visit me.",
+          "phonetic": "/ˈhæpi/",
+          "notes": null
+        },
+        {
+          "front": "sad",
+          "back": "triste",
+          "example": "He felt sad when his best friend moved away.",
+          "phonetic": "/sæd/",
+          "notes": null
+        },
+        {
+          "front": "angry",
+          "back": "bravo; com raiva",
+          "example": "Mom was angry because I broke the window.",
+          "phonetic": "/ˈæŋɡri/",
+          "notes": "Com raiva = angry; bravo no sentido de corajoso é brave."
+        },
+        {
+          "front": "miss",
+          "back": "sentir saudade de; perder",
+          "example": "I miss my cousins when they live far away.",
+          "phonetic": "/mɪs/",
+          "notes": "Miss someone = sentir falta/saudade de alguém."
+        },
+        {
+          "front": "hug",
+          "back": "abraçar; abraço",
+          "example": "I give my grandmother a big hug when I see her.",
+          "phonetic": "/hʌɡ/",
+          "notes": null
+        },
+        {
+          "front": "love",
+          "back": "amar; amor",
+          "example": "I love my family very much.",
+          "phonetic": "/lʌv/",
+          "notes": null
+        }
+      ]
+    },
+    {
+      "key": "relationships-intermediate",
+      "level": "intermediate",
+      "name": {
+        "en": "Dates, fights and making up",
+        "pt-BR": "Encontros, brigas e pazes"
+      },
+      "description": {
+        "en": "Phrasal verbs and phrases for dating, conflicts and friendship.",
+        "pt-BR": "Phrasal verbs e expressões para namoro, conflitos e amizade."
+      },
+      "cards": [
+        {
+          "front": "get along",
+          "back": "dar-se bem",
+          "example": "My sister and I get along really well.",
+          "phonetic": "/ɡɛt əˈlɔːŋ/",
+          "notes": "Get along with someone = se dar bem com alguém."
+        },
+        {
+          "front": "break up",
+          "back": "terminar (namoro)",
+          "example": "They decided to break up after two years together.",
+          "phonetic": "/ˈbreɪk ʌp/",
+          "notes": null
+        },
+        {
+          "front": "make up",
+          "back": "fazer as pazes",
+          "example": "We had a fight, but we always make up the next day.",
+          "phonetic": "/ˈmeɪk ʌp/",
+          "notes": "Make up também significa maquiar-se ou inventar uma história."
+        },
+        {
+          "front": "ask out",
+          "back": "convidar para sair",
+          "example": "He wanted to ask her out to dinner.",
+          "phonetic": "/ˈæsk aʊt/",
+          "notes": null
+        },
+        {
+          "front": "go out with",
+          "back": "sair com; namorar",
+          "example": "She has been going out with Tom for six months now.",
+          "phonetic": "/ɡoʊ ˈaʊt wɪð/",
+          "notes": "Go out with alguém costuma significar namorar."
+        },
+        {
+          "front": "fall for",
+          "back": "apaixonar-se por; cair em",
+          "example": "I think he is starting to fall for her.",
+          "phonetic": "/ˈfɔːl fɔːr/",
+          "notes": "Fall for também pode ser cair em uma mentira ou um golpe."
+        },
+        {
+          "front": "hang out",
+          "back": "passar tempo juntos; sair",
+          "example": "My friends and I like to hang out at the mall.",
+          "phonetic": "/ˈhæŋ aʊt/",
+          "notes": null
+        },
+        {
+          "front": "count on",
+          "back": "contar com",
+          "example": "You can count on me when you need help.",
+          "phonetic": "/ˈkaʊnt ɑːn/",
+          "notes": null
+        },
+        {
+          "front": "look up to",
+          "back": "admirar; respeitar",
+          "example": "I look up to my older brother because he is so kind.",
+          "phonetic": "/ˈlʊk ʌp tuː/",
+          "notes": null
+        },
+        {
+          "front": "argue",
+          "back": "discutir; brigar",
+          "example": "My parents never argue in front of the kids.",
+          "phonetic": "/ˈɑːrɡjuː/",
+          "notes": "Argue é discutir com raiva; não é só debater ideias."
+        },
+        {
+          "front": "apologize",
+          "back": "pedir desculpas",
+          "example": "He called her to apologize for being late.",
+          "phonetic": "/əˈpɑːlədʒaɪz/",
+          "notes": null
+        },
+        {
+          "front": "jealous",
+          "back": "ciumento; com inveja",
+          "example": "She felt jealous when he talked to his old girlfriend.",
+          "phonetic": "/ˈdʒɛləs/",
+          "notes": null
+        },
+        {
+          "front": "lonely",
+          "back": "solitário; sozinho",
+          "example": "Moving to a new city made him feel lonely at first.",
+          "phonetic": "/ˈloʊnli/",
+          "notes": "Lonely é sentir-se só; alone só indica estar sem companhia."
+        },
+        {
+          "front": "trust",
+          "back": "confiar em; confiança",
+          "example": "Trust takes time to build, but it can break fast.",
+          "phonetic": "/trʌst/",
+          "notes": null
+        },
+        {
+          "front": "crush",
+          "back": "paixonite; queda por alguém",
+          "example": "I have a crush on a girl in my class.",
+          "phonetic": "/krʌʃ/",
+          "notes": "Have a crush on someone = ter uma queda por alguém."
+        }
+      ]
+    },
+    {
+      "key": "relationships-advanced",
+      "level": "advanced",
+      "name": {
+        "en": "Reading between the lines",
+        "pt-BR": "Lendo nas entrelinhas"
+      },
+      "description": {
+        "en": "Idioms and subtle phrases for deeper, more honest conversations.",
+        "pt-BR": "Expressões idiomáticas e nuances para conversas mais profundas e sinceras."
+      },
+      "cards": [
+        {
+          "front": "on the same page",
+          "back": "de acordo; alinhados",
+          "example": "Before we plan the trip, let's make sure we are on the same page.",
+          "phonetic": "/ɑːn ðə seɪm peɪdʒ/",
+          "notes": "Idiomatic: ter o mesmo entendimento ou estar alinhado."
+        },
+        {
+          "front": "give someone the benefit of the doubt",
+          "back": "dar crédito a alguém na dúvida",
+          "example": "She was late, so I decided to give her the benefit of the doubt.",
+          "phonetic": null,
+          "notes": "Presumir inocência ou boa intenção quando não há certeza."
+        },
+        {
+          "front": "drift apart",
+          "back": "se distanciar aos poucos",
+          "example": "After college, the two friends slowly began to drift apart.",
+          "phonetic": "/drɪft əˈpɑːrt/",
+          "notes": null
+        },
+        {
+          "front": "take someone for granted",
+          "back": "não dar valor a alguém",
+          "example": "Don't take your friends for granted; tell them you appreciate them.",
+          "phonetic": null,
+          "notes": "Não reconhecer o valor de alguém só porque essa pessoa sempre está presente."
+        },
+        {
+          "front": "clear the air",
+          "back": "tirar a limpo; esclarecer o clima",
+          "example": "We had a long talk to clear the air after the argument.",
+          "phonetic": "/klɪr ði ɛr/",
+          "notes": null
+        },
+        {
+          "front": "bury the hatchet",
+          "back": "fazer as pazes; encerrar a briga",
+          "example": "The two sisters finally decided to bury the hatchet.",
+          "phonetic": "/ˈbɛri ðə ˈhætʃɪt/",
+          "notes": "Idiomatic: encerrar uma briga antiga."
+        },
+        {
+          "front": "see eye to eye",
+          "back": "concordar; pensar igual",
+          "example": "My parents and I don't always see eye to eye about curfew.",
+          "phonetic": "/siː aɪ tuː aɪ/",
+          "notes": null
+        },
+        {
+          "front": "patch things up",
+          "back": "consertar a relação; fazer as pazes",
+          "example": "He called her to patch things up after their fight.",
+          "phonetic": "/ˈpætʃ θɪŋz ʌp/",
+          "notes": null
+        },
+        {
+          "front": "walk on eggshells",
+          "back": "pisar em ovos",
+          "example": "I feel like I have to walk on eggshells when he is in a bad mood.",
+          "phonetic": "/ˈwɔːk ɑːn ˈɛɡʃɛlz/",
+          "notes": "Equivale ao português: pisar em ovos."
+        },
+        {
+          "front": "wear your heart on your sleeve",
+          "back": "demonstrar tudo o que sente",
+          "example": "She wears her heart on her sleeve, so you always know how she feels.",
+          "phonetic": null,
+          "notes": "Mostrar os sentimentos abertamente, sem esconder nada."
+        },
+        {
+          "front": "red flag",
+          "back": "sinal de alerta",
+          "example": "Constant jealousy is a red flag in any relationship.",
+          "phonetic": "/ˈrɛd flæɡ/",
+          "notes": null
+        },
+        {
+          "front": "put yourself in someone's shoes",
+          "back": "colocar-se no lugar do outro",
+          "example": "Try to put yourself in her shoes before you judge her.",
+          "phonetic": null,
+          "notes": "Equivale a se colocar no lugar do outro."
+        },
+        {
+          "front": "hold a grudge",
+          "back": "guardar rancor",
+          "example": "He still holds a grudge against his friend after ten years.",
+          "phonetic": "/hoʊld ə ɡrʌdʒ/",
+          "notes": null
+        },
+        {
+          "front": "let someone down",
+          "back": "decepcionar alguém",
+          "example": "I never want to let my best friend down.",
+          "phonetic": "/ˈlɛt daʊn/",
+          "notes": "Decepcionar por não cumprir o que se esperava ou prometeu."
+        },
+        {
+          "front": "lose touch",
+          "back": "perder o contato",
+          "example": "Friends can easily lose touch when one of them moves abroad.",
+          "phonetic": "/luːz tʌtʃ/",
+          "notes": "Normalmente dito lose touch with someone."
+        }
+      ]
+    }
+  ]
+}

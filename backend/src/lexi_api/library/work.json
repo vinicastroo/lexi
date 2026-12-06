@@ -1,0 +1,362 @@
+{
+  "topic": "work",
+  "decks": [
+    {
+      "key": "work-basic",
+      "level": "basic",
+      "name": {
+        "en": "First week at work",
+        "pt-BR": "Primeira semana no trabalho"
+      },
+      "description": {
+        "en": "Everyday office words: meetings, schedules and coworkers.",
+        "pt-BR": "Palavras do escritório: reuniões, horários e colegas."
+      },
+      "cards": [
+        {
+          "front": "meeting",
+          "back": "reunião",
+          "example": "Our team meeting starts at nine tomorrow morning.",
+          "phonetic": "/ˈmiːtɪŋ/",
+          "notes": null
+        },
+        {
+          "front": "schedule",
+          "back": "horário; agenda de trabalho",
+          "example": "Can you send me your work schedule for next week?",
+          "phonetic": "/ˈskedʒuːl/",
+          "notes": "Nos EUA, a pronúncia começa com 'sk' (squé-dju-l). Não confunda com 'agenda', que em inglês é a pauta de uma reunião."
+        },
+        {
+          "front": "coworker",
+          "back": "colega de trabalho",
+          "example": "My coworker always brings coffee for the whole team.",
+          "phonetic": "/ˈkoʊˌwɝːkɚ/",
+          "notes": null
+        },
+        {
+          "front": "boss",
+          "back": "chefe",
+          "example": "My boss is on vacation this week, so I am covering.",
+          "phonetic": "/bɔːs/",
+          "notes": null
+        },
+        {
+          "front": "deadline",
+          "back": "prazo",
+          "example": "The deadline for this report is Friday at five.",
+          "phonetic": "/ˈdedˌlaɪn/",
+          "notes": null
+        },
+        {
+          "front": "salary",
+          "back": "salário",
+          "example": "She got a higher salary after one year at the company.",
+          "phonetic": "/ˈsæləri/",
+          "notes": "'Salary' é o valor fixo mensal ou anual; 'wage' costuma ser pago por hora."
+        },
+        {
+          "front": "office",
+          "back": "escritório",
+          "example": "I usually get to the office at eight thirty.",
+          "phonetic": "/ˈɑːfɪs/",
+          "notes": null
+        },
+        {
+          "front": "task",
+          "back": "tarefa",
+          "example": "Your first task is to answer the customer emails.",
+          "phonetic": "/tæsk/",
+          "notes": null
+        },
+        {
+          "front": "email",
+          "back": "e-mail",
+          "example": "I will send you an email after lunch.",
+          "phonetic": "/ˈiːmeɪl/",
+          "notes": null
+        },
+        {
+          "front": "break",
+          "back": "pausa; intervalo",
+          "example": "We take a short break at ten every morning.",
+          "phonetic": "/breɪk/",
+          "notes": null
+        },
+        {
+          "front": "team",
+          "back": "equipe; time",
+          "example": "Our team has five people and a new manager.",
+          "phonetic": "/tiːm/",
+          "notes": null
+        },
+        {
+          "front": "desk",
+          "back": "mesa de trabalho",
+          "example": "Please leave the documents on my desk before you go home.",
+          "phonetic": "/desk/",
+          "notes": null
+        },
+        {
+          "front": "customer",
+          "back": "cliente",
+          "example": "The customer called to ask about the price.",
+          "phonetic": "/ˈkʌstəmɚ/",
+          "notes": null
+        },
+        {
+          "front": "report",
+          "back": "relatório",
+          "example": "I need to finish this report before the meeting.",
+          "phonetic": "/rɪˈpɔːrt/",
+          "notes": null
+        },
+        {
+          "front": "manager",
+          "back": "gerente; gestor",
+          "example": "The manager wants to talk to you at noon.",
+          "phonetic": "/ˈmænɪdʒɚ/",
+          "notes": null
+        }
+      ]
+    },
+    {
+      "key": "work-intermediate",
+      "level": "intermediate",
+      "name": {
+        "en": "Meetings, emails and interviews",
+        "pt-BR": "Reuniões, e-mails e entrevistas"
+      },
+      "description": {
+        "en": "Phrasal verbs, email phrases and common job interview questions.",
+        "pt-BR": "Phrasal verbs, expressões de e-mail e perguntas comuns de entrevista de emprego."
+      },
+      "cards": [
+        {
+          "front": "follow up",
+          "back": "dar retorno; retomar o contato",
+          "example": "I will follow up with the client on Monday.",
+          "phonetic": "/ˈfɑːloʊ ʌp/",
+          "notes": "Muito usado em e-mails: 'I'm following up on my last message'."
+        },
+        {
+          "front": "set up",
+          "back": "organizar; configurar",
+          "example": "Can you set up a meeting with the design team?",
+          "phonetic": "/set ʌp/",
+          "notes": null
+        },
+        {
+          "front": "roll out",
+          "back": "lançar aos poucos; implementar",
+          "example": "We will roll out the new process next month.",
+          "phonetic": "/roʊl aʊt/",
+          "notes": null
+        },
+        {
+          "front": "walk me through",
+          "back": "me explique passo a passo",
+          "example": "Can you walk me through your last project?",
+          "phonetic": "/wɔːk miː θruː/",
+          "notes": "Pergunta clássica de entrevista: 'Walk me through your résumé'."
+        },
+        {
+          "front": "strengths and weaknesses",
+          "back": "pontos fortes e pontos fracos",
+          "example": "Interviewers often ask about your strengths and weaknesses.",
+          "phonetic": "/ˈstreŋkθs ænd ˈwiːknəsɪz/",
+          "notes": null
+        },
+        {
+          "front": "notice period",
+          "back": "aviso prévio",
+          "example": "My notice period is thirty days at my current company.",
+          "phonetic": "/ˈnoʊtɪs ˈpɪriəd/",
+          "notes": null
+        },
+        {
+          "front": "reach out",
+          "back": "entrar em contato",
+          "example": "Feel free to reach out if you have any questions.",
+          "phonetic": "/riːtʃ aʊt/",
+          "notes": null
+        },
+        {
+          "front": "attach",
+          "back": "anexar",
+          "example": "I have attached the contract to this email.",
+          "phonetic": "/əˈtætʃ/",
+          "notes": "Em e-mails: 'Please find attached...' (segue em anexo)."
+        },
+        {
+          "front": "agenda",
+          "back": "pauta da reunião",
+          "example": "Let us review the agenda before the meeting starts.",
+          "phonetic": "/əˈdʒendə/",
+          "notes": "Falso cognato: 'agenda' em inglês é a pauta, não o caderno de compromissos (que é 'planner' ou 'diary')."
+        },
+        {
+          "front": "meet a deadline",
+          "back": "cumprir um prazo",
+          "example": "It is hard to meet a deadline with such a small team.",
+          "phonetic": "/miːt ə ˈdedlaɪn/",
+          "notes": null
+        },
+        {
+          "front": "get back to",
+          "back": "retornar o contato",
+          "example": "I will get back to you by the end of the day.",
+          "phonetic": "/ɡet bæk tuː/",
+          "notes": null
+        },
+        {
+          "front": "tell me about yourself",
+          "back": "fale um pouco sobre você",
+          "example": "Most interviews start with the question tell me about yourself.",
+          "phonetic": "/tel miː əˈbaʊt jɔːrˈself/",
+          "notes": null
+        },
+        {
+          "front": "salary expectations",
+          "back": "pretensão salarial",
+          "example": "They asked about my salary expectations at the end of the interview.",
+          "phonetic": "/ˈsæləri ˌekspekˈteɪʃənz/",
+          "notes": "Não use 'pretension' (que significa pretensiosidade)."
+        },
+        {
+          "front": "job opening",
+          "back": "vaga de emprego",
+          "example": "There is a job opening in our marketing team.",
+          "phonetic": "/dʒɑːb ˈoʊpənɪŋ/",
+          "notes": null
+        },
+        {
+          "front": "take over",
+          "back": "assumir; assumir o lugar de alguém",
+          "example": "Sarah will take over the project while I am away.",
+          "phonetic": "/teɪk ˈoʊvɚ/",
+          "notes": null
+        }
+      ]
+    },
+    {
+      "key": "work-advanced",
+      "level": "advanced",
+      "name": {
+        "en": "Negotiate, lead, impress",
+        "pt-BR": "Negociar, liderar, impressionar"
+      },
+      "description": {
+        "en": "Idioms and formal phrases for negotiation, leadership and strong interview answers.",
+        "pt-BR": "Expressões idiomáticas e formais para negociação, liderança e boas respostas em entrevistas."
+      },
+      "cards": [
+        {
+          "front": "bring to the table",
+          "back": "contribuir com; oferecer",
+          "example": "I believe I bring strong analytical skills to the table.",
+          "phonetic": "/brɪŋ tə ðə ˈteɪbəl/",
+          "notes": "Idioma de entrevista: 'What do you bring to the table?' (o que você acrescenta à equipe)."
+        },
+        {
+          "front": "touch base",
+          "back": "dar um alô; alinhar rapidamente",
+          "example": "Let us touch base on Thursday to review our progress.",
+          "phonetic": "/tʌtʃ beɪs/",
+          "notes": null
+        },
+        {
+          "front": "on the same page",
+          "back": "alinhados; na mesma sintonia",
+          "example": "Before we start, let us make sure we are on the same page.",
+          "phonetic": "/ɑːn ðə seɪm peɪdʒ/",
+          "notes": null
+        },
+        {
+          "front": "buy-in",
+          "back": "apoio; adesão",
+          "example": "We need buy-in from senior management before we launch.",
+          "phonetic": "/ˈbaɪ ɪn/",
+          "notes": null
+        },
+        {
+          "front": "leverage",
+          "back": "tirar proveito de; alavancar",
+          "example": "I would leverage my network to find new clients quickly.",
+          "phonetic": "/ˈlevərɪdʒ/",
+          "notes": null
+        },
+        {
+          "front": "delegate",
+          "back": "delegar",
+          "example": "A good leader knows when to delegate tasks.",
+          "phonetic": "/ˈdelɪɡeɪt/",
+          "notes": "Como substantivo ('um delegado, representante'), a pronúncia final muda para /ˈdelɪɡət/."
+        },
+        {
+          "front": "bottleneck",
+          "back": "gargalo",
+          "example": "Approval from legal is the main bottleneck in our process.",
+          "phonetic": "/ˈbɑːtəlnek/",
+          "notes": null
+        },
+        {
+          "front": "ramp up",
+          "back": "aumentar o ritmo; acelerar",
+          "example": "We plan to ramp up hiring in the second quarter.",
+          "phonetic": "/ræmp ʌp/",
+          "notes": null
+        },
+        {
+          "front": "counteroffer",
+          "back": "contraproposta",
+          "example": "They made a counteroffer with a higher base salary.",
+          "phonetic": "/ˈkaʊntɚˌɔːfɚ/",
+          "notes": null
+        },
+        {
+          "front": "meet in the middle",
+          "back": "chegar a um meio-termo",
+          "example": "Let us meet in the middle and split the difference.",
+          "phonetic": "/miːt ɪn ðə ˈmɪdəl/",
+          "notes": null
+        },
+        {
+          "front": "where do you see yourself in five years",
+          "back": "onde você se vê em cinco anos",
+          "example": "When they asked where do you see yourself in five years, I talked about leading a team.",
+          "phonetic": null,
+          "notes": "Pergunta clássica de entrevista."
+        },
+        {
+          "front": "take ownership",
+          "back": "assumir a responsabilidade",
+          "example": "Good leaders take ownership of mistakes instead of blaming others.",
+          "phonetic": "/teɪk ˈoʊnɚʃɪp/",
+          "notes": null
+        },
+        {
+          "front": "step down",
+          "back": "deixar o cargo; renunciar",
+          "example": "The director will step down at the end of the year.",
+          "phonetic": "/step daʊn/",
+          "notes": null
+        },
+        {
+          "front": "performance review",
+          "back": "avaliação de desempenho",
+          "example": "My performance review is next week, and I feel a little nervous.",
+          "phonetic": "/pɚˈfɔːrməns rɪˈvjuː/",
+          "notes": null
+        },
+        {
+          "front": "hit the ground running",
+          "back": "começar já a pleno vapor",
+          "example": "I am ready to hit the ground running in this role.",
+          "phonetic": "/hɪt ðə ɡraʊnd ˈrʌnɪŋ/",
+          "notes": "Expressão comum em entrevistas: mostra que você será produtivo desde o primeiro dia."
+        }
+      ]
+    }
+  ]
+}

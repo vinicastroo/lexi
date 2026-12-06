@@ -1,0 +1,362 @@
+{
+  "topic": "science",
+  "decks": [
+    {
+      "key": "science-basic",
+      "level": "basic",
+      "name": {
+        "en": "Hello, science!",
+        "pt-BR": "Olá, ciência!"
+      },
+      "description": {
+        "en": "First words about nature, the body and the lab.",
+        "pt-BR": "As primeiras palavras sobre natureza, corpo humano e laboratório."
+      },
+      "cards": [
+        {
+          "front": "plant",
+          "back": "planta",
+          "example": "The plant needs water and sunlight to grow.",
+          "phonetic": "/plænt/",
+          "notes": null
+        },
+        {
+          "front": "animal",
+          "back": "animal; bicho",
+          "example": "Every animal needs food and water to live.",
+          "phonetic": "/ˈænəməl/",
+          "notes": null
+        },
+        {
+          "front": "sun",
+          "back": "sol",
+          "example": "The sun gives light and heat to our planet.",
+          "phonetic": "/sʌn/",
+          "notes": null
+        },
+        {
+          "front": "moon",
+          "back": "lua",
+          "example": "We can see the moon in the sky at night.",
+          "phonetic": "/muːn/",
+          "notes": null
+        },
+        {
+          "front": "rock",
+          "back": "pedra; rocha",
+          "example": "The scientist found a strange rock near the river.",
+          "phonetic": "/rɑːk/",
+          "notes": "Em inglês, rock também é um estilo de música."
+        },
+        {
+          "front": "heart",
+          "back": "coração",
+          "example": "Your heart pumps blood around your body.",
+          "phonetic": "/hɑːrt/",
+          "notes": null
+        },
+        {
+          "front": "brain",
+          "back": "cérebro",
+          "example": "The brain controls everything we think and do.",
+          "phonetic": "/breɪn/",
+          "notes": null
+        },
+        {
+          "front": "bone",
+          "back": "osso",
+          "example": "A baby has more bones than an adult.",
+          "phonetic": "/boʊn/",
+          "notes": null
+        },
+        {
+          "front": "blood",
+          "back": "sangue",
+          "example": "The nurse took a little blood for the test.",
+          "phonetic": "/blʌd/",
+          "notes": null
+        },
+        {
+          "front": "lab",
+          "back": "laboratório",
+          "example": "We wear safety glasses when we work in the lab.",
+          "phonetic": "/læb/",
+          "notes": "Forma curta e informal de laboratory."
+        },
+        {
+          "front": "microscope",
+          "back": "microscópio",
+          "example": "Look at the tiny cell under the microscope.",
+          "phonetic": "/ˈmaɪkrəskoʊp/",
+          "notes": null
+        },
+        {
+          "front": "experiment",
+          "back": "experimento",
+          "example": "Today we will do a simple experiment with water and ice.",
+          "phonetic": "/ɪkˈspɛrəmənt/",
+          "notes": "Cuidado: experiment é o teste científico; experiência de vida é experience."
+        },
+        {
+          "front": "weather",
+          "back": "tempo (clima do dia)",
+          "example": "The weather is cold and rainy today, so the class stays inside.",
+          "phonetic": "/ˈwɛðɚ/",
+          "notes": "Weather é o tempo de hoje; climate é o clima de uma região ao longo dos anos."
+        },
+        {
+          "front": "seed",
+          "back": "semente",
+          "example": "Put the seed in the soil and give it some water.",
+          "phonetic": "/siːd/",
+          "notes": null
+        },
+        {
+          "front": "energy",
+          "back": "energia",
+          "example": "Plants get energy from the sun.",
+          "phonetic": "/ˈɛnɚdʒi/",
+          "notes": null
+        }
+      ]
+    },
+    {
+      "key": "science-intermediate",
+      "level": "intermediate",
+      "name": {
+        "en": "Test it, measure it",
+        "pt-BR": "Teste, meça, descubra"
+      },
+      "description": {
+        "en": "Words for experiments, data, space and climate.",
+        "pt-BR": "Palavras para experimentos, dados, espaço e clima."
+      },
+      "cards": [
+        {
+          "front": "scientific method",
+          "back": "método científico",
+          "example": "Asking a question and testing it is part of the scientific method.",
+          "phonetic": "/ˌsaɪənˈtɪfɪk ˈmɛθəd/",
+          "notes": null
+        },
+        {
+          "front": "data",
+          "back": "dados",
+          "example": "We collected data on the temperature every hour.",
+          "phonetic": "/ˈdeɪtə/",
+          "notes": "Tecnicamente plural de datum, mas hoje data é usado como singular ou plural."
+        },
+        {
+          "front": "measure",
+          "back": "medir; medida",
+          "example": "Scientists measure the height of the plants every week.",
+          "phonetic": "/ˈmɛʒɚ/",
+          "notes": null
+        },
+        {
+          "front": "result",
+          "back": "resultado",
+          "example": "The result of the test was clear: the plant grew faster in light.",
+          "phonetic": "/rɪˈzʌlt/",
+          "notes": null
+        },
+        {
+          "front": "observe",
+          "back": "observar",
+          "example": "Students observe the moon through a telescope for a month.",
+          "phonetic": "/əbˈzɝːv/",
+          "notes": null
+        },
+        {
+          "front": "variable",
+          "back": "variável",
+          "example": "In this experiment, temperature is the only variable we change.",
+          "phonetic": "/ˈvɛriəbəl/",
+          "notes": null
+        },
+        {
+          "front": "control group",
+          "back": "grupo de controle",
+          "example": "The control group did not receive the new medicine.",
+          "phonetic": "/kənˈtroʊl ɡruːp/",
+          "notes": null
+        },
+        {
+          "front": "sample",
+          "back": "amostra",
+          "example": "The team took a water sample from the lake.",
+          "phonetic": "/ˈsæmpəl/",
+          "notes": "Cuidado: sample também pode ser uma amostra grátis de produto."
+        },
+        {
+          "front": "gravity",
+          "back": "gravidade",
+          "example": "Gravity keeps the planets moving around the sun.",
+          "phonetic": "/ˈɡrævəti/",
+          "notes": null
+        },
+        {
+          "front": "orbit",
+          "back": "orbitar; órbita",
+          "example": "The moon takes about 27 days to orbit the Earth.",
+          "phonetic": "/ˈɔːrbɪt/",
+          "notes": null
+        },
+        {
+          "front": "climate change",
+          "back": "mudança climática",
+          "example": "Climate change is making summers hotter in many countries.",
+          "phonetic": "/ˈklaɪmət tʃeɪndʒ/",
+          "notes": null
+        },
+        {
+          "front": "greenhouse gas",
+          "back": "gás de efeito estufa",
+          "example": "Carbon dioxide is a greenhouse gas that warms the planet.",
+          "phonetic": "/ˈɡriːnhaʊs ɡæs/",
+          "notes": null
+        },
+        {
+          "front": "carry out",
+          "back": "realizar; executar",
+          "example": "The researchers will carry out the experiment next month.",
+          "phonetic": "/ˌkæri ˈaʊt/",
+          "notes": "Phrasal verb: carry out an experiment = realizar um experimento."
+        },
+        {
+          "front": "find out",
+          "back": "descobrir",
+          "example": "We did a test to find out why the leaves turn yellow.",
+          "phonetic": "/faɪnd ˈaʊt/",
+          "notes": null
+        },
+        {
+          "front": "galaxy",
+          "back": "galáxia",
+          "example": "Our solar system is inside a galaxy called the Milky Way.",
+          "phonetic": "/ˈɡæləksi/",
+          "notes": null
+        }
+      ]
+    },
+    {
+      "key": "science-advanced",
+      "level": "advanced",
+      "name": {
+        "en": "Think like a researcher",
+        "pt-BR": "Pense como um pesquisador"
+      },
+      "description": {
+        "en": "Research papers, peer review and the nuance behind the evidence.",
+        "pt-BR": "Artigos científicos, revisão por pares e as nuances por trás das evidências."
+      },
+      "cards": [
+        {
+          "front": "peer review",
+          "back": "revisão por pares",
+          "example": "The paper passed peer review before it was published in the journal.",
+          "phonetic": "/ˈpɪr rɪˌvjuː/",
+          "notes": null
+        },
+        {
+          "front": "hypothesis",
+          "back": "hipótese",
+          "example": "Our hypothesis is that sleep improves memory in teenagers.",
+          "phonetic": "/haɪˈpɑːθəsɪs/",
+          "notes": "Plural: hypotheses /haɪˈpɑːθəsiːz/."
+        },
+        {
+          "front": "correlation does not imply causation",
+          "back": "correlação não implica causalidade",
+          "example": "Remember that correlation does not imply causation: two trends can rise together by chance.",
+          "phonetic": null,
+          "notes": "Frase clássica da estatística: duas coisas ocorrerem juntas não prova que uma causa a outra."
+        },
+        {
+          "front": "confounding variable",
+          "back": "variável de confusão",
+          "example": "A confounding variable, such as age, can distort the results of the study.",
+          "phonetic": "/kənˈfaʊndɪŋ ˈvɛriəbəl/",
+          "notes": null
+        },
+        {
+          "front": "sample size",
+          "back": "tamanho da amostra",
+          "example": "The sample size was too small to draw firm conclusions.",
+          "phonetic": "/ˈsæmpəl saɪz/",
+          "notes": null
+        },
+        {
+          "front": "statistically significant",
+          "back": "estatisticamente significativo",
+          "example": "The difference between the two groups was statistically significant.",
+          "phonetic": "/stəˈtɪstɪkli sɪɡˈnɪfɪkənt/",
+          "notes": "Significant aqui quer dizer que é improvável ser acaso, não que seja grande ou importante."
+        },
+        {
+          "front": "replicate",
+          "back": "replicar; reproduzir",
+          "example": "Other labs could not replicate the original findings.",
+          "phonetic": "/ˈrɛplɪkeɪt/",
+          "notes": "Em ciência, replicar um estudo é repeti-lo para checar se o resultado se mantém."
+        },
+        {
+          "front": "bias",
+          "back": "viés",
+          "example": "Random selection reduces bias in the sample.",
+          "phonetic": "/ˈbaɪəs/",
+          "notes": null
+        },
+        {
+          "front": "falsifiable",
+          "back": "refutável (falseável)",
+          "example": "A good hypothesis must be falsifiable, which means evidence could prove it wrong.",
+          "phonetic": "/ˈfɔːlsəˌfaɪəbəl/",
+          "notes": "Conceito de Karl Popper: uma teoria científica precisa poder ser testada e refutada."
+        },
+        {
+          "front": "margin of error",
+          "back": "margem de erro",
+          "example": "The survey has a margin of error of three percentage points.",
+          "phonetic": "/ˈmɑːrdʒɪn əv ˈɛrɚ/",
+          "notes": null
+        },
+        {
+          "front": "empirical evidence",
+          "back": "evidência empírica",
+          "example": "There is strong empirical evidence that vaccines reduce serious illness.",
+          "phonetic": "/ɪmˈpɪrɪkəl ˈɛvɪdəns/",
+          "notes": null
+        },
+        {
+          "front": "cherry-pick",
+          "back": "escolher só os dados convenientes",
+          "example": "It is misleading to cherry-pick results that support only your own idea.",
+          "phonetic": "/ˈtʃɛri pɪk/",
+          "notes": "Selecionar apenas os dados que favorecem sua conclusão e ignorar o resto."
+        },
+        {
+          "front": "rule out",
+          "back": "descartar; excluir",
+          "example": "The doctors ran more tests to rule out other possible causes.",
+          "phonetic": "/ˌruːl ˈaʊt/",
+          "notes": null
+        },
+        {
+          "front": "theory",
+          "back": "teoria",
+          "example": "In science, a theory is a well-tested explanation, not just a guess.",
+          "phonetic": "/ˈθiːəri/",
+          "notes": "Na linguagem comum, theory pode ser palpite; em ciência, é uma explicação bem testada."
+        },
+        {
+          "front": "anomaly",
+          "back": "anomalia; resultado atípico",
+          "example": "One strange anomaly in the data made the team check the instrument again.",
+          "phonetic": "/əˈnɑːməli/",
+          "notes": null
+        }
+      ]
+    }
+  ]
+}

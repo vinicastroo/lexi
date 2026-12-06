@@ -1,0 +1,362 @@
+{
+  "topic": "food",
+  "decks": [
+    {
+      "key": "food-basic",
+      "level": "basic",
+      "name": {
+        "en": "At the table",
+        "pt-BR": "À mesa"
+      },
+      "description": {
+        "en": "Ingredients, meals and simple phrases to order food with confidence.",
+        "pt-BR": "Ingredientes, refeições e frases simples para pedir comida com confiança."
+      },
+      "cards": [
+        {
+          "front": "bread",
+          "back": "pão",
+          "example": "I usually eat bread with butter for breakfast.",
+          "phonetic": "/bred/",
+          "notes": null
+        },
+        {
+          "front": "rice",
+          "back": "arroz",
+          "example": "We usually have rice and beans for lunch.",
+          "phonetic": "/raɪs/",
+          "notes": null
+        },
+        {
+          "front": "chicken",
+          "back": "frango; galinha",
+          "example": "The chicken with potatoes is my favorite dish.",
+          "phonetic": "/ˈtʃɪkɪn/",
+          "notes": null
+        },
+        {
+          "front": "egg",
+          "back": "ovo",
+          "example": "Would you like your eggs scrambled or fried?",
+          "phonetic": "/eɡ/",
+          "notes": null
+        },
+        {
+          "front": "breakfast",
+          "back": "café da manhã",
+          "example": "I usually have breakfast at seven every morning.",
+          "phonetic": "/ˈbrekfəst/",
+          "notes": null
+        },
+        {
+          "front": "lunch",
+          "back": "almoço",
+          "example": "We have lunch at noon in the school cafeteria.",
+          "phonetic": "/lʌntʃ/",
+          "notes": "Cuidado: \"lunch\" é almoço, não lanche. Lanche é \"snack\"."
+        },
+        {
+          "front": "dinner",
+          "back": "jantar",
+          "example": "We're having dinner with my parents tonight at seven.",
+          "phonetic": "/ˈdɪnɚ/",
+          "notes": null
+        },
+        {
+          "front": "menu",
+          "back": "cardápio",
+          "example": "Excuse me, could we see the menu, please?",
+          "phonetic": "/ˈmenjuː/",
+          "notes": null
+        },
+        {
+          "front": "order",
+          "back": "pedir (comida); pedido",
+          "example": "I'd like to order the soup and a salad.",
+          "phonetic": "/ˈɔːrdɚ/",
+          "notes": null
+        },
+        {
+          "front": "bill",
+          "back": "conta (do restaurante)",
+          "example": "Excuse me, could we have the bill, please?",
+          "phonetic": "/bɪl/",
+          "notes": "Nos EUA também se diz \"check\": \"Can we have the check?\""
+        },
+        {
+          "front": "pasta",
+          "back": "massa; macarrão",
+          "example": "I'd like the pasta with tomato sauce, please.",
+          "phonetic": "/ˈpɑːstə/",
+          "notes": "Cuidado: \"pasta\" é massa italiana, não pasta de dente (\"toothpaste\")."
+        },
+        {
+          "front": "fork",
+          "back": "garfo",
+          "example": "Excuse me, could I have a clean fork, please?",
+          "phonetic": "/fɔːrk/",
+          "notes": null
+        },
+        {
+          "front": "spicy",
+          "back": "picante",
+          "example": "This chicken curry is a little too spicy for me.",
+          "phonetic": "/ˈspaɪsi/",
+          "notes": null
+        },
+        {
+          "front": "delicious",
+          "back": "delicioso; gostoso",
+          "example": "Thank you for dinner, everything was absolutely delicious!",
+          "phonetic": "/dɪˈlɪʃəs/",
+          "notes": null
+        },
+        {
+          "front": "vegetables",
+          "back": "legumes e verduras; vegetais",
+          "example": "I try to eat vegetables with every meal.",
+          "phonetic": "/ˈvedʒtəbəlz/",
+          "notes": "Geralmente no plural; inclui legumes e verduras."
+        }
+      ]
+    },
+    {
+      "key": "food-intermediate",
+      "level": "intermediate",
+      "name": {
+        "en": "Kitchen and restaurant",
+        "pt-BR": "Cozinha e restaurante"
+      },
+      "description": {
+        "en": "Cooking verbs and real restaurant situations, from takeout to leftovers.",
+        "pt-BR": "Verbos de cozinha e situações reais de restaurante, de takeout a sobras."
+      },
+      "cards": [
+        {
+          "front": "chop",
+          "back": "picar; cortar",
+          "example": "Chop the onions finely before adding them to the pan.",
+          "phonetic": "/tʃɑːp/",
+          "notes": null
+        },
+        {
+          "front": "simmer",
+          "back": "ferver em fogo baixo",
+          "example": "Let the sauce simmer for twenty minutes, stirring from time to time.",
+          "phonetic": "/ˈsɪmɚ/",
+          "notes": "É um cozimento suave, sem a fervura forte do \"boil\"."
+        },
+        {
+          "front": "stir",
+          "back": "mexer; mexer com colher",
+          "example": "Stir the soup so it doesn't stick to the pot.",
+          "phonetic": "/stɝː/",
+          "notes": null
+        },
+        {
+          "front": "boil",
+          "back": "ferver; cozinhar em água",
+          "example": "Boil the pasta for ten minutes until it is soft.",
+          "phonetic": "/bɔɪl/",
+          "notes": null
+        },
+        {
+          "front": "roast",
+          "back": "assar (carnes e legumes)",
+          "example": "We roast a chicken with potatoes every Sunday.",
+          "phonetic": "/roʊst/",
+          "notes": "\"Roast\" é para carnes e legumes; pães e bolos são \"bake\"."
+        },
+        {
+          "front": "marinate",
+          "back": "marinar; deixar no tempero",
+          "example": "Marinate the chicken in lemon juice and garlic for an hour.",
+          "phonetic": "/ˈmærəˌneɪt/",
+          "notes": null
+        },
+        {
+          "front": "leftovers",
+          "back": "sobras de comida",
+          "example": "We ate the leftovers from yesterday's dinner for lunch.",
+          "phonetic": "/ˈleftˌoʊvɚz/",
+          "notes": "Quase sempre usado no plural."
+        },
+        {
+          "front": "takeout",
+          "back": "comida para viagem; delivery",
+          "example": "Let's order takeout tonight, I'm too tired to cook.",
+          "phonetic": "/ˈteɪkˌaʊt/",
+          "notes": "No Reino Unido se diz \"takeaway\"."
+        },
+        {
+          "front": "doggy bag",
+          "back": "embalagem para levar as sobras",
+          "example": "Could I have a doggy bag for the rest of my pasta?",
+          "phonetic": "/ˈdɔːɡi ˌbæɡ/",
+          "notes": "Pedido comum nos EUA, sem constrangimento."
+        },
+        {
+          "front": "tip",
+          "back": "gorjeta; dica",
+          "example": "In the United States, it's normal to leave a tip of twenty percent.",
+          "phonetic": "/tɪp/",
+          "notes": "Nos EUA a gorjeta é praticamente obrigatória em restaurantes."
+        },
+        {
+          "front": "book a table",
+          "back": "reservar uma mesa",
+          "example": "I'd like to book a table for four at eight o'clock.",
+          "phonetic": "/ˌbʊk ə ˈteɪbl/",
+          "notes": "Nos EUA também se diz \"make a reservation\"."
+        },
+        {
+          "front": "appetizer",
+          "back": "entrada (antes do prato principal)",
+          "example": "We shared an appetizer before our main course arrived.",
+          "phonetic": "/ˈæpɪˌtaɪzɚ/",
+          "notes": "No Reino Unido se diz \"starter\"."
+        },
+        {
+          "front": "side dish",
+          "back": "acompanhamento",
+          "example": "The steak comes with a side dish of roasted vegetables.",
+          "phonetic": "/ˈsaɪd ˌdɪʃ/",
+          "notes": null
+        },
+        {
+          "front": "well done",
+          "back": "bem passado (carne)",
+          "example": "I'd like my steak well done, please, with no pink.",
+          "phonetic": "/ˌwel ˈdʌn/",
+          "notes": "Pontos da carne: rare (mal passada), medium (ao ponto), well done (bem passada)."
+        },
+        {
+          "front": "allergic",
+          "back": "alérgico",
+          "example": "I'm allergic to peanuts, so please check the ingredients.",
+          "phonetic": "/əˈlɝːdʒɪk/",
+          "notes": "Use \"allergic to\" + substantivo."
+        }
+      ]
+    },
+    {
+      "key": "food-advanced",
+      "level": "advanced",
+      "name": {
+        "en": "A taste for idioms",
+        "pt-BR": "Gosto por expressões"
+      },
+      "description": {
+        "en": "Food idioms and taste vocabulary that make your English sound natural.",
+        "pt-BR": "Expressões com comida e vocabulário de sabores para um inglês mais natural."
+      },
+      "cards": [
+        {
+          "front": "piece of cake",
+          "back": "moleza; mamão com açúcar",
+          "example": "Baking bread is a piece of cake once you learn the basics.",
+          "phonetic": "/ˌpiːs əv ˈkeɪk/",
+          "notes": "Costuma vir com artigo: \"a piece of cake\"."
+        },
+        {
+          "front": "a bitter pill to swallow",
+          "back": "algo difícil de aceitar; trago amargo",
+          "example": "Losing the restaurant after twenty years was a bitter pill to swallow.",
+          "phonetic": null,
+          "notes": "Uso figurado: uma verdade ou derrota dolorosa."
+        },
+        {
+          "front": "savory",
+          "back": "salgado; saboroso",
+          "example": "I prefer savory breakfasts, like eggs and bacon, to sweet ones.",
+          "phonetic": "/ˈseɪvɚi/",
+          "notes": "Nos EUA \"savory\" é o oposto de doce; no Reino Unido, \"savoury\"."
+        },
+        {
+          "front": "bland",
+          "back": "insosso; sem graça",
+          "example": "The soup was healthy but bland, so I added more salt.",
+          "phonetic": "/blænd/",
+          "notes": null
+        },
+        {
+          "front": "tangy",
+          "back": "azedinho; cítrico e marcante",
+          "example": "The lime dressing gives the salad a fresh, tangy flavor.",
+          "phonetic": "/ˈtæŋi/",
+          "notes": null
+        },
+        {
+          "front": "rich",
+          "back": "intenso e cremoso; pesado",
+          "example": "This chocolate cake is so rich that I can only eat one slice.",
+          "phonetic": "/rɪtʃ/",
+          "notes": "Para comida, \"rich\" indica muita manteiga, creme ou gordura, e não \"rico\"."
+        },
+        {
+          "front": "spill the beans",
+          "back": "contar um segredo; dar com a língua nos dentes",
+          "example": "Please don't spill the beans about the surprise birthday cake.",
+          "phonetic": "/ˌspɪl ðə ˈbiːnz/",
+          "notes": "Irregular: spill, spilled (ou spilt)."
+        },
+        {
+          "front": "icing on the cake",
+          "back": "cereja do bolo",
+          "example": "Free dessert was the icing on the cake after a great meal.",
+          "phonetic": null,
+          "notes": "Também se diz \"cherry on top\"."
+        },
+        {
+          "front": "bring home the bacon",
+          "back": "ganhar o pão de cada dia; sustentar a casa",
+          "example": "She works two jobs to bring home the bacon for her family.",
+          "phonetic": null,
+          "notes": null
+        },
+        {
+          "front": "in a nutshell",
+          "back": "em poucas palavras; resumindo",
+          "example": "In a nutshell, the food was great but the service was slow.",
+          "phonetic": "/ɪn ə ˈnʌtˌʃel/",
+          "notes": null
+        },
+        {
+          "front": "cool as a cucumber",
+          "back": "calmo e tranquilo; sem perder a cabeça",
+          "example": "He stayed cool as a cucumber when the kitchen caught fire.",
+          "phonetic": null,
+          "notes": null
+        },
+        {
+          "front": "have a sweet tooth",
+          "back": "gostar muito de doces; ser formiga",
+          "example": "I have a sweet tooth, so I always order dessert.",
+          "phonetic": null,
+          "notes": "\"Sweet tooth\" é o gosto por doces; \"tooth\" no singular."
+        },
+        {
+          "front": "bittersweet",
+          "back": "meio amargo (chocolate); agridoce (sentimento)",
+          "example": "The dark chocolate had a bittersweet flavor that lingered on my tongue.",
+          "phonetic": "/ˌbɪtɚˈswiːt/",
+          "notes": null
+        },
+        {
+          "front": "to die for",
+          "back": "de morrer de bom; irresistível",
+          "example": "Their lemon pie is absolutely to die for.",
+          "phonetic": "/tə ˈdaɪ fɔːr/",
+          "notes": "Informal e enfático, usado como elogio."
+        },
+        {
+          "front": "mouthwatering",
+          "back": "de dar água na boca",
+          "example": "The smell of fresh bread from the bakery was mouthwatering.",
+          "phonetic": "/ˈmaʊθˌwɔːtɚɪŋ/",
+          "notes": null
+        }
+      ]
+    }
+  ]
+}

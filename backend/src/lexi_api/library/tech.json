@@ -1,0 +1,362 @@
+{
+  "topic": "tech",
+  "decks": [
+    {
+      "key": "tech-basic",
+      "level": "basic",
+      "name": {
+        "en": "Everyday devices and apps",
+        "pt-BR": "Aparelhos e apps do dia a dia"
+      },
+      "description": {
+        "en": "Words for phones, computers and the apps you use every day.",
+        "pt-BR": "Palavras sobre celulares, computadores e os aplicativos que você usa todo dia."
+      },
+      "cards": [
+        {
+          "front": "phone",
+          "back": "celular; telefone",
+          "example": "My phone battery is almost dead, and I forgot my charger.",
+          "phonetic": "/foʊn/",
+          "notes": null
+        },
+        {
+          "front": "laptop",
+          "back": "notebook",
+          "example": "I carry my laptop to work every day.",
+          "phonetic": "/ˈlæptɑːp/",
+          "notes": "Em inglês, 'notebook' é caderno de anotações; para o computador, use 'laptop'."
+        },
+        {
+          "front": "screen",
+          "back": "tela",
+          "example": "The screen of my phone is cracked, so I need a new one.",
+          "phonetic": "/skriːn/",
+          "notes": null
+        },
+        {
+          "front": "password",
+          "back": "senha",
+          "example": "Please do not share your password with anyone.",
+          "phonetic": "/ˈpæswɝːd/",
+          "notes": null
+        },
+        {
+          "front": "download",
+          "back": "baixar; fazer download",
+          "example": "You can download the app for free from the store.",
+          "phonetic": "/ˈdaʊnloʊd/",
+          "notes": null
+        },
+        {
+          "front": "app",
+          "back": "aplicativo; app",
+          "example": "This app helps me learn new words every day.",
+          "phonetic": "/æp/",
+          "notes": null
+        },
+        {
+          "front": "wi-fi",
+          "back": "wi-fi; rede sem fio",
+          "example": "Excuse me, what is the wi-fi password in this coffee shop?",
+          "phonetic": "/ˈwaɪ faɪ/",
+          "notes": null
+        },
+        {
+          "front": "charger",
+          "back": "carregador",
+          "example": "Do you have a phone charger I can borrow?",
+          "phonetic": "/ˈtʃɑːrdʒɚ/",
+          "notes": null
+        },
+        {
+          "front": "battery",
+          "back": "bateria; pilha",
+          "example": "My old laptop battery lasts only about two hours these days.",
+          "phonetic": "/ˈbætəri/",
+          "notes": null
+        },
+        {
+          "front": "click",
+          "back": "clicar",
+          "example": "Click the blue button at the bottom of the page to continue.",
+          "phonetic": "/klɪk/",
+          "notes": null
+        },
+        {
+          "front": "website",
+          "back": "site",
+          "example": "I found the recipe on a cooking website.",
+          "phonetic": "/ˈwebsaɪt/",
+          "notes": null
+        },
+        {
+          "front": "update",
+          "back": "atualizar; atualização",
+          "example": "My phone needs an update before I can use the new feature.",
+          "phonetic": "/ʌpˈdeɪt/",
+          "notes": "Verbo: /ʌpˈdeɪt/; substantivo: /ˈʌpdeɪt/ (acento na primeira sílaba)."
+        },
+        {
+          "front": "camera",
+          "back": "câmera",
+          "example": "The camera on this phone takes great photos.",
+          "phonetic": "/ˈkæmərə/",
+          "notes": null
+        },
+        {
+          "front": "keyboard",
+          "back": "teclado",
+          "example": "I spilled coffee on my keyboard and now some keys do not work.",
+          "phonetic": "/ˈkiːbɔːrd/",
+          "notes": null
+        },
+        {
+          "front": "video call",
+          "back": "chamada de vídeo",
+          "example": "We have a video call with my family every Sunday.",
+          "phonetic": "/ˈvɪdioʊ kɔːl/",
+          "notes": null
+        }
+      ]
+    },
+    {
+      "key": "tech-intermediate",
+      "level": "intermediate",
+      "name": {
+        "en": "Life in a software team",
+        "pt-BR": "A rotina de um time de software"
+      },
+      "description": {
+        "en": "Developer English: deploy, pull request, bug, stand-up and more.",
+        "pt-BR": "Inglês de desenvolvedor: deploy, pull request, bug, stand-up e mais."
+      },
+      "cards": [
+        {
+          "front": "deploy",
+          "back": "publicar em produção; fazer deploy",
+          "example": "We deploy a new version every Friday afternoon.",
+          "phonetic": "/dɪˈplɔɪ/",
+          "notes": null
+        },
+        {
+          "front": "pull request",
+          "back": "pull request; pedido de revisão de código",
+          "example": "I opened a pull request with the bug fix.",
+          "phonetic": "/ˈpʊl rɪˌkwest/",
+          "notes": null
+        },
+        {
+          "front": "bug",
+          "back": "bug; erro no código",
+          "example": "We found a bug in the login page.",
+          "phonetic": "/bʌɡ/",
+          "notes": null
+        },
+        {
+          "front": "stand-up",
+          "back": "reunião diária rápida do time",
+          "example": "Our stand-up is at ten every morning, and it takes fifteen minutes.",
+          "phonetic": "/ˈstænd ʌp/",
+          "notes": "Chamada assim porque, em princípio, todos ficam de pé para ser rápido."
+        },
+        {
+          "front": "code review",
+          "back": "revisão de código",
+          "example": "Can you do a code review of my changes?",
+          "phonetic": "/koʊd rɪˈvjuː/",
+          "notes": null
+        },
+        {
+          "front": "backlog",
+          "back": "lista de tarefas pendentes",
+          "example": "We added the new feature to the product backlog.",
+          "phonetic": "/ˈbæklɔːɡ/",
+          "notes": null
+        },
+        {
+          "front": "sprint",
+          "back": "sprint; ciclo curto de desenvolvimento",
+          "example": "We finished all the planned tasks in this sprint.",
+          "phonetic": "/sprɪnt/",
+          "notes": null
+        },
+        {
+          "front": "merge",
+          "back": "mesclar; juntar código",
+          "example": "Please merge your branch after the tests pass.",
+          "phonetic": "/mɝːdʒ/",
+          "notes": null
+        },
+        {
+          "front": "roll back",
+          "back": "reverter; voltar à versão anterior",
+          "example": "The release failed, so we had to roll back.",
+          "phonetic": "/roʊl bæk/",
+          "notes": null
+        },
+        {
+          "front": "debug",
+          "back": "depurar; achar e corrigir erros",
+          "example": "It took me two hours to debug this function.",
+          "phonetic": "/diːˈbʌɡ/",
+          "notes": null
+        },
+        {
+          "front": "log in",
+          "back": "fazer login; entrar",
+          "example": "Users must log in before they can see their data.",
+          "phonetic": "/lɔːɡ ɪn/",
+          "notes": "Como substantivo ou adjetivo, escreve-se junto: 'login page'."
+        },
+        {
+          "front": "API",
+          "back": "API; interface de programação",
+          "example": "Our mobile app calls the API to get user data.",
+          "phonetic": "/ˌeɪ piː ˈaɪ/",
+          "notes": null
+        },
+        {
+          "front": "ship",
+          "back": "lançar; entregar ao usuário",
+          "example": "We want to ship the new feature before the holidays.",
+          "phonetic": "/ʃɪp/",
+          "notes": "No mundo do software, 'ship' é lançar um produto ou funcionalidade, não só enviar pelo correio."
+        },
+        {
+          "front": "feature",
+          "back": "funcionalidade; recurso",
+          "example": "The team is working on a new search feature.",
+          "phonetic": "/ˈfiːtʃɚ/",
+          "notes": null
+        },
+        {
+          "front": "ticket",
+          "back": "tarefa; chamado",
+          "example": "Can you take this ticket? It is about a login error.",
+          "phonetic": "/ˈtɪkɪt/",
+          "notes": null
+        }
+      ]
+    },
+    {
+      "key": "tech-advanced",
+      "level": "advanced",
+      "name": {
+        "en": "Architecture, incidents and leadership",
+        "pt-BR": "Arquitetura, incidentes e liderança"
+      },
+      "description": {
+        "en": "Talk about system design, outages and leading engineers with confidence.",
+        "pt-BR": "Fale com segurança sobre arquitetura de sistemas, incidentes e liderança de engenheiros."
+      },
+      "cards": [
+        {
+          "front": "scalability",
+          "back": "escalabilidade",
+          "example": "Scalability is our biggest concern as the user base grows.",
+          "phonetic": "/ˌskeɪləˈbɪləti/",
+          "notes": null
+        },
+        {
+          "front": "technical debt",
+          "back": "dívida técnica",
+          "example": "Ignoring technical debt will slow us down later.",
+          "phonetic": "/ˈteknɪkəl det/",
+          "notes": "O 'b' de 'debt' é mudo."
+        },
+        {
+          "front": "post-mortem",
+          "back": "análise pós-incidente",
+          "example": "We wrote a post-mortem after the outage to explain what went wrong.",
+          "phonetic": "/poʊstˈmɔːrtəm/",
+          "notes": "Documento que explica o que deu errado e como evitar de novo; normalmente sem apontar culpados."
+        },
+        {
+          "front": "outage",
+          "back": "queda de serviço; indisponibilidade",
+          "example": "The outage lasted forty minutes and affected all customers.",
+          "phonetic": "/ˈaʊtɪdʒ/",
+          "notes": null
+        },
+        {
+          "front": "root cause",
+          "back": "causa raiz",
+          "example": "We still have not found the root cause of the crash.",
+          "phonetic": "/ruːt kɔːz/",
+          "notes": null
+        },
+        {
+          "front": "single point of failure",
+          "back": "ponto único de falha",
+          "example": "The database is a single point of failure in our design.",
+          "phonetic": "/ˈsɪŋɡəl pɔɪnt əv ˈfeɪljɚ/",
+          "notes": null
+        },
+        {
+          "front": "trade-off",
+          "back": "troca entre vantagens e desvantagens",
+          "example": "Every design choice involves a trade-off between speed and cost.",
+          "phonetic": "/ˈtreɪd ɔːf/",
+          "notes": null
+        },
+        {
+          "front": "on call",
+          "back": "de plantão",
+          "example": "I am on call this weekend in case something breaks.",
+          "phonetic": "/ɑːn kɔːl/",
+          "notes": null
+        },
+        {
+          "front": "escalate",
+          "back": "escalar o problema para alguém superior",
+          "example": "If you cannot fix it in an hour, escalate to the senior engineer.",
+          "phonetic": "/ˈeskəleɪt/",
+          "notes": "Aqui não significa subir fisicamente, e sim levar o problema a um nível mais alto de responsabilidade."
+        },
+        {
+          "front": "refactor",
+          "back": "refatorar",
+          "example": "We need to refactor this module before adding more features.",
+          "phonetic": "/riːˈfæktɚ/",
+          "notes": null
+        },
+        {
+          "front": "latency",
+          "back": "latência",
+          "example": "High latency makes the app feel slow for users abroad.",
+          "phonetic": "/ˈleɪtənsi/",
+          "notes": null
+        },
+        {
+          "front": "stakeholder",
+          "back": "parte interessada",
+          "example": "Please keep every stakeholder informed about the migration plan.",
+          "phonetic": "/ˈsteɪkhoʊldɚ/",
+          "notes": null
+        },
+        {
+          "front": "mitigate",
+          "back": "mitigar; reduzir o impacto de",
+          "example": "We added a cache to mitigate the performance risk.",
+          "phonetic": "/ˈmɪtɪɡeɪt/",
+          "notes": null
+        },
+        {
+          "front": "mentor",
+          "back": "orientar; ser mentor de",
+          "example": "A good tech lead mentors junior developers and helps them grow faster.",
+          "phonetic": "/ˈmentɔːr/",
+          "notes": null
+        },
+        {
+          "front": "failover",
+          "back": "troca automática para um sistema reserva",
+          "example": "The system switched to the backup server through automatic failover.",
+          "phonetic": "/ˈfeɪlˌoʊvɚ/",
+          "notes": null
+        }
+      ]
+    }
+  ]
+}

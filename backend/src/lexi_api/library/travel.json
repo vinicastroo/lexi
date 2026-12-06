@@ -1,0 +1,362 @@
+{
+  "topic": "travel",
+  "decks": [
+    {
+      "key": "travel-basic",
+      "level": "basic",
+      "name": {
+        "en": "Ready for takeoff",
+        "pt-BR": "Pronto para decolar"
+      },
+      "description": {
+        "en": "Airport, hotel and street-direction words for your first trip abroad.",
+        "pt-BR": "Palavras de aeroporto, hotel e direções para a sua primeira viagem ao exterior."
+      },
+      "cards": [
+        {
+          "front": "passport",
+          "back": "passaporte",
+          "example": "Please show your passport to the officer at the airport gate.",
+          "phonetic": "/ˈpæspɔːrt/",
+          "notes": null
+        },
+        {
+          "front": "ticket",
+          "back": "passagem; bilhete",
+          "example": "I bought my train ticket online this morning.",
+          "phonetic": "/ˈtɪkɪt/",
+          "notes": null
+        },
+        {
+          "front": "luggage",
+          "back": "bagagem",
+          "example": "My luggage is heavy, so I need a cart.",
+          "phonetic": "/ˈlʌɡɪdʒ/",
+          "notes": "Incontável: diga \"two pieces of luggage\", nunca \"luggages\"."
+        },
+        {
+          "front": "gate",
+          "back": "portão de embarque",
+          "example": "Your flight leaves from gate twelve, so please hurry.",
+          "phonetic": "/ɡeɪt/",
+          "notes": null
+        },
+        {
+          "front": "flight",
+          "back": "voo",
+          "example": "Our flight to Lisbon takes about nine hours.",
+          "phonetic": "/flaɪt/",
+          "notes": null
+        },
+        {
+          "front": "boarding pass",
+          "back": "cartão de embarque",
+          "example": "Please have your boarding pass ready before you reach security.",
+          "phonetic": "/ˈbɔːrdɪŋ ˌpæs/",
+          "notes": null
+        },
+        {
+          "front": "reservation",
+          "back": "reserva",
+          "example": "I have a reservation under the name Costa.",
+          "phonetic": "/ˌrezɚˈveɪʃn/",
+          "notes": null
+        },
+        {
+          "front": "single room",
+          "back": "quarto individual; quarto de solteiro",
+          "example": "I'd like a single room for two nights, please.",
+          "phonetic": "/ˈsɪŋɡl ˌruːm/",
+          "notes": null
+        },
+        {
+          "front": "key card",
+          "back": "cartão-chave do quarto",
+          "example": "I left my key card inside the room and got locked out.",
+          "phonetic": "/ˈkiː ˌkɑːrd/",
+          "notes": null
+        },
+        {
+          "front": "front desk",
+          "back": "recepção (do hotel)",
+          "example": "Call the front desk if you need extra towels.",
+          "phonetic": "/ˌfrʌnt ˈdesk/",
+          "notes": "\"Reception\" também é usado, principalmente no Reino Unido."
+        },
+        {
+          "front": "turn left",
+          "back": "vire à esquerda",
+          "example": "Turn left at the corner and walk two blocks.",
+          "phonetic": "/ˌtɝːn ˈleft/",
+          "notes": null
+        },
+        {
+          "front": "straight ahead",
+          "back": "em frente; sempre reto",
+          "example": "The museum is straight ahead, past the bridge.",
+          "phonetic": "/ˌstreɪt əˈhed/",
+          "notes": null
+        },
+        {
+          "front": "map",
+          "back": "mapa",
+          "example": "Can you show me where we are on the map?",
+          "phonetic": "/mæp/",
+          "notes": null
+        },
+        {
+          "front": "taxi",
+          "back": "táxi",
+          "example": "Let's take a taxi to the hotel, it's raining.",
+          "phonetic": "/ˈtæksi/",
+          "notes": null
+        },
+        {
+          "front": "bus stop",
+          "back": "ponto de ônibus",
+          "example": "The bus stop is across the street from our hotel.",
+          "phonetic": "/ˈbʌs ˌstɑːp/",
+          "notes": null
+        }
+      ]
+    },
+    {
+      "key": "travel-intermediate",
+      "level": "intermediate",
+      "name": {
+        "en": "When plans change",
+        "pt-BR": "Quando os planos mudam"
+      },
+      "description": {
+        "en": "Check-in problems, delays and the phrasal verbs every traveller uses.",
+        "pt-BR": "Problemas no check-in, atrasos e os phrasal verbs que todo viajante usa."
+      },
+      "cards": [
+        {
+          "front": "check in",
+          "back": "fazer check-in; registrar-se",
+          "example": "We can check in at the hotel after two o'clock.",
+          "phonetic": "/ˈtʃek ˌɪn/",
+          "notes": "Verbo sem hífen (check in); o substantivo leva hífen (check-in): \"the check-in desk\"."
+        },
+        {
+          "front": "check out",
+          "back": "fazer check-out; dar uma olhada em",
+          "example": "We have to check out before eleven tomorrow morning.",
+          "phonetic": "/ˈtʃek ˌaʊt/",
+          "notes": "Também significa \"dar uma olhada\": \"Check out this view!\""
+        },
+        {
+          "front": "set off",
+          "back": "partir; sair em viagem",
+          "example": "We set off at dawn to avoid the traffic.",
+          "phonetic": "/ˌset ˈɔːf/",
+          "notes": "Irregular: set, set, set."
+        },
+        {
+          "front": "look around",
+          "back": "dar uma volta; olhar ao redor",
+          "example": "Let's look around the old town before it gets dark.",
+          "phonetic": "/ˌlʊk əˈraʊnd/",
+          "notes": null
+        },
+        {
+          "front": "get off",
+          "back": "descer (do ônibus, trem, avião)",
+          "example": "You should get off at the next stop for the museum.",
+          "phonetic": "/ˌɡet ˈɔːf/",
+          "notes": "Oposto: \"get on\" (subir)."
+        },
+        {
+          "front": "pick up",
+          "back": "buscar (alguém ou algo)",
+          "example": "The hotel shuttle will pick us up at the airport.",
+          "phonetic": "/ˌpɪk ˈʌp/",
+          "notes": null
+        },
+        {
+          "front": "delayed",
+          "back": "atrasado (voo, trem)",
+          "example": "Our flight was delayed by three hours because of the storm.",
+          "phonetic": "/dɪˈleɪd/",
+          "notes": null
+        },
+        {
+          "front": "cancelled",
+          "back": "cancelado",
+          "example": "Both flights to Chicago were cancelled because of the snow.",
+          "phonetic": "/ˈkænsəld/",
+          "notes": "Nos EUA também se escreve \"canceled\", com um só L."
+        },
+        {
+          "front": "connecting flight",
+          "back": "voo de conexão",
+          "example": "I missed my connecting flight in Atlanta and had to wait overnight.",
+          "phonetic": "/kəˈnektɪŋ ˌflaɪt/",
+          "notes": null
+        },
+        {
+          "front": "overbooked",
+          "back": "com excesso de reservas",
+          "example": "The hotel was overbooked, so they sent us to another one.",
+          "phonetic": "/ˌoʊvɚˈbʊkt/",
+          "notes": "Em português se diz \"overbooking\", mas em inglês o adjetivo é \"overbooked\"."
+        },
+        {
+          "front": "lost luggage",
+          "back": "bagagem extraviada",
+          "example": "I'm at the lost luggage counter because my suitcase never arrived.",
+          "phonetic": "/ˌlɔːst ˈlʌɡɪdʒ/",
+          "notes": null
+        },
+        {
+          "front": "jet lag",
+          "back": "cansaço do fuso horário; jet lag",
+          "example": "I had terrible jet lag after flying from Tokyo to Lisbon.",
+          "phonetic": "/ˈdʒet ˌlæɡ/",
+          "notes": null
+        },
+        {
+          "front": "sightseeing",
+          "back": "passeio turístico; turismo",
+          "example": "We spent the whole day sightseeing in Rome.",
+          "phonetic": "/ˈsaɪtˌsiːɪŋ/",
+          "notes": "Use \"go sightseeing\" para \"fazer turismo\"."
+        },
+        {
+          "front": "book",
+          "back": "reservar",
+          "example": "I'd like to book a double room for Friday night.",
+          "phonetic": "/bʊk/",
+          "notes": "Além de \"livro\", \"book\" é verbo: reservar quarto, mesa ou passagem."
+        },
+        {
+          "front": "travel insurance",
+          "back": "seguro-viagem",
+          "example": "I bought travel insurance in case my flight gets cancelled.",
+          "phonetic": "/ˈtrævl ɪnˈʃʊrəns/",
+          "notes": null
+        }
+      ]
+    },
+    {
+      "key": "travel-advanced",
+      "level": "advanced",
+      "name": {
+        "en": "Wanderlust and complaints",
+        "pt-BR": "Espírito viajante e reclamações"
+      },
+      "description": {
+        "en": "Idioms, polite complaints and formal requests for confident, experienced travellers.",
+        "pt-BR": "Expressões idiomáticas, reclamações educadas e pedidos formais para viajantes experientes."
+      },
+      "cards": [
+        {
+          "front": "off the beaten track",
+          "back": "fora do roteiro turístico; longe do circuito",
+          "example": "We found a tiny village off the beaten track.",
+          "phonetic": null,
+          "notes": "Também se escreve \"off the beaten path\"."
+        },
+        {
+          "front": "itchy feet",
+          "back": "vontade de viajar; coceira de estrada",
+          "example": "After a year at the same desk, I'm getting itchy feet.",
+          "phonetic": "/ˌɪtʃi ˈfiːt/",
+          "notes": "Informal. Usado com \"have\" ou \"get\": \"I've got itchy feet\"."
+        },
+        {
+          "front": "wanderlust",
+          "back": "desejo de viajar; vontade de conhecer o mundo",
+          "example": "Her wanderlust took her to forty countries before she turned thirty.",
+          "phonetic": "/ˈwɑːndɚˌlʌst/",
+          "notes": null
+        },
+        {
+          "front": "get away from it all",
+          "back": "fugir da rotina; espairecer",
+          "example": "We booked a cabin in the mountains to get away from it all.",
+          "phonetic": null,
+          "notes": null
+        },
+        {
+          "front": "in the middle of nowhere",
+          "back": "no meio do nada; no fim do mundo",
+          "example": "Our rental car broke down in the middle of nowhere.",
+          "phonetic": null,
+          "notes": null
+        },
+        {
+          "front": "tourist trap",
+          "back": "armadilha para turistas",
+          "example": "That restaurant by the cathedral is a tourist trap, so avoid it.",
+          "phonetic": "/ˈtʊrɪst ˌtræp/",
+          "notes": null
+        },
+        {
+          "front": "lodge a complaint",
+          "back": "fazer uma reclamação formal",
+          "example": "I'd like to lodge a complaint about the noise from the room next door.",
+          "phonetic": "/lɑːdʒ ə kəmˈpleɪnt/",
+          "notes": "Formal. No dia a dia, \"make a complaint\" é mais comum."
+        },
+        {
+          "front": "would it be possible to",
+          "back": "seria possível...? (pedido formal)",
+          "example": "Would it be possible to move to a quieter room, please?",
+          "phonetic": null,
+          "notes": "Mais formal e educado que \"Can I...?\"."
+        },
+        {
+          "front": "complimentary",
+          "back": "gratuito; cortesia da casa",
+          "example": "The hotel offers complimentary breakfast to all guests staying more than two nights.",
+          "phonetic": "/ˌkɑːmpləˈmentri/",
+          "notes": "Em hotéis significa \"de cortesia\", não \"complementar\"."
+        },
+        {
+          "front": "fully booked",
+          "back": "lotado; sem vagas",
+          "example": "I'm sorry, the hotel is fully booked this weekend.",
+          "phonetic": "/ˌfʊli ˈbʊkt/",
+          "notes": null
+        },
+        {
+          "front": "rip-off",
+          "back": "roubo; preço abusivo",
+          "example": "Forty dollars for a bottle of water is a total rip-off.",
+          "phonetic": "/ˈrɪp ˌɔːf/",
+          "notes": "Informal."
+        },
+        {
+          "front": "overcharge",
+          "back": "cobrar a mais",
+          "example": "I think the taxi driver overcharged us for the short ride.",
+          "phonetic": "/ˌoʊvɚˈtʃɑːrdʒ/",
+          "notes": null
+        },
+        {
+          "front": "red-eye",
+          "back": "voo noturno (que chega de madrugada)",
+          "example": "We took the red-eye from Seattle and landed in Boston at dawn.",
+          "phonetic": "/ˈred ˌaɪ/",
+          "notes": "Típico dos EUA: voo noturno em que se dorme pouco."
+        },
+        {
+          "front": "layover",
+          "back": "escala (com espera entre voos)",
+          "example": "I have a six-hour layover in Dallas before the flight home.",
+          "phonetic": "/ˈleɪˌoʊvɚ/",
+          "notes": "\"Layover\" é uma espera curta; \"stopover\" costuma ser uma parada mais longa, às vezes com passeio."
+        },
+        {
+          "front": "travel light",
+          "back": "viajar com pouca bagagem",
+          "example": "I always travel light and never check a bag.",
+          "phonetic": "/ˌtrævl ˈlaɪt/",
+          "notes": null
+        }
+      ]
+    }
+  ]
+}

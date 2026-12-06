@@ -1,0 +1,362 @@
+{
+  "topic": "everyday",
+  "decks": [
+    {
+      "key": "everyday-basic",
+      "level": "basic",
+      "name": {
+        "en": "Home, Time and Weather",
+        "pt-BR": "Casa, rotina e tempo"
+      },
+      "description": {
+        "en": "Simple words for your home, your daily routine, the time and the weather.",
+        "pt-BR": "Palavras simples para casa, rotina diária, horas e clima."
+      },
+      "cards": [
+        {
+          "front": "kitchen",
+          "back": "cozinha",
+          "example": "We usually eat breakfast together in the kitchen on Sundays.",
+          "phonetic": "/ˈkɪtʃən/",
+          "notes": null
+        },
+        {
+          "front": "bedroom",
+          "back": "quarto",
+          "example": "My bedroom has a small desk by the window.",
+          "phonetic": "/ˈbɛdruːm/",
+          "notes": null
+        },
+        {
+          "front": "key",
+          "back": "chave",
+          "example": "I can't find my keys, so I'm going to be late.",
+          "phonetic": "/kiː/",
+          "notes": null
+        },
+        {
+          "front": "wake up",
+          "back": "acordar",
+          "example": "I wake up at seven every morning and make some coffee.",
+          "phonetic": "/weɪk ʌp/",
+          "notes": null
+        },
+        {
+          "front": "take a shower",
+          "back": "tomar banho",
+          "example": "I take a shower before breakfast every day.",
+          "phonetic": "/teɪk ə ˈʃaʊɚ/",
+          "notes": "Em inglês se usa \"take\", não \"make\"."
+        },
+        {
+          "front": "breakfast",
+          "back": "café da manhã",
+          "example": "I usually have eggs and coffee for breakfast.",
+          "phonetic": "/ˈbrɛkfəst/",
+          "notes": null
+        },
+        {
+          "front": "get dressed",
+          "back": "vestir-se; se arrumar",
+          "example": "I get dressed and leave home at eight.",
+          "phonetic": "/ɡɛt ˈdrɛst/",
+          "notes": null
+        },
+        {
+          "front": "go to bed",
+          "back": "ir para a cama; ir dormir",
+          "example": "I go to bed around eleven on weekdays.",
+          "phonetic": "/ɡoʊ tə ˈbɛd/",
+          "notes": null
+        },
+        {
+          "front": "o'clock",
+          "back": "horas (hora cheia); em ponto",
+          "example": "The little shop near my house opens at nine o'clock.",
+          "phonetic": "/əˈklɑːk/",
+          "notes": "Só se usa com horas cheias: \"nine o'clock\", nunca \"nine-thirty o'clock\"."
+        },
+        {
+          "front": "half past",
+          "back": "e meia",
+          "example": "It's half past two, so we're a little late.",
+          "phonetic": "/ˌhæf ˈpæst/",
+          "notes": null
+        },
+        {
+          "front": "early",
+          "back": "cedo",
+          "example": "I like to get up early on Saturdays.",
+          "phonetic": "/ˈɝːli/",
+          "notes": null
+        },
+        {
+          "front": "weekend",
+          "back": "fim de semana",
+          "example": "I usually visit my parents on the weekend.",
+          "phonetic": "/ˈwiːkɛnd/",
+          "notes": "Nos EUA: \"on the weekend\"; no Reino Unido: \"at the weekend\"."
+        },
+        {
+          "front": "sunny",
+          "back": "ensolarado",
+          "example": "It is sunny today, so let's have lunch outside.",
+          "phonetic": "/ˈsʌni/",
+          "notes": null
+        },
+        {
+          "front": "rain",
+          "back": "chuva; chover",
+          "example": "It's going to rain this afternoon, so take an umbrella.",
+          "phonetic": "/reɪn/",
+          "notes": null
+        },
+        {
+          "front": "cloudy",
+          "back": "nublado",
+          "example": "It is cloudy this morning, but it may clear up later.",
+          "phonetic": "/ˈklaʊdi/",
+          "notes": null
+        }
+      ]
+    },
+    {
+      "key": "everyday-intermediate",
+      "level": "intermediate",
+      "name": {
+        "en": "Errands, Small Talk and Phrasal Verbs",
+        "pt-BR": "Tarefas, papo e phrasal verbs"
+      },
+      "description": {
+        "en": "Handle errands, chat with people and use the phrasal verbs you hear every day.",
+        "pt-BR": "Resolva tarefas, bata papo e use os phrasal verbs que você ouve todos os dias."
+      },
+      "cards": [
+        {
+          "front": "run errands",
+          "back": "fazer pequenas tarefas na rua; resolver coisas",
+          "example": "I need to run a few errands before dinner.",
+          "phonetic": "/rʌn ˈɛrəndz/",
+          "notes": "\"Errand\" é uma tarefa curta fora de casa, como ir ao banco ou ao mercado."
+        },
+        {
+          "front": "run out of",
+          "back": "ficar sem; acabar",
+          "example": "We're about to run out of milk, so add it to the list.",
+          "phonetic": "/ˈrʌn aʊt əv/",
+          "notes": "\"Acabou o leite\" = \"We ran out of milk\"."
+        },
+        {
+          "front": "pick up",
+          "back": "buscar; pegar",
+          "example": "Can you pick up the kids from school at five?",
+          "phonetic": "/ˈpɪk ʌp/",
+          "notes": null
+        },
+        {
+          "front": "turn down",
+          "back": "recusar; abaixar (volume)",
+          "example": "They offered me the job, but I had to turn it down.",
+          "phonetic": "/ˈtɝːn daʊn/",
+          "notes": null
+        },
+        {
+          "front": "figure out",
+          "back": "descobrir; entender",
+          "example": "I can't figure out how to use this new coffee machine.",
+          "phonetic": "/ˈfɪɡjɚ aʊt/",
+          "notes": null
+        },
+        {
+          "front": "look for",
+          "back": "procurar",
+          "example": "I'm looking for my phone; have you seen it?",
+          "phonetic": "/ˈlʊk fɔːr/",
+          "notes": "\"Look for\" é procurar; \"look at\" é olhar para."
+        },
+        {
+          "front": "drop off",
+          "back": "deixar (alguém ou algo em algum lugar)",
+          "example": "I'll drop off the package at the post office on my way.",
+          "phonetic": "/ˈdrɑːp ɔːf/",
+          "notes": null
+        },
+        {
+          "front": "catch up",
+          "back": "colocar o papo em dia; recuperar o atraso",
+          "example": "Let's grab a coffee and catch up this weekend.",
+          "phonetic": "/ˈkætʃ ʌp/",
+          "notes": null
+        },
+        {
+          "front": "give up",
+          "back": "desistir",
+          "example": "Don't give up on your English; you are almost there.",
+          "phonetic": "/ˈɡɪv ʌp/",
+          "notes": null
+        },
+        {
+          "front": "call back",
+          "back": "retornar a ligação",
+          "example": "I'm busy now, but I'll call you back in ten minutes.",
+          "phonetic": "/ˈkɔːl bæk/",
+          "notes": null
+        },
+        {
+          "front": "how's it going?",
+          "back": "e aí, tudo bem?",
+          "example": "Hi Sam, how's it going? Long time no see.",
+          "phonetic": "/haʊz ɪt ˈɡoʊɪŋ/",
+          "notes": "Cumprimento informal. Respostas comuns: \"Good, you?\" ou \"Not bad\"."
+        },
+        {
+          "front": "nice to meet you",
+          "back": "prazer em conhecer você",
+          "example": "It's nice to meet you; I've heard a lot about you.",
+          "phonetic": null,
+          "notes": null
+        },
+        {
+          "front": "what do you do?",
+          "back": "o que você faz (da vida)?",
+          "example": "She asked, \"What do you do?\" and I said I teach English.",
+          "phonetic": null,
+          "notes": "Pergunta sobre profissão, não sobre o que se está fazendo agora."
+        },
+        {
+          "front": "sounds good",
+          "back": "combinado; parece ótimo",
+          "example": "Dinner at seven on Friday? Sounds good to me, see you then.",
+          "phonetic": "/ˈsaʊndz ɡʊd/",
+          "notes": null
+        },
+        {
+          "front": "take care of",
+          "back": "cuidar de",
+          "example": "I have to take care of my neighbor's cat this week.",
+          "phonetic": "/teɪk ˈkɛr əv/",
+          "notes": null
+        }
+      ]
+    },
+    {
+      "key": "everyday-advanced",
+      "level": "advanced",
+      "name": {
+        "en": "Idioms for Real Life",
+        "pt-BR": "Expressões para o dia a dia"
+      },
+      "description": {
+        "en": "Sound more natural with idioms and expressions people use all the time.",
+        "pt-BR": "Soe mais natural com expressões e idiomas que as pessoas usam o tempo todo."
+      },
+      "cards": [
+        {
+          "front": "call it a day",
+          "back": "encerrar o expediente; dar por encerrado",
+          "example": "We've been working for ten hours, so let's call it a day.",
+          "phonetic": null,
+          "notes": null
+        },
+        {
+          "front": "it's not my cup of tea",
+          "back": "não é a minha praia; não faz meu estilo",
+          "example": "Honestly, it's not my cup of tea; I prefer quiet places.",
+          "phonetic": null,
+          "notes": null
+        },
+        {
+          "front": "for good",
+          "back": "para sempre; de vez",
+          "example": "She left the city for good last spring.",
+          "phonetic": "/fɔːr ˈɡʊd/",
+          "notes": "Não significa \"para o bem\"."
+        },
+        {
+          "front": "once in a blue moon",
+          "back": "muito raramente; de vez em nunca",
+          "example": "We eat out once in a blue moon because cooking at home is cheaper.",
+          "phonetic": null,
+          "notes": null
+        },
+        {
+          "front": "hit the sack",
+          "back": "ir dormir; cair na cama",
+          "example": "I'm exhausted, so I'm going to hit the sack.",
+          "phonetic": "/hɪt ðə ˈsæk/",
+          "notes": "Informal."
+        },
+        {
+          "front": "piece of cake",
+          "back": "moleza; mamão com açúcar",
+          "example": "The exam was a piece of cake, so I finished early.",
+          "phonetic": "/ˌpiːs əv ˈkeɪk/",
+          "notes": null
+        },
+        {
+          "front": "on the same page",
+          "back": "de acordo; alinhados",
+          "example": "Before we start, let's make sure we're all on the same page.",
+          "phonetic": "/ɑːn ðə seɪm ˈpeɪdʒ/",
+          "notes": null
+        },
+        {
+          "front": "in the long run",
+          "back": "a longo prazo",
+          "example": "Saving a little each month pays off in the long run.",
+          "phonetic": "/ɪn ðə lɔːŋ ˈrʌn/",
+          "notes": null
+        },
+        {
+          "front": "take for granted",
+          "back": "não dar valor; dar como certo",
+          "example": "Many people in big cities take clean water for granted every day.",
+          "phonetic": "/teɪk fɔːr ˈɡræntɪd/",
+          "notes": "Estrutura: \"take something/someone for granted\"."
+        },
+        {
+          "front": "get the hang of",
+          "back": "pegar o jeito de",
+          "example": "It took a week, but I finally got the hang of the new app.",
+          "phonetic": "/ɡɛt ðə ˈhæŋ əv/",
+          "notes": null
+        },
+        {
+          "front": "out of the blue",
+          "back": "do nada; de repente",
+          "example": "My old friend called me out of the blue yesterday.",
+          "phonetic": "/aʊt əv ðə ˈbluː/",
+          "notes": null
+        },
+        {
+          "front": "keep an eye on",
+          "back": "ficar de olho em",
+          "example": "Could you keep an eye on my bag for a minute?",
+          "phonetic": "/ˈkiːp ən ˈaɪ ɑːn/",
+          "notes": null
+        },
+        {
+          "front": "a blessing in disguise",
+          "back": "males que vêm para bem; bênção disfarçada",
+          "example": "Losing that job was a blessing in disguise; I found a better one.",
+          "phonetic": "/ə ˈblɛsɪŋ ɪn dɪsˈɡaɪz/",
+          "notes": null
+        },
+        {
+          "front": "cost an arm and a leg",
+          "back": "custar os olhos da cara",
+          "example": "Living in the city center costs an arm and a leg.",
+          "phonetic": null,
+          "notes": null
+        },
+        {
+          "front": "sooner or later",
+          "back": "mais cedo ou mais tarde",
+          "example": "Sooner or later, you will need to fix that leaky roof.",
+          "phonetic": "/ˌsuːnɚ ɔːr ˈleɪtɚ/",
+          "notes": null
+        }
+      ]
+    }
+  ]
+}

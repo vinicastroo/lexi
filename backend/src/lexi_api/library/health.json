@@ -1,0 +1,362 @@
+{
+  "topic": "health",
+  "decks": [
+    {
+      "key": "health-basic",
+      "level": "basic",
+      "name": {
+        "en": "Feeling Sick: The Basics",
+        "pt-BR": "Primeiros sintomas e cuidados"
+      },
+      "description": {
+        "en": "Body parts, common illnesses and the words you need at the pharmacy.",
+        "pt-BR": "Partes do corpo, doenças comuns e as palavras que você usa na farmácia."
+      },
+      "cards": [
+        {
+          "front": "head",
+          "back": "cabeça",
+          "example": "My head hurts, so I am going to lie down for a while.",
+          "phonetic": "/hɛd/",
+          "notes": null
+        },
+        {
+          "front": "stomach",
+          "back": "estômago; barriga",
+          "example": "My stomach hurts after I eat too much pizza.",
+          "phonetic": "/ˈstʌmək/",
+          "notes": "O \"ch\" soa como /k/: não é \"estomatch\"."
+        },
+        {
+          "front": "throat",
+          "back": "garganta",
+          "example": "My throat is dry, so I need a glass of water.",
+          "phonetic": "/θroʊt/",
+          "notes": null
+        },
+        {
+          "front": "knee",
+          "back": "joelho",
+          "example": "She hurt her knee when she fell off her bike.",
+          "phonetic": "/niː/",
+          "notes": "O \"k\" é mudo: pronuncia-se \"ni\"."
+        },
+        {
+          "front": "fever",
+          "back": "febre",
+          "example": "The child has a fever, so she is staying home today.",
+          "phonetic": "/ˈfiːvɚ/",
+          "notes": null
+        },
+        {
+          "front": "cough",
+          "back": "tosse; tossir",
+          "example": "I have a bad cough that keeps me awake at night.",
+          "phonetic": "/kɔːf/",
+          "notes": "O \"gh\" soa como /f/."
+        },
+        {
+          "front": "headache",
+          "back": "dor de cabeça",
+          "example": "I get a headache when I stare at my phone too long.",
+          "phonetic": "/ˈhɛdeɪk/",
+          "notes": null
+        },
+        {
+          "front": "sore throat",
+          "back": "dor de garganta",
+          "example": "I woke up with a sore throat and a stuffy nose.",
+          "phonetic": "/ˌsɔːr ˈθroʊt/",
+          "notes": null
+        },
+        {
+          "front": "runny nose",
+          "back": "nariz escorrendo; coriza",
+          "example": "I have a runny nose and I need more tissues.",
+          "phonetic": "/ˌrʌni ˈnoʊz/",
+          "notes": null
+        },
+        {
+          "front": "medicine",
+          "back": "remédio; medicamento",
+          "example": "The label says to take this medicine with food.",
+          "phonetic": "/ˈmɛdɪsɪn/",
+          "notes": "\"Medicine\" também significa a ciência/curso de Medicina."
+        },
+        {
+          "front": "pharmacy",
+          "back": "farmácia",
+          "example": "There is a pharmacy next to the supermarket on my street.",
+          "phonetic": "/ˈfɑːrməsi/",
+          "notes": "Nos EUA também se diz \"drugstore\"."
+        },
+        {
+          "front": "prescription",
+          "back": "receita médica",
+          "example": "You need a prescription to buy this kind of medicine.",
+          "phonetic": "/prɪˈskrɪpʃən/",
+          "notes": "Receita de bolo é \"recipe\", não \"prescription\"."
+        },
+        {
+          "front": "bandage",
+          "back": "curativo; atadura",
+          "example": "She put a bandage on the cut on her finger.",
+          "phonetic": "/ˈbændɪdʒ/",
+          "notes": null
+        },
+        {
+          "front": "cold",
+          "back": "resfriado; frio",
+          "example": "I think I caught a cold at the office last week.",
+          "phonetic": "/koʊld/",
+          "notes": "\"Have a cold\" = estar resfriado; \"It's cold\" = está frio."
+        },
+        {
+          "front": "allergy",
+          "back": "alergia",
+          "example": "I have an allergy to dust, so I sneeze a lot.",
+          "phonetic": "/ˈælɚdʒi/",
+          "notes": "O \"g\" soa como /dʒ/."
+        }
+      ]
+    },
+    {
+      "key": "health-intermediate",
+      "level": "intermediate",
+      "name": {
+        "en": "At the Doctor and Staying Active",
+        "pt-BR": "No consultório e em movimento"
+      },
+      "description": {
+        "en": "Book a visit, describe symptoms and talk about exercise, sleep and key phrasal verbs.",
+        "pt-BR": "Marque uma consulta, descreva sintomas e fale de exercício, sono e phrasal verbs essenciais."
+      },
+      "cards": [
+        {
+          "front": "make an appointment",
+          "back": "marcar uma consulta",
+          "example": "I would like to make an appointment with Dr. Silva for Monday.",
+          "phonetic": "/meɪk ən əˈpɔɪntmənt/",
+          "notes": "\"Appointment\" não é \"apontamento\": é compromisso marcado."
+        },
+        {
+          "front": "check-up",
+          "back": "consulta de rotina; check-up",
+          "example": "I have a yearly check-up with my family doctor in May.",
+          "phonetic": "/ˈtʃɛk ʌp/",
+          "notes": null
+        },
+        {
+          "front": "symptom",
+          "back": "sintoma",
+          "example": "A sore throat is often the first symptom of a cold.",
+          "phonetic": "/ˈsɪmptəm/",
+          "notes": null
+        },
+        {
+          "front": "side effect",
+          "back": "efeito colateral",
+          "example": "One side effect of this medicine can be a dry mouth.",
+          "phonetic": "/ˈsaɪd ɪˌfɛkt/",
+          "notes": null
+        },
+        {
+          "front": "work out",
+          "back": "malhar; fazer exercício",
+          "example": "I work out at the gym three times a week.",
+          "phonetic": "/ˈwɜːrk aʊt/",
+          "notes": "Também significa \"dar certo\" (\"Things worked out\")."
+        },
+        {
+          "front": "come down with",
+          "back": "pegar (uma doença); ficar doente",
+          "example": "I hope I don't come down with the flu before the trip.",
+          "phonetic": "/ˈkʌm daʊn wɪθ/",
+          "notes": "Usado com doenças: \"come down with a cold\"."
+        },
+        {
+          "front": "throw up",
+          "back": "vomitar",
+          "example": "I felt so sick that I thought I would throw up.",
+          "phonetic": "/ˈθroʊ ʌp/",
+          "notes": "Informal. Em contexto formal, use \"vomit\"."
+        },
+        {
+          "front": "get over",
+          "back": "superar; se recuperar de",
+          "example": "It took me a week to get over the flu.",
+          "phonetic": "/ˈɡɛt ˌoʊvɚ/",
+          "notes": null
+        },
+        {
+          "front": "pass out",
+          "back": "desmaiar",
+          "example": "It was so hot that a few people passed out in the line.",
+          "phonetic": "/ˈpæs aʊt/",
+          "notes": null
+        },
+        {
+          "front": "cut down on",
+          "back": "reduzir; diminuir",
+          "example": "I am trying to cut down on sugar and fried food.",
+          "phonetic": "/ˈkʌt daʊn ɑːn/",
+          "notes": null
+        },
+        {
+          "front": "wear off",
+          "back": "passar (o efeito); perder o efeito",
+          "example": "The painkiller will wear off in a few hours.",
+          "phonetic": "/ˈwɛr ɔːf/",
+          "notes": null
+        },
+        {
+          "front": "fill a prescription",
+          "back": "comprar o remédio da receita na farmácia",
+          "example": "I need to fill a prescription before the pharmacy closes.",
+          "phonetic": "/fɪl ə prɪˈskrɪpʃən/",
+          "notes": "Em português: \"aviar uma receita\"."
+        },
+        {
+          "front": "stay up late",
+          "back": "dormir tarde; ficar acordado até tarde",
+          "example": "I try not to stay up late on weeknights.",
+          "phonetic": "/steɪ ʌp leɪt/",
+          "notes": null
+        },
+        {
+          "front": "sleep in",
+          "back": "dormir até mais tarde",
+          "example": "On Sundays I like to sleep in and have a slow breakfast.",
+          "phonetic": "/ˈsliːp ɪn/",
+          "notes": null
+        },
+        {
+          "front": "get enough sleep",
+          "back": "dormir o suficiente",
+          "example": "Most adults need to get enough sleep to feel rested.",
+          "phonetic": "/ɡɛt ɪˈnʌf sliːp/",
+          "notes": null
+        }
+      ]
+    },
+    {
+      "key": "health-advanced",
+      "level": "advanced",
+      "name": {
+        "en": "Wellbeing and Health Idioms",
+        "pt-BR": "Bem-estar e expressões de saúde"
+      },
+      "description": {
+        "en": "Talk about burnout, recovery and wellbeing with the idioms native speakers really use.",
+        "pt-BR": "Fale sobre burnout, recuperação e bem-estar com as expressões que os nativos realmente usam."
+      },
+      "cards": [
+        {
+          "front": "burnout",
+          "back": "esgotamento; burnout",
+          "example": "After months of overtime, she was close to burnout.",
+          "phonetic": "/ˈbɜːrnaʊt/",
+          "notes": null
+        },
+        {
+          "front": "under the weather",
+          "back": "meio doente; indisposto",
+          "example": "I'm feeling a bit under the weather today, so I'll stay in.",
+          "phonetic": "/ˌʌndɚ ðə ˈwɛðɚ/",
+          "notes": "Não é \"debaixo do tempo\": significa não se sentir bem."
+        },
+        {
+          "front": "on the mend",
+          "back": "em recuperação; melhorando",
+          "example": "My grandfather broke his hip, but he is on the mend.",
+          "phonetic": "/ɑːn ðə ˈmɛnd/",
+          "notes": null
+        },
+        {
+          "front": "run-down",
+          "back": "esgotado; sem energia",
+          "example": "I've been feeling run-down since the start of winter.",
+          "phonetic": "/ˌrʌn ˈdaʊn/",
+          "notes": null
+        },
+        {
+          "front": "bounce back",
+          "back": "se recuperar; dar a volta por cima",
+          "example": "Kids usually bounce back quickly after a cold.",
+          "phonetic": "/ˈbaʊns bæk/",
+          "notes": null
+        },
+        {
+          "front": "take a toll",
+          "back": "cobrar seu preço; desgastar",
+          "example": "Long hours at work can take a toll on your health.",
+          "phonetic": "/teɪk ə ˈtoʊl/",
+          "notes": "Normalmente seguido de \"on\": \"take a toll on\"."
+        },
+        {
+          "front": "burn the candle at both ends",
+          "back": "se matar de trabalhar; não descansar",
+          "example": "He burns the candle at both ends, working all day and studying at night.",
+          "phonetic": null,
+          "notes": null
+        },
+        {
+          "front": "a clean bill of health",
+          "back": "atestado de saúde perfeita; saúde em dia",
+          "example": "The doctor gave him a clean bill of health after the tests.",
+          "phonetic": null,
+          "notes": null
+        },
+        {
+          "front": "peace of mind",
+          "back": "tranquilidade; paz de espírito",
+          "example": "Regular exercise gives me peace of mind after a stressful week.",
+          "phonetic": "/ˌpiːs əv ˈmaɪnd/",
+          "notes": null
+        },
+        {
+          "front": "mental health day",
+          "back": "dia de folga para cuidar da saúde mental",
+          "example": "I took a mental health day to rest and reset.",
+          "phonetic": "/ˈmɛntəl ˈhɛlθ deɪ/",
+          "notes": null
+        },
+        {
+          "front": "cope with",
+          "back": "lidar com; enfrentar",
+          "example": "It is hard to cope with stress when you never rest.",
+          "phonetic": "/ˈkoʊp wɪθ/",
+          "notes": null
+        },
+        {
+          "front": "chronic",
+          "back": "crônico",
+          "example": "She lives with chronic back pain but stays active.",
+          "phonetic": "/ˈkrɑːnɪk/",
+          "notes": null
+        },
+        {
+          "front": "in good shape",
+          "back": "em boa forma",
+          "example": "He is in good shape for his age.",
+          "phonetic": "/ɪn ɡʊd ˈʃeɪp/",
+          "notes": null
+        },
+        {
+          "front": "fit as a fiddle",
+          "back": "saudável como um touro; em ótima forma",
+          "example": "After the holiday I felt as fit as a fiddle.",
+          "phonetic": null,
+          "notes": "Expressão idiomática; \"fiddle\" é violino."
+        },
+        {
+          "front": "wellbeing",
+          "back": "bem-estar",
+          "example": "Good sleep is important for your wellbeing and your mood.",
+          "phonetic": "/ˈwɛlˌbiːɪŋ/",
+          "notes": "Também escrito \"well-being\"."
+        }
+      ]
+    }
+  ]
+}

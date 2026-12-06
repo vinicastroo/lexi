@@ -36,11 +36,11 @@ describe('Mascot, CoverArt, CoverTile', () => {
     ).toBe('var(--color-fg)')
   })
 
-  it('Mascot ink tone inverts the eyes and drops the old face variable', () => {
+  it('Mascot ink tone inverts the eyes and sets no pupil or face variable', () => {
     const { container } = render(<Mascot tone="ink" />)
     const style = (container.firstElementChild as HTMLElement).style
     expect(style.getPropertyValue('--mascot-eye')).toBe('var(--color-bg)')
-    expect(style.getPropertyValue('--mascot-pupil')).toBe('var(--color-fg)')
+    expect(style.getPropertyValue('--mascot-pupil')).toBe('')
     expect(style.getPropertyValue('--mascot-face')).toBe('')
   })
 

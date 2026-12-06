@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Lexi">
   <!-- Lexi, the mascot: a flashcard standing on its little feet in front of another card (a deck).
-       Face = two eyes only (white with dark pupils), like the kettlebell reference: no mouth, no cheeks.
+       Face = two plain white eyes only: no pupils, no mouth, no cheeks (owner, 2026-12-06).
        Colours from tokens: --mascot-body (accent), --mascot-back (illo peach),
-       --mascot-eye (illo highlight), --mascot-pupil (illo ink). Approved 2026-12-06. -->
+       --mascot-eye (illo highlight). Approved 2026-12-06. -->
   <ellipse cx="64" cy="120" rx="34" ry="4.5" fill="var(--color-illo-shadow)"/>
   <rect x="46" y="8" width="62" height="84" rx="15" transform="rotate(12 77 50)" fill="var(--mascot-back, var(--color-illo-peach))"/>
   <ellipse cx="47" cy="111" rx="9" ry="6" fill="var(--mascot-body, var(--color-accent))"/>
@@ -10,6 +10,4 @@
   <rect x="25" y="16" width="74" height="92" rx="17" fill="var(--mascot-body, var(--color-accent))"/>
   <ellipse cx="50" cy="60" rx="9" ry="12" fill="var(--mascot-eye, var(--color-illo-highlight))"/>
   <ellipse cx="74" cy="60" rx="9" ry="12" fill="var(--mascot-eye, var(--color-illo-highlight))"/>
-  <circle cx="53.5" cy="64.5" r="5.5" fill="var(--mascot-pupil, var(--color-illo-ink))"/>
-  <circle cx="77.5" cy="64.5" r="5.5" fill="var(--mascot-pupil, var(--color-illo-ink))"/>
 </svg>

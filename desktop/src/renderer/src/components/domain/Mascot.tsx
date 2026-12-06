@@ -38,7 +38,6 @@ const TONES: Record<MascotTone, CSSProperties> = {
   ink: {
     '--mascot-body': 'var(--color-fg)',
     '--mascot-eye': 'var(--color-bg)',
-    '--mascot-pupil': 'var(--color-fg)',
   } as CSSProperties,
 }
 

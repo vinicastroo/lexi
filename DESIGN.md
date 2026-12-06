@@ -20,7 +20,7 @@ Proposed by Claude and approved by the owner on 2026-12-06, with the accent chan
 - Accent: turquoise green, for the logo, progress and highlights. Orange is kept only for the streak flame.
 - One colour per deck, from an 8 hue palette, like Arc's colour per space.
 - Fonts: Plus Jakarta Sans for the interface; Bricolage Grotesque for the word on a card and big numbers. Both bundled with the app, no CDN.
-- Mascot and logo: Lexi, a cute flashcard standing on its little feet in front of another card (a deck). The face is only two eyes (white with dark pupils), no mouth and no cheeks. A bold, minimal silhouette with expressions (idea from a kettlebell mascot reference the owner shared), turquoise or ink, peach card behind. Appears in the logo, the app icon and a few moments only: starting, empty states, session complete.
+- Mascot and logo: Lexi, a cute flashcard standing on its little feet in front of another card (a deck). The face is only two plain white eyes: no pupils, no mouth and no cheeks. A bold, minimal silhouette with expressions (idea from a kettlebell mascot reference the owner shared), turquoise or ink, peach card behind. Appears in the logo, the app icon and a few moments only: starting, empty states, session complete.
 - Deck covers: a cozy illustration set (flat, chunky, rounded objects, own palette `--color-illo-*`), one per environment plus extras for custom decks. No faces on covers, so the mascot stays special.
 - UI icons: Lucide, outline, 1.75 stroke. Illustrations and UI icons never mix.
 - Design system source: `desktop/src/renderer/src/styles/tokens.css` (guide: `design/guide-foundations.html`).
@@ -67,6 +67,7 @@ Proposed by Claude and approved by the owner on 2026-12-06, with the accent chan
 - 2026-12-06 · Thin scrollbars in token colours · the platform's grey bars looked like the dated apps we avoid.
 - 2026-12-06 · Mascot redrawn as a flashcard: direction B "card stack" from three options, standing on little feet (replaces the speech bubble) · owner: "the chat bubble reads as a chat app; it could be a card". Pending the owner's look at the full expression set.
 - 2026-12-06 · The mascot's face is two eyes only, no mouth and no cheeks · owner: "just the two eyes, like the kettlebell"; emotion comes from the eye shapes.
+- 2026-12-06 · The eyes are plain white, with no pupils · owner: "sem o preto do olho". Expressions now come only from the eye outline (round for wow, arcs for happy and sleepy, a glance up and left for think).
 
 ## Open questions
 - A native speaker should review the 360 library cards (translations and IPA were checked by the content agents and spot-checked, not by a human teacher).

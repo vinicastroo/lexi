@@ -80,16 +80,18 @@ export function getApi() {
   return client
 }
 
-type FetchResult<T> =
-  | { data: T; error?: never; response: Response }
-  | { data?: never; error: unknown; response: Response }
+/** Any openapi-fetch result: a success branch with `data`, an error branch with `error`. */
+type FetchResult = { data?: unknown; error?: unknown; response: Response }
+
+/** The data type of the success branch (the error branch never reaches the caller). */
+type SuccessData<R> = R extends { data: infer D; error?: never } ? D : never
 
 /** Returns `data` or throws an `ApiError`. 204 responses give `undefined`. */
-export function unwrap<T>(result: FetchResult<T>): T {
+export function unwrap<R extends FetchResult>(result: R): SuccessData<R> {
   if (result.error !== undefined) {
     throw ApiError.fromBody(result.response.status, result.error)
   }
-  return result.data as T
+  return result.data as SuccessData<R>
 }
 
 /**

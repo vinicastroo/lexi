@@ -9,6 +9,17 @@ import { navKeyFor } from './nav-key'
 import { createQueryClient } from './query-client'
 import { appRoutes, boardsEnabled } from './routes'
 
+// These tests check routing and layout (shell vs full screen), not the screens
+// themselves: each feature has its own tests. Pages are replaced by headings.
+vi.mock('@/features/today', () => ({ TodayPage: () => <h1>Today</h1> }))
+vi.mock('@/features/decks', () => ({ DecksPage: () => <h1>Decks</h1>, NewDeckDialog: () => null }))
+vi.mock('@/features/deck', () => ({ DeckPage: () => <h1>Deck</h1> }))
+vi.mock('@/features/library', () => ({ LibraryPage: () => <h1>Library</h1> }))
+vi.mock('@/features/stats', () => ({ StatsPage: () => <h1>Stats</h1> }))
+vi.mock('@/features/settings', () => ({ SettingsPage: () => <h1>Settings</h1> }))
+vi.mock('@/features/study', () => ({ StudyPage: () => <h1>Study</h1> }))
+vi.mock('@/features/session', () => ({ SessionPage: () => <h1>Session complete</h1> }))
+
 const json = (body: unknown, status = 200) =>
   new Response(JSON.stringify(body), { status, headers: { 'content-type': 'application/json' } })
 

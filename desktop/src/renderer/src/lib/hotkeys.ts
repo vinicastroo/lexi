@@ -54,8 +54,22 @@ export function isTypingTarget(target: EventTarget | null): boolean {
     editable === 'plaintext-only'
   )
     return true
-  return ['INPUT', 'TEXTAREA', 'SELECT'].includes(target.tagName)
+  if (target instanceof HTMLInputElement) return !NON_TEXT_INPUTS.has(target.type)
+  return target.tagName === 'TEXTAREA' || target.tagName === 'SELECT'
 }
+
+/** Inputs you don't type into: shortcuts keep working while they have focus. */
+const NON_TEXT_INPUTS = new Set([
+  'checkbox',
+  'radio',
+  'button',
+  'submit',
+  'reset',
+  'range',
+  'color',
+  'file',
+  'image',
+])
 
 /**
  * Window-level shortcuts. Ignored while typing in a field unless the binding

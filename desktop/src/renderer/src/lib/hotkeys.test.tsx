@@ -108,4 +108,26 @@ describe('useHotkeys', () => {
     edit.dispatchEvent(new KeyboardEvent('keydown', { key: 'u', bubbles: true }))
     expect(handler).not.toHaveBeenCalled()
   })
+
+  it('keeps shortcuts working while a radio or checkbox has focus', () => {
+    const handler = vi.fn()
+    render(
+      <>
+        <Harness bindings={{ n: handler }} />
+        <input type="radio" aria-label="Basic" />
+        <input type="checkbox" aria-label="Include" />
+        <input type="text" aria-label="Name" />
+      </>,
+    )
+    for (const label of ['Basic', 'Include']) {
+      const input = document.querySelector<HTMLInputElement>(`[aria-label="${label}"]`)!
+      input.focus()
+      input.dispatchEvent(new KeyboardEvent('keydown', { key: 'n', bubbles: true }))
+    }
+    expect(handler).toHaveBeenCalledTimes(2)
+    const text = document.querySelector<HTMLInputElement>('[aria-label="Name"]')!
+    text.focus()
+    text.dispatchEvent(new KeyboardEvent('keydown', { key: 'n', bubbles: true }))
+    expect(handler).toHaveBeenCalledTimes(2)
+  })
 })

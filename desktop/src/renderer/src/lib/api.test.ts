@@ -71,9 +71,9 @@ describe('unwrap', () => {
       error: { detail: { code: 'not_found', message: 'Nope' } },
       response: response(404),
     }
-    expect(() => unwrap<unknown>(result)).toThrowError(ApiError)
+    expect(() => unwrap(result)).toThrowError(ApiError)
     try {
-      unwrap<unknown>(result)
+      unwrap(result)
     } catch (error) {
       expect(error).toMatchObject({ status: 404, code: 'not_found', message: 'Nope' })
     }

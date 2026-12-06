@@ -1,0 +1,186 @@
+/*
+ * App stylesheet: Tailwind v4 on top of the Lexi tokens.
+ *
+ * tokens.css is the single source of truth. The @theme block below only maps
+ * each role to a Tailwind utility (bg-surface, text-fg-muted, border-border,
+ * rounded-lg, shadow-float, font-display, text-word...). Tailwind's default
+ * palette and shadows are removed on purpose: if a class isn't a token, it
+ * doesn't exist. Never use raw hex values or the `dark:` variant; roles
+ * switch theme by themselves through light-dark().
+ */
+@import 'tailwindcss';
+@import '@fontsource-variable/plus-jakarta-sans';
+@import '@fontsource-variable/bricolage-grotesque';
+@import './tokens.css';
+
+@theme inline reference {
+  /* Colour roles */
+  --color-*: initial;
+  --color-bg: var(--color-bg);
+  --color-surface: var(--color-surface);
+  --color-fill-1: var(--color-fill-1);
+  --color-fill-2: var(--color-fill-2);
+  --color-border: var(--color-border);
+  --color-border-hover: var(--color-border-hover);
+  --color-divider: var(--color-divider);
+  --color-fg: var(--color-fg);
+  --color-fg-muted: var(--color-fg-muted);
+  --color-fg-placeholder: var(--color-fg-placeholder);
+  --color-fg-disabled: var(--color-fg-disabled);
+  --color-tint-hover-soft: var(--color-tint-hover-soft);
+  --color-tint-hover: var(--color-tint-hover);
+  --color-tint-selected: var(--color-tint-selected);
+  --color-tint-pressed: var(--color-tint-pressed);
+  --color-primary: var(--color-primary);
+  --color-primary-hover: var(--color-primary-hover);
+  --color-primary-pressed: var(--color-primary-pressed);
+  --color-on-primary: var(--color-on-primary);
+  --color-accent: var(--color-accent);
+  --color-accent-bg: var(--color-accent-bg);
+  --color-accent-text: var(--color-accent-text);
+  --color-streak: var(--color-streak);
+  --color-streak-bg: var(--color-streak-bg);
+  --color-streak-text: var(--color-streak-text);
+  --color-focus: var(--color-focus);
+  --color-overlay: var(--color-overlay);
+  --color-success-strong: var(--color-success-strong);
+  --color-success-bg: var(--color-success-bg);
+  --color-success-text: var(--color-success-text);
+  --color-warn-strong: var(--color-warn-strong);
+  --color-warn-bg: var(--color-warn-bg);
+  --color-warn-text: var(--color-warn-text);
+  --color-danger-strong: var(--color-danger-strong);
+  --color-danger-bg: var(--color-danger-bg);
+  --color-danger-text: var(--color-danger-text);
+  --color-info-strong: var(--color-info-strong);
+  --color-info-bg: var(--color-info-bg);
+  --color-info-text: var(--color-info-text);
+  --color-rate-again-bg: var(--color-rate-again-bg);
+  --color-rate-again-text: var(--color-rate-again-text);
+  --color-rate-again-strong: var(--color-rate-again-strong);
+  --color-rate-hard-bg: var(--color-rate-hard-bg);
+  --color-rate-hard-text: var(--color-rate-hard-text);
+  --color-rate-hard-strong: var(--color-rate-hard-strong);
+  --color-rate-good-bg: var(--color-rate-good-bg);
+  --color-rate-good-text: var(--color-rate-good-text);
+  --color-rate-good-strong: var(--color-rate-good-strong);
+  --color-rate-easy-bg: var(--color-rate-easy-bg);
+  --color-rate-easy-text: var(--color-rate-easy-text);
+  --color-rate-easy-strong: var(--color-rate-easy-strong);
+  --color-deck-tomato-bg: var(--color-deck-tomato-bg);
+  --color-deck-tomato-text: var(--color-deck-tomato-text);
+  --color-deck-tomato-strong: var(--color-deck-tomato-strong);
+  --color-deck-tangerine-bg: var(--color-deck-tangerine-bg);
+  --color-deck-tangerine-text: var(--color-deck-tangerine-text);
+  --color-deck-tangerine-strong: var(--color-deck-tangerine-strong);
+  --color-deck-sunflower-bg: var(--color-deck-sunflower-bg);
+  --color-deck-sunflower-text: var(--color-deck-sunflower-text);
+  --color-deck-sunflower-strong: var(--color-deck-sunflower-strong);
+  --color-deck-lime-bg: var(--color-deck-lime-bg);
+  --color-deck-lime-text: var(--color-deck-lime-text);
+  --color-deck-lime-strong: var(--color-deck-lime-strong);
+  --color-deck-mint-bg: var(--color-deck-mint-bg);
+  --color-deck-mint-text: var(--color-deck-mint-text);
+  --color-deck-mint-strong: var(--color-deck-mint-strong);
+  --color-deck-sky-bg: var(--color-deck-sky-bg);
+  --color-deck-sky-text: var(--color-deck-sky-text);
+  --color-deck-sky-strong: var(--color-deck-sky-strong);
+  --color-deck-grape-bg: var(--color-deck-grape-bg);
+  --color-deck-grape-text: var(--color-deck-grape-text);
+  --color-deck-grape-strong: var(--color-deck-grape-strong);
+  --color-deck-rose-bg: var(--color-deck-rose-bg);
+  --color-deck-rose-text: var(--color-deck-rose-text);
+  --color-deck-rose-strong: var(--color-deck-rose-strong);
+  --color-illo-ink: var(--color-illo-ink);
+  --color-illo-cream: var(--color-illo-cream);
+  --color-illo-butter: var(--color-illo-butter);
+  --color-illo-peach: var(--color-illo-peach);
+  --color-illo-terracotta: var(--color-illo-terracotta);
+  --color-illo-blush: var(--color-illo-blush);
+  --color-illo-sage: var(--color-illo-sage);
+  --color-illo-teal: var(--color-illo-teal);
+  --color-illo-sky: var(--color-illo-sky);
+  --color-illo-lilac: var(--color-illo-lilac);
+  --color-illo-cocoa: var(--color-illo-cocoa);
+  --color-illo-highlight: var(--color-illo-highlight);
+  --color-illo-shadow: var(--color-illo-shadow);
+
+  /* Type */
+  --font-*: initial;
+  --font-sans: var(--font-sans);
+  --font-display: var(--font-display);
+  --font-phonetic: var(--font-phonetic);
+  --font-mono: var(--font-mono);
+  --text-*: initial;
+  --text-caption: var(--text-caption);
+  --text-caption--line-height: var(--leading-caption);
+  --text-small: var(--text-small);
+  --text-small--line-height: var(--leading-small);
+  --text-body: var(--text-body);
+  --text-body--line-height: var(--leading-body);
+  --text-lead: var(--text-lead);
+  --text-lead--line-height: var(--leading-lead);
+  --text-title: var(--text-title);
+  --text-title--line-height: var(--leading-title);
+  --text-heading: var(--text-heading);
+  --text-heading--line-height: var(--leading-heading);
+  --text-hero: var(--text-hero);
+  --text-hero--line-height: var(--leading-hero);
+  --text-word: var(--text-word);
+  --text-word--line-height: var(--leading-word);
+
+  /* Radius */
+  --radius-*: initial;
+  --radius-sm: var(--radius-sm);
+  --radius-md: var(--radius-md);
+  --radius-lg: var(--radius-lg);
+  --radius-xl: var(--radius-xl);
+  --radius-full: var(--radius-full);
+
+  /* Shadows: two strengths, floating things only */
+  --shadow-*: initial;
+  --shadow-float: var(--shadow);
+  --shadow-float-strong: var(--shadow-strong);
+
+  /* Easing (durations: use duration-(--duration-quick) and friends) */
+  --ease-*: initial;
+  --ease-standard: var(--ease-standard);
+  --ease-pop: var(--ease-pop);
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+
+  body {
+    margin: 0;
+    background: var(--color-bg);
+    color: var(--color-fg);
+    font-family: var(--font-sans);
+    font-size: var(--text-body);
+    line-height: var(--leading-body);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  /* The focus ring only shows from the keyboard */
+  :focus {
+    outline: none;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-focus);
+    outline-offset: 2px;
+  }
+
+  ::selection {
+    background: var(--color-accent-bg);
+  }
+
+  ::placeholder {
+    color: var(--color-fg-placeholder);
+  }
+}

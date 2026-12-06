@@ -1,0 +1,34 @@
+# OS and editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Node and Electron
+node_modules/
+desktop/out/
+desktop/release/
+desktop/coverage/
+desktop/playwright-report/
+desktop/test-results/
+*.tsbuildinfo
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+backend/build/
+backend/dist/
+backend/.lexi-data/
+
+# Secrets
+.env
+.env.*
+!.env.example

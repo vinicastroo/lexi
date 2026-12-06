@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Lexi · mascot</title>
+<script>const t=new URLSearchParams(location.search).get('theme'); if(t) document.documentElement.dataset.theme=t</script>
+<link rel="stylesheet" href="guide.css">
+<style>
+  .row{display:grid;grid-template-columns:repeat(8,1fr);gap:var(--space-4)}
+  .cell{display:flex;flex-direction:column;align-items:center;gap:var(--space-2)}
+  .cell .big{width:100%;aspect-ratio:1}
+  .cell small{color:var(--color-fg-muted);font-size:var(--text-small)}
+  .ink{--mascot-body:var(--color-fg)}
+  .sizes{display:flex;align-items:end;gap:var(--space-6);flex-wrap:nowrap}
+  .sizes .s128{width:128px;height:128px}.sizes .s64{width:64px;height:64px}.sizes .s32{width:32px;height:32px}
+  .group{display:flex;align-items:end;gap:var(--space-3)}
+  .lockups{display:flex;gap:var(--space-10);align-items:center;flex-wrap:wrap}
+  .lock{display:inline-flex;align-items:center;gap:14px;font-family:var(--font-display);font-weight:800;letter-spacing:-0.03em;line-height:1}
+  .lock .mk{display:block;flex:none}
+  .lock.l1{font-size:64px}.lock.l1 .mk{width:76px;height:76px}
+  .lock.l2{font-size:40px;gap:10px}.lock.l2 .mk{width:48px;height:48px}
+  .lock.l3{font-size:22px;gap:7px}.lock.l3 .mk{width:28px;height:28px}
+  .tile{width:128px;height:128px;border-radius:30px;background:#fff6e5;display:grid;place-items:center}
+  .tile .m{width:96px;height:96px}
+  .tile img{width:128px;height:128px;display:block}
+  .dark-panel{background:var(--color-bg)}
+</style></head>
+<body><main class="board">
+<header class="board-header"><div><p class="board-kicker">Lexi · illustration</p><h1 class="board-title">Mascot</h1></div>
+<p class="board-note">One bold silhouette, a speech bubble flashcard. Only the face and a few small extras change. Brand colour or ink, used in a few moments only.</p></header>
+
+<section class="section"><h2 class="section-title">Brand, eight expressions</h2>
+<p class="legend">idle, happy, wink, wow, sleepy, cheer, think, love.</p>
+<div class="panel"><div class="row" id="brand"></div></div></section>
+
+<section class="section"><h2 class="section-title">Ink</h2>
+<p class="legend">The same set in ink (<code>--mascot-body: var(--color-fg)</code>), for quiet places and print.</p>
+<div class="panel"><div class="row ink" id="ink"></div></div></section>
+
+<section class="section"><h2 class="section-title">Sizes</h2>
+<p class="legend">128, 64 and 32 px. The face stays readable down to 32.</p>
+<div class="panel sizes">
+  <div class="group"><div class="s128" data-m="idle"></div><div class="s64" data-m="idle"></div><div class="s32" data-m="idle"></div></div>
+  <div class="group ink"><div class="s128" data-m="happy"></div><div class="s64" data-m="happy"></div><div class="s32" data-m="happy"></div></div>
+  <div class="group"><div class="s128" data-m="cheer"></div><div class="s64" data-m="cheer"></div><div class="s32" data-m="cheer"></div></div>
+  <div class="group ink"><div class="s128" data-m="sleepy"></div><div class="s64" data-m="sleepy"></div><div class="s32" data-m="sleepy"></div></div>
+</div></section>
+
+<section class="section"><h2 class="section-title">Wordmark lockup</h2>
+<p class="legend">Bricolage Grotesque, extra bold, tight tracking. Three sizes, brand and ink.</p>
+<div class="panel lockups">
+  <span class="lock l1"><span class="mk" data-m="idle"></span>Lexi</span>
+  <span class="lock l2"><span class="mk" data-m="idle"></span>Lexi</span>
+  <span class="lock l3"><span class="mk" data-m="idle"></span>Lexi</span>
+  <span class="lock l1 ink"><span class="mk" data-m="idle"></span>Lexi</span>
+  <span class="lock l3 ink"><span class="mk" data-m="idle"></span>Lexi</span>
+</div></section>
+
+<section class="section"><h2 class="section-title">App icon</h2>
+<p class="legend">Fixed colours on a cream squircle (<code>desktop/build/icon.svg</code>), shown at 128, 64 and 32 px.</p>
+<div class="panel sizes"><div class="tile"><img src="../desktop/build/icon.svg" alt=""></div>
+<div class="tile" style="width:64px;height:64px;border-radius:15px"><img src="../desktop/build/icon.svg" style="width:64px;height:64px" alt=""></div>
+<div class="tile" style="width:32px;height:32px;border-radius:8px"><img src="../desktop/build/icon.svg" style="width:32px;height:32px" alt=""></div></div></section>
+</main>
+<script>
+const names=['idle','happy','wink','wow','sleepy','cheer','think','love'];
+const base='../desktop/src/renderer/src/assets/mascot/';
+Promise.all(names.map(n=>fetch(base+n+'.svg').then(r=>r.text()).then(s=>[n,s]))).then(list=>{
+  const svgs=Object.fromEntries(list);
+  for(const id of ['brand','ink']){
+    document.getElementById(id).innerHTML=names.map(n=>`<div class="cell"><div class="big">${svgs[n]}</div><small>${n}</small></div>`).join('');
+  }
+  document.querySelectorAll('[data-m]').forEach(el=>el.innerHTML=svgs[el.dataset.m]);
+  document.querySelectorAll('svg').forEach(s=>{s.style.width='100%';s.style.height='100%';s.style.display='block'});
+});
+</script>
+</body></html>

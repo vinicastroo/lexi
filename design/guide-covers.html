@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Lexi · deck covers</title>
+<script>const t=new URLSearchParams(location.search).get('theme'); if(t) document.documentElement.dataset.theme=t</script>
+<link rel="stylesheet" href="guide.css">
+<style>
+  .grid{display:grid;grid-template-columns:repeat(8,1fr);gap:var(--space-3)}
+  .t{border-radius:var(--radius-lg);aspect-ratio:1;display:grid;place-items:center}
+  .t svg{width:76%;height:76%;display:block}
+  .row48{display:flex;gap:var(--space-3);flex-wrap:wrap}
+  .t48{width:72px;height:72px;border-radius:14px;display:grid;place-items:center}
+  .t48 svg{width:48px;height:48px;display:block}
+  .srow{display:flex;align-items:center;gap:var(--space-3);margin-bottom:var(--space-2)}.srow .name{width:110px;margin:0}
+  .name{margin:var(--space-6) 0 var(--space-2);font-weight:var(--weight-semibold)}
+  .lg{display:flex;gap:var(--space-3);flex-wrap:wrap;margin-top:var(--space-3)}
+  .lg .t96{width:128px;height:128px;border-radius:var(--radius-lg);display:grid;place-items:center}
+  .lg svg{width:96px;height:96px;display:block}
+</style></head>
+<body><main class="board">
+<header class="board-header"><div><p class="board-kicker">Lexi · illustration</p><h1 class="board-title">Deck covers</h1></div>
+<p class="board-note">Sixteen flat, chunky objects with one corner language, no faces. Each cover is checked on all eight deck tiles at 96 and 48 px.</p></header>
+<section class="section"><h2 class="section-title">Cover family</h2><p class="legend">All sixteen together, each on a different deck tile.</p>
+<div class="grid" id="family"></div></section>
+<section class="section"><h2 class="section-title">96 px on every deck tile</h2><p class="legend">One row per cover, one tile per deck colour, shown at 96 px.</p><div id="lg"></div></section>
+<section class="section"><h2 class="section-title">48 px on every deck tile</h2><p class="legend">The smallest size in the app. Each object must still read.</p><div id="sm"></div></section>
+</main>
+<script>
+const covers='work tech science relationships travel food health everyday books music nature movies sports home money chat'.split(' ');
+const decks='tomato tangerine sunflower lime mint sky grape rose'.split(' ');
+const base='../desktop/src/renderer/src/assets/covers/';
+Promise.all(covers.map(n=>fetch(base+n+'.svg').then(r=>r.text()).then(s=>[n,s]))).then(list=>{
+  const svg=Object.fromEntries(list);
+  document.getElementById('family').innerHTML=covers.map((n,i)=>`<div class="t" style="background:var(--color-deck-${decks[i%8]}-bg)" title="${n}">${svg[n]}</div>`).join('');
+  document.getElementById('lg').innerHTML=covers.map(n=>`<p class="name">${n}</p><div class="lg">${decks.map(d=>`<div class="t96" style="background:var(--color-deck-${d}-bg)">${svg[n]}</div>`).join('')}</div>`).join('');
+  document.getElementById('sm').innerHTML=covers.map(n=>`<div class="srow"><span class="name">${n}</span>${decks.map(d=>`<div class="t48" style="background:var(--color-deck-${d}-bg)">${svg[n]}</div>`).join('')}</div>`).join('');
+});
+</script>
+</body></html>

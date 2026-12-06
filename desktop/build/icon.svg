@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-label="Lexi">
+  <rect width="1024" height="1024" rx="232" fill="#fff6e5"/>
+  <g transform="translate(64 57) scale(7)">
+    <ellipse cx="66" cy="117" rx="36" ry="5" fill="#4a3b33" opacity="0.14"/>
+    <path d="M30 86C29 99 24 107 17 112C32 113 46 107 55 95Z" fill="#0d9e8f"/>
+    <rect x="12" y="18" width="104" height="80" rx="32" fill="#0d9e8f"/>
+    <ellipse cx="50" cy="55" rx="6.5" ry="9" fill="#ffffff"/>
+    <ellipse cx="78" cy="55" rx="6.5" ry="9" fill="#ffffff"/>
+    <path d="M56 71Q64 78 72 71" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="36" cy="68" r="5.5" fill="#ff9fb2" opacity="0.9"/>
+    <circle cx="92" cy="68" r="5.5" fill="#ff9fb2" opacity="0.9"/>
+  </g>
+</svg>

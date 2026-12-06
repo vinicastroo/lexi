@@ -1,1 +1,74 @@
-{}
+{
+  "title": "Estatísticas",
+  "description": "Como seu inglês está evoluindo, dia a dia.",
+  "tiles": {
+    "streak": "Sequência",
+    "streakValue_one": "{{count, number}} dia",
+    "streakValue_many": "{{count, number}} dias",
+    "streakValue_other": "{{count, number}} dias",
+    "streakBest": "Recorde: {{count, number}}",
+    "reviewsToday": "Revisões hoje",
+    "reviewsGoal": "Meta: {{goal, number}}",
+    "retention": "Retenção · 30 dias",
+    "retentionHint": "{{count, number}} revisões",
+    "retentionNeeds": "Precisa de 10 revisões",
+    "cards": "Cards",
+    "cardsTotal": "{{count, number}} no total",
+    "none": "—"
+  },
+  "cardStates": {
+    "new": "novos",
+    "learning": "aprendendo",
+    "young": "jovens",
+    "mature": "maduros"
+  },
+  "activity": {
+    "title": "Atividade",
+    "subtitle": "Últimas 12 semanas",
+    "less": "Menos",
+    "more": "Mais",
+    "cell_one": "{{date}}: {{count, number}} revisão",
+    "cell_many": "{{date}}: {{count, number}} revisões",
+    "cell_other": "{{date}}: {{count, number}} revisões",
+    "cellNone": "{{date}}: nenhuma revisão",
+    "summary_one": "Últimas 12 semanas: {{total, number}} revisão em {{days, number}} de {{span, number}} dias.",
+    "summary_many": "Últimas 12 semanas: {{total, number}} revisões em {{days, number}} de {{span, number}} dias.",
+    "summary_other": "Últimas 12 semanas: {{total, number}} revisões em {{days, number}} de {{span, number}} dias.",
+    "best": "Dia mais cheio: {{date}} com {{count, number}} revisões.",
+    "summaryNone": "Ainda sem revisões nas últimas 12 semanas.",
+    "gridLabel": "Mapa de atividade",
+    "error": "Não deu pra carregar sua atividade"
+  },
+  "forecast": {
+    "title": "Próximas revisões",
+    "subtitle": "Próximos 14 dias",
+    "today": "Hoje",
+    "tooltip_one": "{{count, number}} revisão",
+    "tooltip_many": "{{count, number}} revisões",
+    "tooltip_other": "{{count, number}} revisões",
+    "summary_one": "Próximos 14 dias: {{total, number}} revisão agendada.",
+    "summary_many": "Próximos 14 dias: {{total, number}} revisões agendadas.",
+    "summary_other": "Próximos 14 dias: {{total, number}} revisões agendadas.",
+    "busiest": "Dia mais cheio: {{date}} com {{count, number}}.",
+    "summaryNone": "Nenhuma revisão agendada pros próximos 14 dias.",
+    "chartLabel": "Revisões agendadas por dia",
+    "error": "Não deu pra carregar suas próximas revisões"
+  },
+  "hardest": {
+    "title": "Cards mais difíceis",
+    "subtitle": "Top 5 em erros",
+    "lapses_one": "{{count, number}} lapso",
+    "lapses_many": "{{count, number}} lapsos",
+    "lapses_other": "{{count, number}} lapsos",
+    "againRate": "{{rate}} de erros",
+    "none": "Nenhum erro ainda. Continue assim!",
+    "error": "Não deu pra carregar seus cards mais difíceis"
+  },
+  "overviewError": "Não deu pra carregar seus números",
+  "errorBody": "Tente de novo, o resto da página continua funcionando.",
+  "empty": {
+    "title": "Suas estatísticas aparecem depois da primeira sessão",
+    "body": "Revise alguns cards e sua sequência, retenção e atividade começam a aparecer aqui.",
+    "action": "Estudar agora"
+  }
+}

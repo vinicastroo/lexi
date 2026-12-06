@@ -1,0 +1,27 @@
+/*
+ * The celebration: a short burst of small rounded pieces around the mascot.
+ * About one second, with the pop easing; hidden under reduced motion.
+ */
+@keyframes lexi-burst {
+  0% {
+    opacity: 1;
+    transform: translate(0, 0) scale(0) rotate(0deg);
+  }
+  55% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(var(--tx), var(--ty)) scale(1) rotate(var(--rot));
+  }
+}
+
+.lexi-burst-piece {
+  animation: lexi-burst 1000ms var(--ease-pop) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lexi-burst-piece {
+    display: none;
+  }
+}

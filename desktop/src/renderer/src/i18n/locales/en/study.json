@@ -1,1 +1,43 @@
-{}
+{
+  "exit": "Exit",
+  "allDecks": "All decks",
+  "progress": "Session progress: {{done, number}} of {{total, number}} cards",
+  "card": {
+    "label": "Flashcard",
+    "new": "New",
+    "listen": "Listen",
+    "listenLabel": "Listen to the pronunciation",
+    "noVoice": "No English voice installed on this computer.",
+    "showAnswer": "Show answer",
+    "example": "Example",
+    "notes": "Notes"
+  },
+  "actions": {
+    "undo": "Undo",
+    "undoLabel": "Undo last answer",
+    "edit": "Edit",
+    "editLabel": "Edit this card"
+  },
+  "toasts": {
+    "saveFailed": "Couldn't save your answer. Try again.",
+    "undone": "Answer undone",
+    "undoFailed": "Couldn't undo that answer. Try again."
+  },
+  "empty": {
+    "title": "Nothing to review right now",
+    "next": "Next card in {{time}}",
+    "none": "Add cards to keep your English growing.",
+    "backToToday": "Back to Today",
+    "addCards": "Add cards"
+  },
+  "error": {
+    "title": "Couldn't load your next card",
+    "body": "Your progress is safe. Check that Lexi's engine is running and try again."
+  },
+  "countdown": {
+    "days": "{{d}}d {{h}}h",
+    "hours": "{{h}}h {{m}}m",
+    "minutes": "{{m}}m",
+    "soon": "under a minute"
+  }
+}

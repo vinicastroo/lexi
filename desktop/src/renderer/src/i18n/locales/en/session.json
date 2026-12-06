@@ -1,1 +1,40 @@
-{}
+{
+  "headline": {
+    "nice_one": "Nice! {{count, number}} card done",
+    "nice_other": "Nice! {{count, number}} cards done",
+    "flawless": "Flawless! Not a single miss.",
+    "tough": "Tough one. Those cards come back sooner, that's how they stick.",
+    "empty": "Session complete"
+  },
+  "stats": {
+    "reviewed": "Reviewed",
+    "accuracy": "Accuracy",
+    "time": "Time",
+    "newLearned": "New learned",
+    "noAccuracy": "—"
+  },
+  "streak": {
+    "extended": "+1",
+    "extendedLabel": "Streak extended by one day"
+  },
+  "goal": {
+    "title": "Daily goal",
+    "progress": "{{done, number}} of {{goal, number}} cards today",
+    "reached": "Daily goal reached",
+    "ringLabel": "Daily goal progress"
+  },
+  "next": {
+    "at": "Next review in {{time}}",
+    "more_one": "{{count, number}} more card is due now",
+    "more_other": "{{count, number}} more cards are due now",
+    "none": "All caught up for now"
+  },
+  "actions": {
+    "backToToday": "Back to Today",
+    "studyAnother": "Study another deck"
+  },
+  "error": {
+    "title": "Couldn't load your session numbers",
+    "body": "Your answers are saved. Try again to see the summary."
+  }
+}

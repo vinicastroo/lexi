@@ -1,0 +1,28 @@
+/*
+ * Study motion: the flip when the answer shows, a soft fade for a new card.
+ * Durations come from tokens.css, which sets them to 0 under reduced motion.
+ */
+@keyframes lexi-card-flip {
+  from {
+    opacity: 0;
+    transform: perspective(900px) rotateY(-80deg) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes lexi-card-in {
+  from {
+    opacity: 0;
+  }
+}
+
+.lexi-card-flip {
+  animation: lexi-card-flip var(--duration-medium) var(--ease-standard) both;
+}
+
+.lexi-card-in {
+  animation: lexi-card-in var(--duration-quick) var(--ease-standard) both;
+}

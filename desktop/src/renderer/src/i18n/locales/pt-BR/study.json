@@ -1,1 +1,43 @@
-{}
+{
+  "exit": "Sair",
+  "allDecks": "Todos os decks",
+  "progress": "Progresso da sessão: {{done, number}} de {{total, number}} cards",
+  "card": {
+    "label": "Flashcard",
+    "new": "Novo",
+    "listen": "Ouvir",
+    "listenLabel": "Ouvir a pronúncia",
+    "noVoice": "Nenhuma voz em inglês instalada neste computador.",
+    "showAnswer": "Mostrar resposta",
+    "example": "Exemplo",
+    "notes": "Notas"
+  },
+  "actions": {
+    "undo": "Desfazer",
+    "undoLabel": "Desfazer a última resposta",
+    "edit": "Editar",
+    "editLabel": "Editar este card"
+  },
+  "toasts": {
+    "saveFailed": "Não deu pra salvar sua resposta. Tente de novo.",
+    "undone": "Resposta desfeita",
+    "undoFailed": "Não deu pra desfazer essa resposta. Tente de novo."
+  },
+  "empty": {
+    "title": "Nada pra revisar agora",
+    "next": "Próximo card em {{time}}",
+    "none": "Adicione cards pra seu inglês continuar crescendo.",
+    "backToToday": "Voltar pra Hoje",
+    "addCards": "Adicionar cards"
+  },
+  "error": {
+    "title": "Não deu pra carregar o próximo card",
+    "body": "Seu progresso está salvo. Confira se o motor do Lexi está rodando e tente de novo."
+  },
+  "countdown": {
+    "days": "{{d}} d {{h}} h",
+    "hours": "{{h}} h {{m}} min",
+    "minutes": "{{m}} min",
+    "soon": "menos de 1 min"
+  }
+}

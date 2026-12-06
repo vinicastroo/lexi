@@ -1,1 +1,42 @@
-{}
+{
+  "headline": {
+    "nice_one": "Mandou bem! {{count, number}} card feito",
+    "nice_many": "Mandou bem! {{count, number}} cards feitos",
+    "nice_other": "Mandou bem! {{count, number}} cards feitos",
+    "flawless": "Perfeito! Nenhum erro.",
+    "tough": "Foi puxado. Esses cards voltam logo, é assim que eles fixam.",
+    "empty": "Sessão concluída"
+  },
+  "stats": {
+    "reviewed": "Revisados",
+    "accuracy": "Acertos",
+    "time": "Tempo",
+    "newLearned": "Novos aprendidos",
+    "noAccuracy": "—"
+  },
+  "streak": {
+    "extended": "+1",
+    "extendedLabel": "Sequência aumentou em um dia"
+  },
+  "goal": {
+    "title": "Meta diária",
+    "progress": "{{done, number}} de {{goal, number}} cards hoje",
+    "reached": "Meta diária batida",
+    "ringLabel": "Progresso da meta diária"
+  },
+  "next": {
+    "at": "Próxima revisão em {{time}}",
+    "more_one": "Mais {{count, number}} card pra revisar agora",
+    "more_many": "Mais {{count, number}} cards pra revisar agora",
+    "more_other": "Mais {{count, number}} cards pra revisar agora",
+    "none": "Tudo em dia por enquanto"
+  },
+  "actions": {
+    "backToToday": "Voltar pra Hoje",
+    "studyAnother": "Estudar outro deck"
+  },
+  "error": {
+    "title": "Não deu pra carregar os números da sessão",
+    "body": "Suas respostas estão salvas. Tente de novo pra ver o resumo."
+  }
+}

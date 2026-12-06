@@ -1,1 +1,68 @@
-{}
+{
+  "title": "Stats",
+  "description": "How your English is growing, day by day.",
+  "tiles": {
+    "streak": "Streak",
+    "streakValue_one": "{{count, number}} day",
+    "streakValue_other": "{{count, number}} days",
+    "streakBest": "Best: {{count, number}}",
+    "reviewsToday": "Reviews today",
+    "reviewsGoal": "Goal: {{goal, number}}",
+    "retention": "Retention · 30 days",
+    "retentionHint": "{{count, number}} reviews",
+    "retentionNeeds": "Needs 10 reviews",
+    "cards": "Cards",
+    "cardsTotal": "{{count, number}} in total",
+    "none": "—"
+  },
+  "cardStates": {
+    "new": "new",
+    "learning": "learning",
+    "young": "young",
+    "mature": "mature"
+  },
+  "activity": {
+    "title": "Activity",
+    "subtitle": "Last 12 weeks",
+    "less": "Less",
+    "more": "More",
+    "cell_one": "{{date}}: {{count, number}} review",
+    "cell_other": "{{date}}: {{count, number}} reviews",
+    "cellNone": "{{date}}: no reviews",
+    "summary_one": "Last 12 weeks: {{total, number}} review on {{days, number}} of {{span, number}} days.",
+    "summary_other": "Last 12 weeks: {{total, number}} reviews on {{days, number}} of {{span, number}} days.",
+    "best": "Busiest day: {{date}} with {{count, number}} reviews.",
+    "summaryNone": "No reviews in the last 12 weeks yet.",
+    "gridLabel": "Activity heatmap",
+    "error": "Couldn't load your activity"
+  },
+  "forecast": {
+    "title": "Upcoming reviews",
+    "subtitle": "Next 14 days",
+    "today": "Today",
+    "tooltip_one": "{{count, number}} review",
+    "tooltip_other": "{{count, number}} reviews",
+    "summary_one": "Next 14 days: {{total, number}} review due.",
+    "summary_other": "Next 14 days: {{total, number}} reviews due.",
+    "busiest": "Busiest day: {{date}} with {{count, number}}.",
+    "summaryNone": "No reviews due in the next 14 days.",
+    "chartLabel": "Reviews due per day",
+    "error": "Couldn't load your upcoming reviews"
+  },
+  "hardest": {
+    "title": "Hardest cards",
+    "subtitle": "Top 5 by misses",
+    "lapses_one": "{{count, number}} lapse",
+    "lapses_other": "{{count, number}} lapses",
+    "againRate": "{{rate}} Again",
+    "none": "No misses yet. Keep it up!",
+    "error": "Couldn't load your hardest cards"
+  },
+  "overviewError": "Couldn't load your numbers",
+  "errorBody": "Try again, the rest of the page still works.",
+  "empty": {
+    "title": "Your stats show up after your first session",
+    "body": "Review a few cards and your streak, retention and activity start to fill in here.",
+    "action": "Study now"
+  }
+}

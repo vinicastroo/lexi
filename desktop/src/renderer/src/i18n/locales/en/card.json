@@ -1,1 +1,97 @@
-{}
+{
+  "title": {
+    "new": "New card",
+    "edit": "Edit card"
+  },
+  "description": {
+    "new": "A word or phrase you want to remember.",
+    "edit": "Change anything. Your progress stays."
+  },
+  "fields": {
+    "front": {
+      "label": "Front",
+      "placeholder": "to put up with something",
+      "hint": "The English word or phrase."
+    },
+    "back": {
+      "label": "Meaning",
+      "placeholder": "aguentar algo",
+      "hint": "In Portuguese."
+    },
+    "example": {
+      "label": "Example sentence",
+      "placeholder": "I can't put up with the noise any longer."
+    },
+    "phonetic": {
+      "label": "Phonetic (IPA)",
+      "placeholder": "/pʊt ʌp wɪð/"
+    },
+    "notes": {
+      "label": "Notes",
+      "placeholder": "False friends, register, a trick to remember it"
+    }
+  },
+  "errors": {
+    "frontRequired": "Add the English word or phrase.",
+    "backRequired": "Add the meaning in Portuguese.",
+    "tooLong": "Too long. The limit is {{max, number}} characters."
+  },
+  "lookup": {
+    "button": "Look up",
+    "hint": "Fills the phonetic, the audio and a suggested meaning when they're empty.",
+    "meaningsTitle": "Meanings of “{{word}}”",
+    "meaningsHint": "Pick one to use it as the example.",
+    "translation": "Suggested meaning: {{translation}}",
+    "hide": "Hide",
+    "noEntry": "No entry for “{{word}}”. Fill it in yourself.",
+    "offline": "You're offline. Look up needs the internet.",
+    "failed": "Couldn't reach the dictionary. Try again."
+  },
+  "listen": "Listen",
+  "duplicate": "This deck already has “{{front}}”",
+  "duplicateHint": "You can still save it.",
+  "schedule": {
+    "dueNow": "Due now",
+    "inDays_one": "in {{count, number}} day",
+    "inDays_many": "in {{count, number}} days",
+    "inDays_other": "in {{count, number}} days",
+    "next": "Next review {{when}}",
+    "new": "New card · not reviewed yet",
+    "reviewed_one": "reviewed {{count, number}} time",
+    "reviewed_many": "reviewed {{count, number}} times",
+    "reviewed_other": "reviewed {{count, number}} times"
+  },
+  "buttons": {
+    "save": "Save",
+    "saveAndAdd": "Save and add another",
+    "reset": "Reset progress",
+    "delete": "Delete card"
+  },
+  "loadError": {
+    "title": "Couldn't load this card"
+  },
+  "saveError": {
+    "title": "Couldn't save this card",
+    "hint": "Your changes are still here."
+  },
+  "discard": {
+    "title": "Discard changes?",
+    "body": "You have unsaved changes in this card.",
+    "keep": "Keep editing",
+    "confirm": "Discard"
+  },
+  "reset": {
+    "title": "Reset this card's progress?",
+    "body": "“{{front}}” goes back to new and will be scheduled from scratch. The card itself stays.",
+    "confirm": "Reset progress"
+  },
+  "toast": {
+    "added": "Card added",
+    "saved": "Card saved",
+    "deleted": "Card deleted",
+    "resetDone": "Progress reset",
+    "resetFailed": "Couldn't reset this card. Try again.",
+    "deleteFailed": "Couldn't delete this card. Try again.",
+    "undoFailed": "Couldn't restore the card. Try again."
+  }
+}

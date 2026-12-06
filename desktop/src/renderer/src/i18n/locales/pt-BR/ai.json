@@ -1,1 +1,67 @@
-{}
+{
+  "title": "Gerar com IA",
+  "description": "O Claude escreve os cards. Você fica com os que gostar.",
+  "text": {
+    "label": "Sobre o que são os cards?",
+    "placeholder": "Cole um texto, uma lista de palavras ou um tema",
+    "hint": "Um tema (“entrevistas de emprego”), uma lista de palavras ou um artigo inteiro funcionam.",
+    "tooLong": "São {{over, number}} caracteres a mais. O limite é {{max, number}}."
+  },
+  "deck": {
+    "label": "Adicionar ao deck",
+    "loading": "Carregando decks…",
+    "none": "Você ainda não tem nenhum deck. Crie um primeiro.",
+    "loadError": "Não deu pra carregar seus decks."
+  },
+  "count": {
+    "label": "Quantidade de cards",
+    "hint": "De 5 a 30",
+    "invalid": "Escolha um número de 5 a 30."
+  },
+  "level": {
+    "label": "Nível"
+  },
+  "buttons": {
+    "generate": "Gerar",
+    "back": "Voltar",
+    "cancel": "Cancelar",
+    "add_one": "Adicionar {{count, number}} card a {{deck}}",
+    "add_many": "Adicionar {{count, number}} cards a {{deck}}",
+    "add_other": "Adicionar {{count, number}} cards a {{deck}}",
+    "addNone": "Escolha pelo menos um card",
+    "selectAll": "Selecionar todos",
+    "selectNone": "Limpar seleção"
+  },
+  "noKey": {
+    "title": "Adicione sua chave da API do Claude para gerar cards",
+    "body": "O Lexi pede ao Claude para escrever os cards. A chave fica neste computador.",
+    "action": "Abrir Ajustes"
+  },
+  "generating": {
+    "title_one": "Escrevendo {{count, number}} card…",
+    "title_many": "Escrevendo {{count, number}} cards…",
+    "title_other": "Escrevendo {{count, number}} cards…",
+    "slow": "Ainda escrevendo… textos longos levam até 30 segundos"
+  },
+  "result": {
+    "all": "{{count, number}} cards prontos",
+    "fewer": "Vieram {{got, number}} de {{asked, number}} cards",
+    "selected": "{{selected, number}} selecionados",
+    "duplicate": "Já está no deck",
+    "list": "Cards gerados"
+  },
+  "errors": {
+    "no_api_key": "Adicione sua chave da API do Claude em Ajustes para gerar cards.",
+    "invalid_api_key": "O Claude recusou a chave da API. Confira em Ajustes.",
+    "busy": "O Claude está ocupado agora. Tente de novo em um minuto.",
+    "offline": "Você está offline. Gerar precisa de internet.",
+    "billing": "Sua conta do Claude tem um problema de cobrança. Veja na Anthropic.",
+    "bad_output": "Não deu pra ler a resposta do Claude. Tente de novo.",
+    "addFailed": "Não deu pra adicionar os cards. Sua seleção continua aqui."
+  },
+  "toast": {
+    "added_one": "{{count, number}} card adicionado a {{deck}}",
+    "added_many": "{{count, number}} cards adicionados a {{deck}}",
+    "added_other": "{{count, number}} cards adicionados a {{deck}}"
+  }
+}

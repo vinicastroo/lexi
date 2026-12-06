@@ -1,1 +1,67 @@
-{}
+{
+  "title": "Generate with AI",
+  "description": "Claude writes the cards. You keep the ones you like.",
+  "text": {
+    "label": "What should the cards be about?",
+    "placeholder": "Paste a text, a list of words or a topic",
+    "hint": "A topic (“job interviews”), a list of words or a whole article all work.",
+    "tooLong": "That's {{over, number}} characters too many. The limit is {{max, number}}."
+  },
+  "deck": {
+    "label": "Add to deck",
+    "loading": "Loading decks…",
+    "none": "You don't have any deck yet. Create one first.",
+    "loadError": "Couldn't load your decks."
+  },
+  "count": {
+    "label": "Number of cards",
+    "hint": "5 to 30",
+    "invalid": "Pick a number from 5 to 30."
+  },
+  "level": {
+    "label": "Level"
+  },
+  "buttons": {
+    "generate": "Generate",
+    "back": "Back",
+    "cancel": "Cancel",
+    "add_one": "Add {{count, number}} card to {{deck}}",
+    "add_many": "Add {{count, number}} cards to {{deck}}",
+    "add_other": "Add {{count, number}} cards to {{deck}}",
+    "addNone": "Pick at least one card",
+    "selectAll": "Select all",
+    "selectNone": "Clear selection"
+  },
+  "noKey": {
+    "title": "Add your Claude API key to generate cards",
+    "body": "Lexi asks Claude to write the cards. The key stays on this computer.",
+    "action": "Open Settings"
+  },
+  "generating": {
+    "title_one": "Writing {{count, number}} card…",
+    "title_many": "Writing {{count, number}} cards…",
+    "title_other": "Writing {{count, number}} cards…",
+    "slow": "Still writing… long texts take up to 30 seconds"
+  },
+  "result": {
+    "all": "{{count, number}} cards ready",
+    "fewer": "Got {{got, number}} of {{asked, number}} cards",
+    "selected": "{{selected, number}} selected",
+    "duplicate": "Already in deck",
+    "list": "Generated cards"
+  },
+  "errors": {
+    "no_api_key": "Add your Claude API key in Settings to generate cards.",
+    "invalid_api_key": "Claude rejected the API key. Check it in Settings.",
+    "busy": "Claude is busy right now. Try again in a minute.",
+    "offline": "You're offline. Generating needs the internet.",
+    "billing": "Your Claude account has a billing problem. Check it at Anthropic.",
+    "bad_output": "Couldn't read Claude's answer. Try again.",
+    "addFailed": "Couldn't add the cards. Your selection is still here."
+  },
+  "toast": {
+    "added_one": "{{count, number}} card added to {{deck}}",
+    "added_many": "{{count, number}} cards added to {{deck}}",
+    "added_other": "{{count, number}} cards added to {{deck}}"
+  }
+}

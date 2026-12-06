@@ -1,1 +1,140 @@
-{}
+{
+  "title": "Ajustes",
+  "description": "Tudo é salvo na hora em que você muda.",
+  "loadError": {
+    "title": "Não deu pra carregar seus ajustes",
+    "description": "Seus dados estão seguros. O Lexi só não conseguiu ler desta vez."
+  },
+  "field": {
+    "saved": "Salvo",
+    "saving": "Salvando…",
+    "failed": "Não deu pra salvar. O valor anterior voltou."
+  },
+  "study": {
+    "title": "Estudo",
+    "description": "Quanto o Lexi pede de você por dia.",
+    "level": {
+      "label": "Meu nível",
+      "hint": "Decks e cards de IA começam neste nível."
+    },
+    "dailyGoal": {
+      "label": "Meta diária",
+      "hint": "Revisões por dia que completam o anel da meta.",
+      "invalid": "Use um número de 1 a 500."
+    },
+    "newPerDay": {
+      "label": "Cards novos por dia",
+      "hint": "Cards novos que o Lexi traz por dia.",
+      "invalid": "Use um número de 0 a 200."
+    },
+    "retention": {
+      "label": "Retenção desejada",
+      "hint": "O quanto você quer ter certeza quando um card voltar.",
+      "explain": "Com {{percent}}, você deve lembrar de uns {{hits, number}} a cada 10 cards quando eles voltarem. Mais alto quer dizer menos escorregões, mas mais revisões por dia. Mais baixo quer dizer menos revisões e mais escorregões."
+    }
+  },
+  "appearance": {
+    "title": "Aparência",
+    "description": "Vale na hora.",
+    "theme": {
+      "label": "Tema",
+      "system": "Sistema",
+      "light": "Claro",
+      "dark": "Escuro"
+    },
+    "language": {
+      "label": "Idioma",
+      "system": "Sistema",
+      "en": "English",
+      "pt-BR": "Português"
+    }
+  },
+  "voice": {
+    "title": "Voz",
+    "description": "Usada quando o card não tem áudio gravado.",
+    "voice": {
+      "label": "Voz em inglês",
+      "auto": "Automática",
+      "hint": "As vozes vêm do seu sistema."
+    },
+    "rate": {
+      "label": "Velocidade",
+      "value": "{{rate}}×"
+    },
+    "test": {
+      "button": "Testar voz",
+      "sample": "Hello! This is how I sound.",
+      "label": "Prévia"
+    },
+    "none": {
+      "title": "Nenhuma voz em inglês encontrada",
+      "body": "No Windows, abra Configurações, depois Hora e idioma, depois Fala. Em Gerenciar vozes escolha Adicionar vozes, selecione Inglês (Estados Unidos) e reinicie o Lexi."
+    }
+  },
+  "ai": {
+    "title": "IA",
+    "description": "O Lexi usa a sua chave do Claude para escrever cards. Ela fica neste computador.",
+    "key": {
+      "label": "Chave da API do Claude",
+      "placeholder": "sk-ant-…",
+      "hintEmpty": "Cole uma chave de console.anthropic.com.",
+      "hintSet": "Já existe uma chave salva. Cole outra para trocar.",
+      "save": "Salvar chave",
+      "remove": "Remover chave",
+      "test": "Testar chave"
+    },
+    "test": {
+      "testing": "Testando a chave…",
+      "works": "A chave funciona.",
+      "rejected": "O Claude recusou esta chave. Confira e salve de novo.",
+      "offline": "Você está offline, então não dá pra testar a chave agora.",
+      "failed": "Não deu pra testar a chave. Tente de novo.",
+      "noKey": "Salve uma chave primeiro."
+    },
+    "model": {
+      "label": "Modelo",
+      "hint": "O Haiku é rápido e barato. O Sonnet escreve cards mais ricos por um pouco mais.",
+      "haiku": "Claude Haiku 5.5 (padrão)",
+      "sonnet": "Claude Sonnet 5.5"
+    }
+  },
+  "data": {
+    "title": "Dados",
+    "description": "Seus cards ficam neste computador. Leve para onde quiser.",
+    "import": {
+      "label": "Importar CSV",
+      "hint": "Colunas: frente, verso, exemplo, fonética, notas. Cards que já estão no deck são ignorados.",
+      "deck": "Para o deck",
+      "choose": "Escolher arquivo CSV",
+      "importing": "Importando…",
+      "noDecks": "Crie um deck primeiro.",
+      "result": "Importados {{imported, number}} · ignorados {{skipped, number}}",
+      "lines": "Linha {{line, number}}: {{message}}"
+    },
+    "export": {
+      "label": "Exportar tudo",
+      "hint": "Um backup dos seus decks, cards, histórico e ajustes (nunca a chave da API).",
+      "button": "Exportar backup",
+      "done": "Backup salvo",
+      "failed": "Não deu pra exportar. Tente de novo."
+    },
+    "reset": {
+      "label": "Zerar todo o progresso",
+      "hint": "Todos os cards voltam a ser novos e o histórico é apagado. Os cards ficam.",
+      "button": "Zerar todo o progresso",
+      "title": "Zerar todo o progresso?",
+      "body": "Todos os cards de todos os decks voltam a ser novos e o histórico de revisões é apagado. Isso não pode ser desfeito.",
+      "confirm": "Zerar tudo",
+      "done": "Todo o progresso foi zerado",
+      "failed": "Não deu pra zerar. Nada mudou."
+    }
+  },
+  "about": {
+    "title": "Sobre",
+    "version": "Lexi {{version}}",
+    "tagline": "Aprenda inglês com flashcards e repetição espaçada.",
+    "madeBy": "Feito por Vinicius Castro da Costa",
+    "github": "GitHub",
+    "linkedin": "LinkedIn"
+  }
+}

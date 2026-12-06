@@ -1,1 +1,140 @@
-{}
+{
+  "title": "Settings",
+  "description": "Everything saves as you change it.",
+  "loadError": {
+    "title": "Couldn't load your settings",
+    "description": "Your data is safe. Lexi just couldn't read it this time."
+  },
+  "field": {
+    "saved": "Saved",
+    "saving": "Saving…",
+    "failed": "Couldn't save this. Your previous value is back."
+  },
+  "study": {
+    "title": "Study",
+    "description": "How much Lexi asks of you each day.",
+    "level": {
+      "label": "My level",
+      "hint": "Decks and AI cards start at this level."
+    },
+    "dailyGoal": {
+      "label": "Daily goal",
+      "hint": "Reviews a day that fill your goal ring.",
+      "invalid": "Use a number from 1 to 500."
+    },
+    "newPerDay": {
+      "label": "New cards per day",
+      "hint": "New cards Lexi adds each day.",
+      "invalid": "Use a number from 0 to 200."
+    },
+    "retention": {
+      "label": "Desired retention",
+      "hint": "How sure you want to be when a card comes back.",
+      "explain": "At {{percent}}, you should remember about {{hits, number}} of every 10 cards when they come back. Higher means fewer slips but more reviews every day. Lower means fewer reviews and more slips."
+    }
+  },
+  "appearance": {
+    "title": "Appearance",
+    "description": "Applies right away.",
+    "theme": {
+      "label": "Theme",
+      "system": "System",
+      "light": "Light",
+      "dark": "Dark"
+    },
+    "language": {
+      "label": "Language",
+      "system": "System",
+      "en": "English",
+      "pt-BR": "Português"
+    }
+  },
+  "voice": {
+    "title": "Voice",
+    "description": "Used when a card has no recorded audio.",
+    "voice": {
+      "label": "English voice",
+      "auto": "Automatic",
+      "hint": "Voices come from your system."
+    },
+    "rate": {
+      "label": "Speed",
+      "value": "{{rate}}×"
+    },
+    "test": {
+      "button": "Test voice",
+      "sample": "Hello! This is how I sound.",
+      "label": "Preview"
+    },
+    "none": {
+      "title": "No English voice found",
+      "body": "In Windows, open Settings, then Time & language, then Speech. Under Manage voices choose Add voices, pick English (United States) and restart Lexi."
+    }
+  },
+  "ai": {
+    "title": "AI",
+    "description": "Lexi uses your own Claude key to write cards. It stays on this computer.",
+    "key": {
+      "label": "Claude API key",
+      "placeholder": "sk-ant-…",
+      "hintEmpty": "Paste a key from console.anthropic.com.",
+      "hintSet": "A key is saved. Paste a new one to replace it.",
+      "save": "Save key",
+      "remove": "Remove key",
+      "test": "Test key"
+    },
+    "test": {
+      "testing": "Testing the key…",
+      "works": "The key works.",
+      "rejected": "Claude rejected this key. Check it and save it again.",
+      "offline": "You're offline, so the key can't be tested now.",
+      "failed": "Couldn't test the key. Try again.",
+      "noKey": "Save a key first."
+    },
+    "model": {
+      "label": "Model",
+      "hint": "Haiku is fast and cheap. Sonnet writes richer cards for a bit more.",
+      "haiku": "Claude Haiku 5.5 (default)",
+      "sonnet": "Claude Sonnet 5.5"
+    }
+  },
+  "data": {
+    "title": "Data",
+    "description": "Your cards live on this computer. Take them anywhere.",
+    "import": {
+      "label": "Import CSV",
+      "hint": "Columns: front, back, example, phonetic, notes. Cards already in the deck are skipped.",
+      "deck": "Into deck",
+      "choose": "Choose CSV file",
+      "importing": "Importing…",
+      "noDecks": "Create a deck first.",
+      "result": "Imported {{imported, number}} · skipped {{skipped, number}}",
+      "lines": "Line {{line, number}}: {{message}}"
+    },
+    "export": {
+      "label": "Export everything",
+      "hint": "A backup of your decks, cards, history and settings (never your API key).",
+      "button": "Export backup",
+      "done": "Backup saved",
+      "failed": "Couldn't export. Try again."
+    },
+    "reset": {
+      "label": "Reset all progress",
+      "hint": "Every card goes back to new and your history is deleted. Your cards stay.",
+      "button": "Reset all progress",
+      "title": "Reset all progress?",
+      "body": "Every card in every deck goes back to new and your review history is deleted. This can't be undone.",
+      "confirm": "Reset everything",
+      "done": "All progress reset",
+      "failed": "Couldn't reset. Nothing changed."
+    }
+  },
+  "about": {
+    "title": "About",
+    "version": "Lexi {{version}}",
+    "tagline": "Learn English with flashcards and spaced repetition.",
+    "madeBy": "Made by Vinicius Castro da Costa",
+    "github": "GitHub",
+    "linkedin": "LinkedIn"
+  }
+}

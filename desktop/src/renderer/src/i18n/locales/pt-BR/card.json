@@ -1,1 +1,97 @@
-{}
+{
+  "title": {
+    "new": "Novo card",
+    "edit": "Editar card"
+  },
+  "description": {
+    "new": "Uma palavra ou expressão que você quer lembrar.",
+    "edit": "Mude o que quiser. Seu progresso fica."
+  },
+  "fields": {
+    "front": {
+      "label": "Frente",
+      "placeholder": "to put up with something",
+      "hint": "A palavra ou expressão em inglês."
+    },
+    "back": {
+      "label": "Significado",
+      "placeholder": "aguentar algo",
+      "hint": "Em português."
+    },
+    "example": {
+      "label": "Frase de exemplo",
+      "placeholder": "I can't put up with the noise any longer."
+    },
+    "phonetic": {
+      "label": "Fonética (IPA)",
+      "placeholder": "/pʊt ʌp wɪð/"
+    },
+    "notes": {
+      "label": "Notas",
+      "placeholder": "Falsos cognatos, registro, um truque pra lembrar"
+    }
+  },
+  "errors": {
+    "frontRequired": "Coloque a palavra ou expressão em inglês.",
+    "backRequired": "Coloque o significado em português.",
+    "tooLong": "Grande demais. O limite é {{max, number}} caracteres."
+  },
+  "lookup": {
+    "button": "Buscar",
+    "hint": "Preenche a fonética, o áudio e um significado sugerido quando estiverem vazios.",
+    "meaningsTitle": "Significados de “{{word}}”",
+    "meaningsHint": "Escolha um para usar como exemplo.",
+    "translation": "Significado sugerido: {{translation}}",
+    "hide": "Ocultar",
+    "noEntry": "Nada encontrado para “{{word}}”. Preencha você mesmo.",
+    "offline": "Você está offline. A busca precisa de internet.",
+    "failed": "Não deu pra falar com o dicionário. Tente de novo."
+  },
+  "listen": "Ouvir",
+  "duplicate": "Este deck já tem “{{front}}”",
+  "duplicateHint": "Você ainda pode salvar.",
+  "schedule": {
+    "dueNow": "Pra revisar agora",
+    "inDays_one": "em {{count, number}} dia",
+    "inDays_many": "em {{count, number}} dias",
+    "inDays_other": "em {{count, number}} dias",
+    "next": "Próxima revisão {{when}}",
+    "new": "Card novo · ainda não revisado",
+    "reviewed_one": "revisado {{count, number}} vez",
+    "reviewed_many": "revisado {{count, number}} vezes",
+    "reviewed_other": "revisado {{count, number}} vezes"
+  },
+  "buttons": {
+    "save": "Salvar",
+    "saveAndAdd": "Salvar e adicionar outro",
+    "reset": "Zerar progresso",
+    "delete": "Excluir card"
+  },
+  "loadError": {
+    "title": "Não deu pra carregar este card"
+  },
+  "saveError": {
+    "title": "Não deu pra salvar este card",
+    "hint": "Suas alterações continuam aqui."
+  },
+  "discard": {
+    "title": "Descartar alterações?",
+    "body": "Você tem alterações não salvas neste card.",
+    "keep": "Continuar editando",
+    "confirm": "Descartar"
+  },
+  "reset": {
+    "title": "Zerar o progresso deste card?",
+    "body": "“{{front}}” volta a ser novo e será agendado do zero. O card em si fica.",
+    "confirm": "Zerar progresso"
+  },
+  "toast": {
+    "added": "Card adicionado",
+    "saved": "Card salvo",
+    "deleted": "Card excluído",
+    "resetDone": "Progresso zerado",
+    "resetFailed": "Não deu pra zerar este card. Tente de novo.",
+    "deleteFailed": "Não deu pra excluir este card. Tente de novo.",
+    "undoFailed": "Não deu pra restaurar o card. Tente de novo."
+  }
+}

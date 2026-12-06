@@ -1,1 +1,57 @@
-{}
+{
+  "title": "Decks",
+  "subtitle_one": "{{count, number}} deck",
+  "subtitle_many": "{{count, number}} decks",
+  "subtitle_other": "{{count, number}} decks",
+  "actions": {
+    "generate": "Gerar com IA",
+    "browse": "Explorar a biblioteca",
+    "new": "Novo deck"
+  },
+  "search": {
+    "label": "Buscar decks",
+    "placeholder": "Buscar decks"
+  },
+  "filter": {
+    "level": "Nível",
+    "all": "Todos"
+  },
+  "group": "Agrupar por ambiente",
+  "other": "Outros",
+  "none": {
+    "titleSearch": "Nenhum deck combina com “{{search}}”",
+    "titleLevel": "Ainda não há decks neste nível",
+    "description": "Tente outra busca ou outro nível.",
+    "clearSearch": "Limpar busca",
+    "clearFilters": "Limpar filtros"
+  },
+  "error": {
+    "title": "Não deu pra carregar seus decks",
+    "description": "O motor do Lexi não respondeu. Tente de novo."
+  },
+  "form": {
+    "createTitle": "Novo deck",
+    "editTitle": "Editar deck",
+    "create": "Criar deck",
+    "name": "Nome",
+    "namePlaceholder": "Phrasal verbs para reuniões",
+    "environment": "Ambiente",
+    "none": "Nenhum",
+    "description": "Descrição",
+    "descriptionPlaceholder": "O que tem neste deck?",
+    "preview": "Prévia",
+    "previewName": "Nome do seu deck",
+    "cover": "Capa",
+    "color": "Cor",
+    "saveError": "Não deu pra salvar o deck",
+    "errors": {
+      "nameRequired": "Dê um nome ao deck",
+      "nameTooLong": "Use no máximo 80 caracteres no nome",
+      "descriptionTooLong": "Use no máximo 280 caracteres na descrição"
+    }
+  },
+  "toast": {
+    "created": "{{name}} criado",
+    "updated": "{{name}} atualizado"
+  }
+}

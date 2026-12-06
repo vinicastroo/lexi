@@ -1,1 +1,109 @@
-{}
+{
+  "backToDecks": "Voltar aos decks",
+  "addCard": "Adicionar card",
+  "study": {
+    "label": "Estudar este deck · {{count, number}}",
+    "empty": "Ainda não há cards pra estudar",
+    "nothingDue": "Nada pra revisar",
+    "nothingDueNext": "Nada pra revisar · próximo card {{when}}"
+  },
+  "stats": {
+    "total": "cards",
+    "due": "pra revisar",
+    "new": "novos",
+    "learning": "aprendendo"
+  },
+  "menu": {
+    "label": "Ações do deck",
+    "edit": "Editar deck",
+    "generate": "Gerar com IA",
+    "import": "Importar CSV",
+    "export": "Exportar CSV",
+    "delete": "Excluir deck"
+  },
+  "search": {
+    "label": "Buscar cards",
+    "placeholder": "Buscar cards  ( / )"
+  },
+  "sort": {
+    "label": "Ordenar cards",
+    "next_review": "Próxima revisão",
+    "newest": "Mais recentes",
+    "alphabetical": "De A a Z"
+  },
+  "columns": {
+    "front": "Frente",
+    "meaning": "Significado",
+    "next": "Revisão",
+    "state": "Estado"
+  },
+  "cards": {
+    "title": "Cards",
+    "found_one": "{{count, number}} resultado",
+    "found_many": "{{count, number}} resultados",
+    "found_other": "{{count, number}} resultados",
+    "showing": "Mostrando {{shown}} de {{total}}",
+    "errorTitle": "Não deu pra carregar os cards",
+    "errorDescription": "O motor do Lexi não respondeu. Tente de novo.",
+    "noMatch": "Nenhum card combina com “{{search}}”",
+    "noMatchHint": "Confira a grafia ou tente uma palavra mais curta.",
+    "clearSearch": "Limpar busca",
+    "emptyTitle": "Ainda não há cards",
+    "emptyDescription": "Adicione seu primeiro card, deixe a IA sugerir alguns ou importe um CSV."
+  },
+  "row": {
+    "open": "Editar card {{front}}",
+    "actions": "Ações de {{front}}",
+    "dueNow": "Pra agora"
+  },
+  "error": {
+    "title": "Não deu pra carregar este deck",
+    "description": "O motor do Lexi não respondeu. Tente de novo."
+  },
+  "notFound": {
+    "title": "Este deck não existe mais",
+    "description": "Ele pode ter sido excluído."
+  },
+  "toast": {
+    "cardDeleted": "Card excluído",
+    "cardRestored": "Card restaurado",
+    "exported": "{{file}} salvo",
+    "deckDeleted": "{{name}} excluído"
+  },
+  "delete": {
+    "title": "Excluir “{{name}}”?",
+    "description_one": "Isso exclui o deck e o card dele pra sempre. Não dá pra desfazer.",
+    "description_many": "Isso exclui o deck e seus {{count, number}} cards pra sempre. Não dá pra desfazer.",
+    "description_other": "Isso exclui o deck e seus {{count, number}} cards pra sempre. Não dá pra desfazer.",
+    "confirm": "Excluir deck"
+  },
+  "import": {
+    "titleImporting": "Importando…",
+    "titleDone": "Importação concluída",
+    "titleError": "Não deu pra importar",
+    "importing_one": "Importando {{count, number}} card…",
+    "importing_many": "Importando {{count, number}} cards…",
+    "importing_other": "Importando {{count, number}} cards…",
+    "imported_one": "{{count, number}} importado",
+    "imported_many": "{{count, number}} importados",
+    "imported_other": "{{count, number}} importados",
+    "nothingImported": "Nada importado",
+    "skippedDuplicates_one": "{{count, number}} duplicado ignorado",
+    "skippedDuplicates_many": "{{count, number}} duplicados ignorados",
+    "skippedDuplicates_other": "{{count, number}} duplicados ignorados",
+    "skippedInvalid_one": "{{count, number}} linha inválida ignorada",
+    "skippedInvalid_many": "{{count, number}} linhas inválidas ignoradas",
+    "skippedInvalid_other": "{{count, number}} linhas inválidas ignoradas",
+    "skippedList": "Linhas ignoradas",
+    "line": "Linha {{line}}",
+    "reason": {
+      "duplicate": "Duplicado",
+      "invalid": "Inválida"
+    },
+    "unlisted_one": "E mais {{count, number}} linha ignorada que não está na lista.",
+    "unlisted_many": "E mais {{count, number}} linhas ignoradas que não estão na lista.",
+    "unlisted_other": "E mais {{count, number}} linhas ignoradas que não estão na lista.",
+    "another": "Tentar outro arquivo",
+    "errorTitle": "Não deu pra importar {{file}}"
+  }
+}

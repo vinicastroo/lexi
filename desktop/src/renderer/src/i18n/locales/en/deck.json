@@ -1,1 +1,102 @@
-{}
+{
+  "backToDecks": "Back to decks",
+  "addCard": "Add card",
+  "study": {
+    "label": "Study this deck · {{count, number}}",
+    "empty": "No cards to study yet",
+    "nothingDue": "Nothing due",
+    "nothingDueNext": "Nothing due · next card {{when}}"
+  },
+  "stats": {
+    "total": "cards",
+    "due": "due",
+    "new": "new",
+    "learning": "learning"
+  },
+  "menu": {
+    "label": "Deck actions",
+    "edit": "Edit deck",
+    "generate": "Generate with AI",
+    "import": "Import CSV",
+    "export": "Export CSV",
+    "delete": "Delete deck"
+  },
+  "search": {
+    "label": "Search cards",
+    "placeholder": "Search cards  ( / )"
+  },
+  "sort": {
+    "label": "Sort cards",
+    "next_review": "Next review",
+    "newest": "Newest first",
+    "alphabetical": "A to Z"
+  },
+  "columns": {
+    "front": "Front",
+    "meaning": "Meaning",
+    "next": "Next review",
+    "state": "State"
+  },
+  "cards": {
+    "title": "Cards",
+    "found_one": "{{count, number}} match",
+    "found_other": "{{count, number}} matches",
+    "showing": "Showing {{shown}} of {{total}}",
+    "errorTitle": "Couldn't load the cards",
+    "errorDescription": "Lexi's engine didn't answer. Try again.",
+    "noMatch": "No cards match “{{search}}”",
+    "noMatchHint": "Check the spelling or try a shorter word.",
+    "clearSearch": "Clear search",
+    "emptyTitle": "No cards yet",
+    "emptyDescription": "Add your first card, let AI draft some, or import a CSV."
+  },
+  "row": {
+    "open": "Edit card {{front}}",
+    "actions": "Actions for {{front}}",
+    "dueNow": "Due now"
+  },
+  "error": {
+    "title": "Couldn't load this deck",
+    "description": "Lexi's engine didn't answer. Try again."
+  },
+  "notFound": {
+    "title": "This deck doesn't exist anymore",
+    "description": "It may have been deleted."
+  },
+  "toast": {
+    "cardDeleted": "Card deleted",
+    "cardRestored": "Card restored",
+    "exported": "Saved {{file}}",
+    "deckDeleted": "{{name}} deleted"
+  },
+  "delete": {
+    "title": "Delete “{{name}}”?",
+    "description_one": "This deletes the deck and its {{count, number}} card for good. This can't be undone.",
+    "description_other": "This deletes the deck and its {{count, number}} cards for good. This can't be undone.",
+    "confirm": "Delete deck"
+  },
+  "import": {
+    "titleImporting": "Importing…",
+    "titleDone": "Import finished",
+    "titleError": "Couldn't import",
+    "importing_one": "Importing {{count, number}} card…",
+    "importing_other": "Importing {{count, number}} cards…",
+    "imported_one": "Imported {{count, number}}",
+    "imported_other": "Imported {{count, number}}",
+    "nothingImported": "Nothing imported",
+    "skippedDuplicates_one": "skipped {{count, number}} duplicate",
+    "skippedDuplicates_other": "skipped {{count, number}} duplicates",
+    "skippedInvalid_one": "skipped {{count, number}} invalid line",
+    "skippedInvalid_other": "skipped {{count, number}} invalid lines",
+    "skippedList": "Skipped lines",
+    "line": "Line {{line}}",
+    "reason": {
+      "duplicate": "Duplicate",
+      "invalid": "Invalid"
+    },
+    "unlisted_one": "And {{count, number}} more skipped line not listed.",
+    "unlisted_other": "And {{count, number}} more skipped lines not listed.",
+    "another": "Try another file",
+    "errorTitle": "Couldn't import {{file}}"
+  }
+}

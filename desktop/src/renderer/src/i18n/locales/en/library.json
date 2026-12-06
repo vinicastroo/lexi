@@ -1,1 +1,23 @@
-{}
+{
+  "title": "Library",
+  "subtitle_one": "{{count, number}} ready deck. Add one and start studying.",
+  "subtitle_other": "{{count, number}} ready decks. Add one and start studying.",
+  "subtitleLoading": "Ready-made decks by environment and level.",
+  "filter": {
+    "level": "Level",
+    "all": "All"
+  },
+  "addedOf": "{{added}} of {{total}} added",
+  "addDeck": "Add {{name}}",
+  "openDeck": "Open deck",
+  "samples": "Sample words",
+  "error": {
+    "title": "Couldn't load the library",
+    "description": "Lexi's engine didn't answer. Try again."
+  },
+  "toast": {
+    "added_one": "{{name}} added. {{count, number}} new card",
+    "added_other": "{{name}} added. {{count, number}} new cards",
+    "alreadyAdded": "You already added this deck."
+  }
+}

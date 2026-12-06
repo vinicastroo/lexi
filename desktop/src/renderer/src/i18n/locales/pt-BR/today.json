@@ -1,1 +1,49 @@
-{}
+{
+  "greeting": {
+    "morning": "Bom dia",
+    "afternoon": "Boa tarde",
+    "evening": "Boa noite"
+  },
+  "plan": "Seu plano de hoje está aqui.",
+  "streak": {
+    "atRisk": "Estude 1 card pra manter sua sequência de {{count, number}} dias",
+    "extended_one": "Sequência iniciada! {{count, number}} dia e contando.",
+    "extended_many": "Sequência aumentou! {{count, number}} dias e contando.",
+    "extended_other": "Sequência aumentou! {{count, number}} dias e contando."
+  },
+  "goal": {
+    "label": "Meta diária",
+    "of": "de {{goal}}",
+    "met": "Meta do dia batida. Boa!",
+    "remaining_one": "Falta {{count, number}} revisão pra meta do dia",
+    "remaining_many": "Faltam {{count, number}} revisões pra meta do dia",
+    "remaining_other": "Faltam {{count, number}} revisões pra meta do dia"
+  },
+  "studyNow": "Estudar agora · {{count, number}}",
+  "addCards": "Adicionar cards novos",
+  "allDone": {
+    "title": "Tudo em dia!",
+    "next": "Próxima revisão {{when}}",
+    "nothingScheduled": "Nada agendado. Adicione cards novos pra continuar."
+  },
+  "decks": {
+    "title": "Decks pra estudar",
+    "titleAll": "Seus decks",
+    "seeAll": "Ver todos os decks ({{count, number}})"
+  },
+  "upNext": "Em seguida: {{count, number}} amanhã",
+  "error": {
+    "title": "Não deu pra carregar o plano de hoje",
+    "description": "O motor do Lexi não respondeu. Tente de novo."
+  },
+  "welcome": {
+    "title": "Seu inglês começa aqui",
+    "description": "Escolha seu nível e adicione um deck pronto com um clique. Dá pra adicionar mais depois.",
+    "browse": "Explorar a biblioteca",
+    "create": "Criar um deck",
+    "generate": "Gerar com IA",
+    "addDeck": "Adicionar {{name}}",
+    "startersError": "Não deu pra carregar a biblioteca",
+    "startersErrorHint": "Você ainda pode criar um deck ou tentar de novo."
+  }
+}

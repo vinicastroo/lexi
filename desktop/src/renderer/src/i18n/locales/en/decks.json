@@ -1,1 +1,56 @@
-{}
+{
+  "title": "Decks",
+  "subtitle_one": "{{count, number}} deck",
+  "subtitle_other": "{{count, number}} decks",
+  "actions": {
+    "generate": "Generate with AI",
+    "browse": "Browse the library",
+    "new": "New deck"
+  },
+  "search": {
+    "label": "Search decks",
+    "placeholder": "Search decks"
+  },
+  "filter": {
+    "level": "Level",
+    "all": "All"
+  },
+  "group": "Group by environment",
+  "other": "Other",
+  "none": {
+    "titleSearch": "No decks match “{{search}}”",
+    "titleLevel": "No decks at this level yet",
+    "description": "Try another search or level.",
+    "clearSearch": "Clear search",
+    "clearFilters": "Clear filters"
+  },
+  "error": {
+    "title": "Couldn't load your decks",
+    "description": "Lexi's engine didn't answer. Try again."
+  },
+  "form": {
+    "createTitle": "New deck",
+    "editTitle": "Edit deck",
+    "create": "Create deck",
+    "name": "Name",
+    "namePlaceholder": "Phrasal verbs for meetings",
+    "environment": "Environment",
+    "none": "None",
+    "description": "Description",
+    "descriptionPlaceholder": "What's inside this deck?",
+    "preview": "Preview",
+    "previewName": "Your deck name",
+    "cover": "Cover",
+    "color": "Colour",
+    "saveError": "Couldn't save the deck",
+    "errors": {
+      "nameRequired": "Give your deck a name",
+      "nameTooLong": "Keep the name under 80 characters",
+      "descriptionTooLong": "Keep the description under 280 characters"
+    }
+  },
+  "toast": {
+    "created": "{{name}} created",
+    "updated": "{{name}} updated"
+  }
+}

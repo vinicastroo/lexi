@@ -1,1 +1,47 @@
-{}
+{
+  "greeting": {
+    "morning": "Good morning",
+    "afternoon": "Good afternoon",
+    "evening": "Good evening"
+  },
+  "plan": "Here's your plan for today.",
+  "streak": {
+    "atRisk": "Study 1 card to keep your {{count, number}} day streak",
+    "extended_one": "Streak started! {{count, number}} day and counting.",
+    "extended_other": "Streak extended! {{count, number}} days and counting."
+  },
+  "goal": {
+    "label": "Daily goal",
+    "of": "of {{goal}}",
+    "met": "Daily goal met. Nice!",
+    "remaining_one": "{{count, number}} review to your daily goal",
+    "remaining_other": "{{count, number}} reviews to your daily goal"
+  },
+  "studyNow": "Study now · {{count, number}}",
+  "addCards": "Add new cards",
+  "allDone": {
+    "title": "All caught up!",
+    "next": "Next review {{when}}",
+    "nothingScheduled": "Nothing is scheduled. Add new cards to keep going."
+  },
+  "decks": {
+    "title": "Decks to study",
+    "titleAll": "Your decks",
+    "seeAll": "See all decks ({{count, number}})"
+  },
+  "upNext": "Up next: {{count, number}} tomorrow",
+  "error": {
+    "title": "Couldn't load today's plan",
+    "description": "Lexi's engine didn't answer. Try again."
+  },
+  "welcome": {
+    "title": "Your English starts here",
+    "description": "Pick your level and add a ready-made deck in one click. You can add more later.",
+    "browse": "Browse the library",
+    "create": "Create a deck",
+    "generate": "Generate with AI",
+    "addDeck": "Add {{name}}",
+    "startersError": "Couldn't load the library",
+    "startersErrorHint": "You can still create a deck or try again."
+  }
+}

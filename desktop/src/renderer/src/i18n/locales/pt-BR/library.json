@@ -1,1 +1,25 @@
-{}
+{
+  "title": "Biblioteca",
+  "subtitle_one": "{{count, number}} deck pronto. Adicione um e comece a estudar.",
+  "subtitle_many": "{{count, number}} decks prontos. Adicione um e comece a estudar.",
+  "subtitle_other": "{{count, number}} decks prontos. Adicione um e comece a estudar.",
+  "subtitleLoading": "Decks prontos por ambiente e nível.",
+  "filter": {
+    "level": "Nível",
+    "all": "Todos"
+  },
+  "addedOf": "{{added}} de {{total}} adicionados",
+  "addDeck": "Adicionar {{name}}",
+  "openDeck": "Abrir deck",
+  "samples": "Palavras de exemplo",
+  "error": {
+    "title": "Não deu pra carregar a biblioteca",
+    "description": "O motor do Lexi não respondeu. Tente de novo."
+  },
+  "toast": {
+    "added_one": "{{name}} adicionado. {{count, number}} card novo",
+    "added_many": "{{name}} adicionado. {{count, number}} cards novos",
+    "added_other": "{{name}} adicionado. {{count, number}} cards novos",
+    "alreadyAdded": "Você já adicionou este deck."
+  }
+}

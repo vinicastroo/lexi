@@ -36,6 +36,21 @@ describe('Mascot, CoverArt, CoverTile', () => {
     ).toBe('var(--color-fg)')
   })
 
+  it('Mascot ink tone inverts the eyes and drops the old face variable', () => {
+    const { container } = render(<Mascot tone="ink" />)
+    const style = (container.firstElementChild as HTMLElement).style
+    expect(style.getPropertyValue('--mascot-eye')).toBe('var(--color-bg)')
+    expect(style.getPropertyValue('--mascot-pupil')).toBe('var(--color-fg)')
+    expect(style.getPropertyValue('--mascot-face')).toBe('')
+  })
+
+  it('Mascot brand tone sets no overrides', () => {
+    const { container } = render(<Mascot />)
+    expect(
+      (container.firstElementChild as HTMLElement).style.getPropertyValue('--mascot-eye'),
+    ).toBe('')
+  })
+
   it('CoverArt is decorative and falls back when a cover is missing', () => {
     const { container, rerender } = render(<CoverArt cover="work" size={48} />)
     expect(container.firstElementChild).toHaveAttribute('aria-hidden', 'true')

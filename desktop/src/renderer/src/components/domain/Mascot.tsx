@@ -37,11 +37,12 @@ const TONES: Record<MascotTone, CSSProperties> = {
   brand: {},
   ink: {
     '--mascot-body': 'var(--color-fg)',
-    '--mascot-face': 'var(--color-surface)',
+    '--mascot-eye': 'var(--color-bg)',
+    '--mascot-pupil': 'var(--color-fg)',
   } as CSSProperties,
 }
 
-/** Lexi, the speech bubble flashcard. Decorative (aria-hidden); a missing file shows a soft blob. */
+/** Lexi, the flashcard standing in front of a peach card; the face is just two eyes. Decorative (aria-hidden); a missing file shows a soft blob. */
 export function Mascot({ expression = 'idle', size = 96, tone = 'brand', className }: MascotProps) {
   const svg = svgs[expression]
   const style: CSSProperties = { width: size, height: size, ...TONES[tone] }

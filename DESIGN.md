@@ -60,8 +60,15 @@ Proposed by Claude and approved by the owner on 2026-12-06, with the accent chan
 - 2026-12-06 · Deck covers are a custom cozy illustration set, separate from the Lucide UI icons · owner asked for cozy icons; one set for interface icons, one for illustrations.
 - 2026-12-06 · A cute mascot as the logo, used in a few moments only · owner's request (supersedes "avoid the mascot"); limited so it never becomes childish.
 - 2026-12-06 · Unit tests for every module (pytest and Vitest), enforced in CI · owner's request, to make future changes safe.
+- 2026-12-06 · Every state in `design/states.md` is a board in the app's state gallery (`#/__boards`, 159 boards, light and dark), and every component has a guide board with its states matrix · craft's boards mapped to code: design and code can't drift.
+- 2026-12-06 · Danger buttons are a solid red ladder (`danger-strong` with `on-primary` text) · AA contrast in both themes; a bordered red label fought the "hover only darkens the border" rule.
+- 2026-12-06 · Study keeps the answered card on screen until the next one arrives, inside one fixed card height · the card never jumps while saving.
+- 2026-12-06 · Shortcuts keep working while a radio or checkbox has focus · they aren't places you type.
+- 2026-12-06 · Thin scrollbars in token colours · the platform's grey bars looked like the dated apps we avoid.
 
 ## Open questions
+- A native speaker should review the 360 library cards (translations and IPA were checked by the content agents and spot-checked, not by a human teacher).
+- The Library subtitle counts the filtered decks ("8 ready decks" under Intermediate); say "8 of 24"?
 - Phrasal verbs and job interview as their own decks, besides the environments? (assumed no; they live inside Work and Everyday)
 - The mascot's name: Lexi, like the app? (assumed yes)
 - Turquoise is deep in light mode (#0d9e8f) to keep 3:1 contrast for icons and bars, and bright in dark mode (#2dd4bf). Is the light shade too dark?

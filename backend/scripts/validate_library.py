@@ -17,8 +17,24 @@ from pydantic import BaseModel, ConfigDict, Field, ValidationError, field_valida
 LIBRARY = Path(__file__).resolve().parent.parent / "src" / "lexi_api" / "library"
 TOPICS = ("work", "tech", "science", "relationships", "travel", "food", "health", "everyday")
 LEVELS = ("basic", "intermediate", "advanced")
-IPA = re.compile(r"^/[a-zæɑɒɔəɚɛɜɝɪʊʌθðŋʃʒʤʧɹɾɫʔˈˌːɡ.‿ ()-]+/$")
-STOP = {"to", "a", "an", "the", "be", "get", "of", "in", "on", "at", "for", "with", "up", "out", "off"}
+IPA = re.compile(r"^/[a-zæɑɒɔəɚɛɜɝɪʊʌθðŋʃʒʤʧɹɾɫʔˈˌːɡ.‿ ()-]+/$")  # noqa: RUF001
+STOP = {
+    "to",
+    "a",
+    "an",
+    "the",
+    "be",
+    "get",
+    "of",
+    "in",
+    "on",
+    "at",
+    "for",
+    "with",
+    "up",
+    "out",
+    "off",
+}
 
 
 class Localized(BaseModel):
@@ -67,7 +83,9 @@ class Deck(BaseModel):
 
 class LibraryFile(BaseModel):
     model_config = ConfigDict(extra="forbid")
-    topic: Literal["work", "tech", "science", "relationships", "travel", "food", "health", "everyday"]
+    topic: Literal[
+        "work", "tech", "science", "relationships", "travel", "food", "health", "everyday"
+    ]
     decks: list[Deck] = Field(min_length=3, max_length=3)
 
 
@@ -95,7 +113,9 @@ def check(path: Path) -> tuple[list[str], list[str]]:
         for card in deck.cards:
             norm = card.front.lower()
             if norm in seen_topic:
-                errors.append(f"{deck.key}: duplicate front {card.front!r} (also in {seen_topic[norm]})")
+                errors.append(
+                    f"{deck.key}: duplicate front {card.front!r} (also in {seen_topic[norm]})"
+                )
             seen_topic[norm] = deck.key
             if card.back.strip().lower() == norm:
                 errors.append(f"{deck.key}: back equals front for {card.front!r}")
@@ -117,7 +137,9 @@ def main(argv: list[str]) -> int:
             total_errors += 1
             continue
         errors, warnings = check(path)
-        cards = sum(len(d["cards"]) for d in json.loads(path.read_text(encoding="utf-8")).get("decks", []))
+        cards = sum(
+            len(d["cards"]) for d in json.loads(path.read_text(encoding="utf-8")).get("decks", [])
+        )
         print(f"{path.name}: {cards} cards, {len(errors)} error(s), {len(warnings)} warning(s)")
         for line in errors:
             print(f"  ERROR {line}")

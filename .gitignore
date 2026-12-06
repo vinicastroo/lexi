@@ -32,3 +32,6 @@ backend/.lexi-data/
 .env
 .env.*
 !.env.example
+backend/.lexi-demo/
+.lexi-data/
+.lexi-demo/

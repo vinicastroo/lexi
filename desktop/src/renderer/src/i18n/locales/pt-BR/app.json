@@ -1,0 +1,51 @@
+{
+  "name": "Lexi",
+  "shell": {
+    "mainNav": "Principal",
+    "nav": {
+      "today": "Hoje",
+      "decks": "Decks",
+      "library": "Biblioteca",
+      "stats": "Estatísticas",
+      "settings": "Ajustes"
+    },
+    "streak_one": "Sequência de {{count, number}} dia",
+    "streak_many": "Sequência de {{count, number}} dias",
+    "streak_other": "Sequência de {{count, number}} dias",
+    "streakNone": "Comece uma sequência hoje",
+    "version": "Versão {{version}}"
+  },
+  "engine": {
+    "starting": {
+      "title": "Iniciando o Lexi…",
+      "slow": "Ainda iniciando, a primeira vez demora um pouco mais"
+    },
+    "failed": {
+      "title": "O motor do Lexi não iniciou",
+      "body": "O Lexi precisa do motor local pra funcionar. Reinicie ou copie os detalhes se o problema voltar.",
+      "restart": "Reiniciar",
+      "copyDetails": "Copiar detalhes do erro",
+      "copied": "Detalhes copiados",
+      "restarting": "Reiniciando…"
+    },
+    "unreachable": {
+      "title": "Não deu pra conectar ao motor do Lexi",
+      "body": "O motor não está respondendo. Confira se ele está rodando e tente de novo.",
+      "retry": "Tentar de novo"
+    }
+  },
+  "placeholder": {
+    "label": "Tela provisória",
+    "body": "Essa tela ainda está sendo construída."
+  },
+  "notFound": {
+    "title": "Essa página não existe",
+    "body": "O link pode ser antigo. Volte pra Hoje.",
+    "back": "Voltar pra Hoje"
+  },
+  "crash": {
+    "title": "Algo quebrou",
+    "body": "O Lexi encontrou um erro inesperado. Recarregue pra continuar.",
+    "reload": "Recarregar"
+  }
+}

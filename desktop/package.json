@@ -22,7 +22,7 @@
     "test:watch": "vitest",
     "test:coverage": "vitest run --coverage",
     "test:e2e": "playwright test",
-    "gen:api": "openapi-typescript ../backend/openapi.json -o src/renderer/src/lib/api-schema.d.ts && prettier --write src/renderer/src/lib/api-schema.d.ts"
+    "gen:api": "openapi-typescript ../backend/openapi.json -o src/renderer/src/lib/api-schema.d.ts && node scripts/gen-api-types.mjs && prettier --write src/renderer/src/lib/api-schema.d.ts src/renderer/src/lib/api-types.ts"
   },
   "dependencies": {
     "@fontsource-variable/bricolage-grotesque": "^5.2.0",

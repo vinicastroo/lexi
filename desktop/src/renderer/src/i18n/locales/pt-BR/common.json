@@ -1,0 +1,146 @@
+{
+  "buttons": {
+    "save": "Salvar",
+    "cancel": "Cancelar",
+    "close": "Fechar",
+    "delete": "Excluir",
+    "edit": "Editar",
+    "add": "Adicionar",
+    "retry": "Tentar de novo",
+    "back": "Voltar",
+    "confirm": "Confirmar",
+    "undo": "Desfazer",
+    "copy": "Copiar",
+    "clear": "Limpar",
+    "loadMore": "Carregar mais",
+    "done": "Pronto",
+    "discard": "Descartar",
+    "studyNow": "Estudar agora",
+    "tryAgain": "Tentar de novo",
+    "openSettings": "Abrir Ajustes"
+  },
+  "status": {
+    "loading": "Carregando",
+    "saved": "Salvo",
+    "optional": "opcional",
+    "required": "obrigatório",
+    "new": "Novo",
+    "added": "Adicionado",
+    "selected": "Selecionado"
+  },
+  "units": {
+    "card_one": "{{count, number}} card",
+    "card_other": "{{count, number}} cards",
+    "day_one": "{{count, number}} dia",
+    "day_other": "{{count, number}} dias",
+    "review_one": "{{count, number}} revisão",
+    "review_many": "{{count, number}} revisões",
+    "review_other": "{{count, number}} revisões",
+    "dueCount": "{{count, number}} pra revisar",
+    "newCount": "{{count, number}} novos",
+    "learningCount": "{{count, number}} aprendendo",
+    "charactersLeft_one": "falta {{count, number}} caractere",
+    "charactersLeft_many": "faltam {{count, number}} caracteres",
+    "charactersLeft_other": "faltam {{count, number}} caracteres"
+  },
+  "ratings": {
+    "again": "De novo",
+    "hard": "Difícil",
+    "good": "Bom",
+    "easy": "Fácil"
+  },
+  "cardStates": {
+    "new": "Novo",
+    "learning": "Aprendendo",
+    "young": "Recente",
+    "mature": "Fixado"
+  },
+  "counts": {
+    "new": "Novos",
+    "learning": "Aprendendo",
+    "review": "Revisão"
+  },
+  "levels": {
+    "label": "Nível",
+    "basic": {
+      "name": "Básico",
+      "cefr": "A1–A2"
+    },
+    "intermediate": {
+      "name": "Intermediário",
+      "cefr": "B1–B2"
+    },
+    "advanced": {
+      "name": "Avançado",
+      "cefr": "C1–C2"
+    }
+  },
+  "topics": {
+    "work": "Trabalho",
+    "tech": "Tecnologia",
+    "science": "Ciência",
+    "relationships": "Relacionamentos",
+    "travel": "Viagem",
+    "food": "Comida",
+    "health": "Saúde",
+    "everyday": "Dia a dia"
+  },
+  "covers": {
+    "work": "Notebook e caneca",
+    "tech": "Celular com código",
+    "science": "Frasco com bolhas",
+    "relationships": "Duas canecas e um coração",
+    "travel": "Mala",
+    "food": "Tigela de macarrão",
+    "health": "Maçã",
+    "everyday": "Despertador",
+    "books": "Livros",
+    "music": "Fones de ouvido",
+    "nature": "Vaso de planta",
+    "movies": "Pipoca",
+    "sports": "Bola",
+    "home": "Casinha",
+    "money": "Cofre de porquinho",
+    "chat": "Balões de conversa"
+  },
+  "colors": {
+    "tomato": "Tomate",
+    "tangerine": "Tangerina",
+    "sunflower": "Girassol",
+    "lime": "Limão",
+    "mint": "Menta",
+    "sky": "Céu",
+    "grape": "Uva",
+    "rose": "Rosa"
+  },
+  "errors": {
+    "unauthorized": "O Lexi não conseguiu se identificar pro motor. Reinicie o app e tente de novo.",
+    "not_found": "Não encontramos isso. Pode ter sido excluído.",
+    "deck_not_found": "Esse deck não existe mais.",
+    "card_not_found": "Esse card não existe mais.",
+    "already_installed": "Você já adicionou esse deck.",
+    "nothing_to_undo": "Nada pra desfazer.",
+    "no_api_key": "Adicione sua chave da API do Claude nos Ajustes pra usar isso.",
+    "invalid_api_key": "O Claude recusou a chave da API. Confira nos Ajustes.",
+    "busy": "O Claude está ocupado agora. Tente de novo em um minuto.",
+    "offline": "Você está offline. Isso precisa de internet.",
+    "billing": "Sua conta do Claude tem um problema de cobrança. Confira na Anthropic.",
+    "bad_output": "Não deu pra ler a resposta do Claude. Tente de novo.",
+    "upstream_error": "O serviço não respondeu direito. Tente de novo em instantes.",
+    "invalid_csv": "Não deu pra ler esse CSV. Confira as colunas e tente de novo.",
+    "file_too_large": "Esse arquivo é grande demais. O limite é 2 MB.",
+    "validation": "Alguns valores não são válidos. Confira os campos e tente de novo.",
+    "network": "Não deu pra falar com o motor do Lexi. Tente de novo.",
+    "unknown": "Algo deu errado. Tente de novo."
+  },
+  "a11y": {
+    "skipToContent": "Pular para o conteúdo",
+    "notifications": "Notificações"
+  },
+  "labels": {
+    "mastery": "Dominados",
+    "emptyDeck": "Vazio · adicione cards",
+    "dueNow": "Pra revisar",
+    "tileNew": "Novo"
+  }
+}

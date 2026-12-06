@@ -1,0 +1,64 @@
+/*
+ * Motion for overlays (Radix dialogs, menus). Opening is slower than closing.
+ * Durations come from tokens.css, which sets them to 0 under reduced motion.
+ */
+@keyframes lexi-fade-in {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes lexi-fade-out {
+  to {
+    opacity: 0;
+  }
+}
+@keyframes lexi-dialog-in {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -48%) scale(0.97);
+  }
+}
+@keyframes lexi-dialog-out {
+  to {
+    opacity: 0;
+    transform: translate(-50%, -48%) scale(0.98);
+  }
+}
+@keyframes lexi-menu-in {
+  from {
+    opacity: 0;
+    transform: translateY(-4px) scale(0.98);
+  }
+}
+
+.lexi-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  background: var(--color-overlay);
+}
+.lexi-overlay[data-state='open'] {
+  animation: lexi-fade-in var(--duration-fast) var(--ease-standard);
+}
+.lexi-overlay[data-state='closed'] {
+  animation: lexi-fade-out var(--duration-quick) var(--ease-standard);
+}
+
+.lexi-dialog {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  z-index: 50;
+  width: calc(100% - 32px);
+  transform: translate(-50%, -50%);
+}
+.lexi-dialog[data-state='open'] {
+  animation: lexi-dialog-in var(--duration-fast) var(--ease-standard);
+}
+.lexi-dialog[data-state='closed'] {
+  animation: lexi-dialog-out var(--duration-quick) var(--ease-standard);
+}
+
+.lexi-menu[data-state='open'] {
+  animation: lexi-menu-in var(--duration-fast) var(--ease-standard);
+}

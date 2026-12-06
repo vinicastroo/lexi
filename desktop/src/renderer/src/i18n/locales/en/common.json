@@ -1,0 +1,144 @@
+{
+  "buttons": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "close": "Close",
+    "delete": "Delete",
+    "edit": "Edit",
+    "add": "Add",
+    "retry": "Try again",
+    "back": "Back",
+    "confirm": "Confirm",
+    "undo": "Undo",
+    "copy": "Copy",
+    "clear": "Clear",
+    "loadMore": "Load more",
+    "done": "Done",
+    "discard": "Discard",
+    "studyNow": "Study now",
+    "tryAgain": "Try again",
+    "openSettings": "Open Settings"
+  },
+  "status": {
+    "loading": "Loading",
+    "saved": "Saved",
+    "optional": "optional",
+    "required": "required",
+    "new": "New",
+    "added": "Added",
+    "selected": "Selected"
+  },
+  "units": {
+    "card_one": "{{count, number}} card",
+    "card_other": "{{count, number}} cards",
+    "day_one": "{{count, number}} day",
+    "day_other": "{{count, number}} days",
+    "review_one": "{{count, number}} review",
+    "review_other": "{{count, number}} reviews",
+    "dueCount": "{{count, number}} due",
+    "newCount": "{{count, number}} new",
+    "learningCount": "{{count, number}} learning",
+    "charactersLeft_one": "{{count, number}} character left",
+    "charactersLeft_other": "{{count, number}} characters left"
+  },
+  "ratings": {
+    "again": "Again",
+    "hard": "Hard",
+    "good": "Good",
+    "easy": "Easy"
+  },
+  "cardStates": {
+    "new": "New",
+    "learning": "Learning",
+    "young": "Young",
+    "mature": "Mature"
+  },
+  "counts": {
+    "new": "New",
+    "learning": "Learning",
+    "review": "Review"
+  },
+  "levels": {
+    "label": "Level",
+    "basic": {
+      "name": "Basic",
+      "cefr": "A1–A2"
+    },
+    "intermediate": {
+      "name": "Intermediate",
+      "cefr": "B1–B2"
+    },
+    "advanced": {
+      "name": "Advanced",
+      "cefr": "C1–C2"
+    }
+  },
+  "topics": {
+    "work": "Work",
+    "tech": "Tech",
+    "science": "Science",
+    "relationships": "Relationships",
+    "travel": "Travel",
+    "food": "Food",
+    "health": "Health",
+    "everyday": "Everyday"
+  },
+  "covers": {
+    "work": "Laptop and mug",
+    "tech": "Phone with code",
+    "science": "Flask with bubbles",
+    "relationships": "Two mugs and a heart",
+    "travel": "Suitcase",
+    "food": "Noodle bowl",
+    "health": "Apple",
+    "everyday": "Alarm clock",
+    "books": "Books",
+    "music": "Headphones",
+    "nature": "Potted plant",
+    "movies": "Popcorn",
+    "sports": "Ball",
+    "home": "Little house",
+    "money": "Piggy bank",
+    "chat": "Speech bubbles"
+  },
+  "colors": {
+    "tomato": "Tomato",
+    "tangerine": "Tangerine",
+    "sunflower": "Sunflower",
+    "lime": "Lime",
+    "mint": "Mint",
+    "sky": "Sky",
+    "grape": "Grape",
+    "rose": "Rose"
+  },
+  "errors": {
+    "unauthorized": "Lexi couldn't prove it's you to its engine. Restart the app and try again.",
+    "not_found": "We couldn't find that. It may have been deleted.",
+    "deck_not_found": "This deck doesn't exist anymore.",
+    "card_not_found": "This card doesn't exist anymore.",
+    "already_installed": "You already added this deck.",
+    "nothing_to_undo": "Nothing to undo.",
+    "no_api_key": "Add your Claude API key in Settings to use this.",
+    "invalid_api_key": "Claude rejected the API key. Check it in Settings.",
+    "busy": "Claude is busy right now. Try again in a minute.",
+    "offline": "You're offline. This needs the internet.",
+    "billing": "Your Claude account has a billing problem. Check it at Anthropic.",
+    "bad_output": "Couldn't read Claude's answer. Try again.",
+    "upstream_error": "The service didn't answer properly. Try again in a moment.",
+    "invalid_csv": "Couldn't read that CSV file. Check the columns and try again.",
+    "file_too_large": "That file is too large. The limit is 2 MB.",
+    "validation": "Some values aren't valid. Check the fields and try again.",
+    "network": "Couldn't reach Lexi's engine. Try again.",
+    "unknown": "Something went wrong. Try again."
+  },
+  "a11y": {
+    "skipToContent": "Skip to content",
+    "notifications": "Notifications"
+  },
+  "labels": {
+    "mastery": "Mastered",
+    "emptyDeck": "Empty · add cards",
+    "dueNow": "Due",
+    "tileNew": "New"
+  }
+}

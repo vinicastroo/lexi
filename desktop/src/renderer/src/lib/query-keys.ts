@@ -26,7 +26,8 @@ export const qk = {
     activity: (days: number) => ['stats', 'activity', days] as const,
     forecast: (days: number) => ['stats', 'forecast', days] as const,
     hardest: (limit: number) => ['stats', 'hardest', limit] as const,
-    session: (since: string, deckId?: number) => ['stats', 'session', since, deckId ?? 'all'] as const,
+    session: (since: string, deckId?: number) =>
+      ['stats', 'session', since, deckId ?? 'all'] as const,
   },
   lookup: (word: string) => ['lookup', word.toLowerCase()] as const,
 }

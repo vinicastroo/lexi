@@ -1,0 +1,50 @@
+{
+  "name": "Lexi",
+  "shell": {
+    "mainNav": "Main",
+    "nav": {
+      "today": "Today",
+      "decks": "Decks",
+      "library": "Library",
+      "stats": "Stats",
+      "settings": "Settings"
+    },
+    "streak_one": "{{count, number}} day streak",
+    "streak_other": "{{count, number}} day streak",
+    "streakNone": "Start a streak today",
+    "version": "Version {{version}}"
+  },
+  "engine": {
+    "starting": {
+      "title": "Starting Lexi…",
+      "slow": "Still starting, first launch takes a bit longer"
+    },
+    "failed": {
+      "title": "Lexi's engine didn't start",
+      "body": "Lexi needs its local engine to run. Restart it, or copy the details if the problem comes back.",
+      "restart": "Restart",
+      "copyDetails": "Copy error details",
+      "copied": "Details copied",
+      "restarting": "Restarting…"
+    },
+    "unreachable": {
+      "title": "Couldn't connect to Lexi's engine",
+      "body": "The engine isn't answering. Check that it's running and try again.",
+      "retry": "Try again"
+    }
+  },
+  "placeholder": {
+    "label": "Placeholder screen",
+    "body": "This screen is being built."
+  },
+  "notFound": {
+    "title": "This page doesn't exist",
+    "body": "The link may be old. Head back to Today.",
+    "back": "Back to Today"
+  },
+  "crash": {
+    "title": "Something broke",
+    "body": "Lexi hit an unexpected error. Reload to keep going.",
+    "reload": "Reload"
+  }
+}

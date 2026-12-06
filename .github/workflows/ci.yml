@@ -1,0 +1,129 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+# A newer push to the same branch or PR cancels the run that is still going.
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+env:
+  NODE_VERSION: "22"
+  PYTHON_VERSION: "3.12"
+
+jobs:
+  backend:
+    name: Backend (ruff, mypy, pytest)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: astral-sh/setup-uv@v6
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+          enable-cache: true
+          cache-dependency-glob: backend/uv.lock
+
+      - name: Install dependencies
+        run: uv sync --locked
+
+      - name: Lint
+        run: uv run ruff check
+
+      - name: Format check
+        run: uv run ruff format --check
+
+      - name: Type check
+        run: uv run mypy
+
+      - name: Tests with coverage (fails under 85 %)
+        run: uv run pytest --cov
+
+      - name: OpenAPI schema is up to date
+        run: |
+          uv run python -m lexi_api.openapi "$RUNNER_TEMP/openapi.json"
+          diff -u openapi.json "$RUNNER_TEMP/openapi.json" \
+            || { echo "::error::backend/openapi.json is stale. Run 'uv run python -m lexi_api.openapi openapi.json' and 'npm run gen:api'."; exit 1; }
+
+      - name: Deck library is valid
+        run: uv run python scripts/validate_library.py
+
+  desktop:
+    name: Desktop (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    defaults:
+      run:
+        working-directory: desktop
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: npm
+          cache-dependency-path: desktop/package-lock.json
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Lint
+        run: npm run lint
+
+      - name: Format check
+        run: npm run format:check
+
+      - name: Type check
+        run: npm run typecheck
+
+      - name: Unit tests with coverage
+        run: npm run test:coverage
+
+      - name: Build
+        run: npm run build
+
+      # Boots the built app against a stand-in engine and checks from inside the renderer: CORS to
+      # the engine, the CSP header, path-traversal refusal and context isolation.
+      - name: Electron smoke test (Linux, virtual display)
+        if: runner.os == 'Linux'
+        shell: bash
+        env:
+          LEXI_SMOKE_TEST: "1"
+        run: |
+          export LEXI_BACKEND_CMD="node \"$GITHUB_WORKSPACE/desktop/scripts/fake-engine.mjs\""
+          xvfb-run -a npx electron . --no-sandbox
+
+      - name: Electron smoke test (Windows)
+        if: runner.os == 'Windows'
+        shell: bash
+        env:
+          LEXI_SMOKE_TEST: "1"
+        run: |
+          export LEXI_BACKEND_CMD="node \"$GITHUB_WORKSPACE/desktop/scripts/fake-engine.mjs\""
+          npx electron .
+
+  design:
+    name: Design tokens and contrast
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+      - run: python design/check_contrast.py

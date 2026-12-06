@@ -1,0 +1,130 @@
+name: Release
+
+# Push a tag like v0.1.0 to build the installers and attach them to a GitHub Release.
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Build the installers without publishing a release
+        type: boolean
+        default: true
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+env:
+  NODE_VERSION: "22"
+  PYTHON_VERSION: "3.12"
+
+jobs:
+  build:
+    name: Build ${{ matrix.name }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: Windows x64
+            os: windows-latest
+            builder: --win --x64
+            artifact: windows-x64
+            files: desktop/release/*.exe
+          # The engine is a native binary, so each macOS architecture is built on its own runner.
+          - name: macOS arm64
+            os: macos-latest
+            builder: --mac --arm64
+            artifact: macos-arm64
+            files: desktop/release/*.dmg
+          - name: macOS x64
+            os: macos-15-intel
+            builder: --mac --x64
+            artifact: macos-x64
+            files: desktop/release/*.dmg
+          - name: Linux x64
+            os: ubuntu-latest
+            builder: --linux --x64
+            artifact: linux-x64
+            files: desktop/release/*.AppImage
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: astral-sh/setup-uv@v6
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+          enable-cache: true
+          cache-dependency-glob: backend/uv.lock
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: npm
+          cache-dependency-path: desktop/package-lock.json
+
+      - name: Tag matches the app version
+        if: startsWith(github.ref, 'refs/tags/v')
+        shell: bash
+        run: |
+          version=$(node -p "require('./desktop/package.json').version")
+          [ "v$version" = "${GITHUB_REF_NAME%%-*}" ] \
+            || { echo "::error::Tag $GITHUB_REF_NAME does not match desktop/package.json version $version"; exit 1; }
+
+      - name: Install engine dependencies
+        working-directory: backend
+        run: uv sync --locked
+
+      - name: Build the engine (PyInstaller) and smoke test it
+        working-directory: backend
+        run: uv run python scripts/build_backend.py --smoke
+
+      - name: Install desktop dependencies
+        working-directory: desktop
+        run: npm ci
+
+      - name: Build the installer
+        working-directory: desktop
+        run: npm run package -- ${{ matrix.builder }}
+        env:
+          # Unsigned builds: no certificates are configured yet.
+          CSC_IDENTITY_AUTO_DISCOVERY: "false"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lexi-${{ matrix.artifact }}
+          path: ${{ matrix.files }}
+          if-no-files-found: error
+          retention-days: 14
+
+  publish:
+    name: Publish GitHub Release
+    needs: build
+    if: startsWith(github.ref, 'refs/tags/v')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    # The only job that can write: build jobs run with read-only permissions.
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: lexi-*
+          path: dist
+          merge-multiple: true
+
+      - name: Create the release and upload the installers
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          ls -lh dist
+          flags=()
+          case "$GITHUB_REF_NAME" in *-*) flags+=(--prerelease) ;; esac
+          gh release create "$GITHUB_REF_NAME" dist/* \
+            --title "Lexi $GITHUB_REF_NAME" --generate-notes --verify-tag "${flags[@]}" \
+            || gh release upload "$GITHUB_REF_NAME" dist/* --clobber

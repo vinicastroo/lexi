@@ -1,0 +1,62 @@
+# electron-builder configuration (docs/PLAN.md §10). `npm run package` runs it after `electron-vite build`.
+# The Python engine must be built first: `python ../backend/scripts/build_backend.py`.
+appId: dev.vinicastro.lexi
+productName: Lexi
+copyright: Copyright © 2026 Vinicius Castro
+artifactName: Lexi-${version}-${os}-${arch}.${ext}
+
+directories:
+  output: release
+  buildResources: build
+
+# The renderer is bundled by Vite, so the app needs nothing from node_modules at run time.
+files:
+  - out/**
+  - '!out/web/**'
+  - '!**/*.map'
+  - '!node_modules'
+
+asar: true
+
+# The PyInstaller bundle lands in <resources>/backend/lexi-backend (see src/main/engine.ts).
+extraResources:
+  - from: ../backend/dist/lexi-backend
+    to: backend/lexi-backend
+    filter:
+      - '**/*'
+
+win:
+  icon: build/icon.png
+  target:
+    - target: nsis
+      arch: [x64]
+
+nsis:
+  oneClick: false
+  perMachine: false # per-user install: no admin prompt, updates without UAC
+  allowToChangeInstallationDirectory: true
+  deleteAppDataOnUninstall: false # the study history belongs to the user
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: Lexi
+
+mac:
+  icon: build/icon.png
+  category: public.app-category.education
+  target:
+    - target: dmg
+      arch: [x64, arm64]
+  # Unsigned for now: add an Apple Developer ID and notarisation secrets to the release workflow.
+  identity: null
+
+dmg:
+  title: Lexi ${version}
+
+linux:
+  icon: build/icon.png
+  category: Education
+  executableName: lexi
+  synopsis: Learn English with flashcards
+  target:
+    - target: AppImage
+      arch: [x64]

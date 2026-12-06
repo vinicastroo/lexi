@@ -13,9 +13,7 @@ export interface LexiRuntimeConfig {
 }
 
 export type EngineStatus =
-  | { state: 'starting' }
-  | { state: 'ready' }
-  | { state: 'failed'; message: string; details: string }
+  { state: 'starting' } | { state: 'ready' } | { state: 'failed'; message: string; details: string }
 
 export interface LexiBridge {
   getConfig(): Promise<LexiRuntimeConfig>

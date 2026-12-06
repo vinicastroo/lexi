@@ -308,14 +308,14 @@ Study keys: Space flips, then Space = Good; 1–4 answer; P listen; E edit; U un
       "name": { "en": "First week at work", "pt-BR": "Primeira semana no trabalho" },
       "description": { "en": "Everyday office words: meetings, schedules and coworkers.", "pt-BR": "Palavras do escritório: reuniões, horários e colegas." },
       "cards": [
-        { "front": "meeting", "back": "reunião", "example": "Our team meeting starts at nine.", "phonetic": "/ˈmiː.t̬ɪŋ/", "notes": null }
+        { "front": "meeting", "back": "reunião", "example": "Our team meeting starts at nine.", "phonetic": "/ˈmiːtɪŋ/", "notes": null }
       ]
     }
   ]
 }
 ```
 
-Rules: three decks per topic (basic, intermediate, advanced), **15 cards each**; fronts unique across the topic; front in English (lowercase unless a proper noun; verbs without "to" unless needed; phrasal verbs and short phrases welcome from intermediate on); back a short Portuguese (Brazil) meaning (≤ 60 characters is ideal; two senses separated by "; " when both are common); one natural example (8–20 words) that uses the front and fits the topic; IPA in General American between slashes for words and short phrases (null for long phrases); notes in Portuguese only when they help (false friends, irregular forms, register, a common mistake by Brazilians). Levels follow CEFR: basic A1–A2 (high-frequency words), intermediate B1–B2 (collocations, phrasal verbs), advanced C1–C2 (idioms, nuance, formal register). Work includes job interview phrases (intermediate and advanced); phrasal verbs appear in Work and Everyday. Accuracy matters more than cleverness: double-check every translation and IPA.
+Rules: three decks per topic (basic, intermediate, advanced), **15 cards each**; fronts unique across the topic; front in English (lowercase unless a proper noun; verbs without "to" unless needed; phrasal verbs and short phrases welcome from intermediate on); back a short Portuguese (Brazil) meaning (≤ 60 characters is ideal; two senses separated by "; " when both are common); one natural example (8–20 words) that uses the front and fits the topic; IPA between slashes for words and short phrases (null for long phrases), broad General American like Cambridge's US entries but **without diacritics**: write the flap as t (/ˈmiːtɪŋ/, /ˈwɑːtɚ/), r as r, ɚ and ɝ for r-coloured vowels, ˈ and ˌ for stress, ː allowed, syllable dots optional (the validator rejects other symbols); notes in Portuguese only when they help (false friends, irregular forms, register, a common mistake by Brazilians). Levels follow CEFR: basic A1–A2 (high-frequency words), intermediate B1–B2 (collocations, phrasal verbs), advanced C1–C2 (idioms, nuance, formal register). Work includes job interview phrases (intermediate and advanced); phrasal verbs appear in Work and Everyday. Accuracy matters more than cleverness: double-check every translation and IPA.
 
 ## 10. Desktop shell, packaging, CI (desktop agent)
 

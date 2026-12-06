@@ -183,4 +183,10 @@
   ::placeholder {
     color: var(--color-fg-placeholder);
   }
+
+  /* Thin scrollbars in the token colours instead of the platform's grey ones */
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-border-hover) transparent;
+  }
 }

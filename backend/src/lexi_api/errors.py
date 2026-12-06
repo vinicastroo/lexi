@@ -45,9 +45,21 @@ class ErrorResponse(BaseModel):
     detail: ErrorDetail
 
 
+# Python 3.13 renamed some ``http.HTTPStatus`` phrases (413 is "Content Too Large" per RFC 9110,
+# "Request Entity Too Large" before). FastAPI copies the phrase into the schema, so pin it here
+# to keep ``openapi.json`` the same whichever Python generates it.
+_STABLE_DESCRIPTIONS = {413: "Content Too Large"}
+
+
 def error_responses(*statuses: int) -> dict[int | str, dict[str, Any]]:
     """OpenAPI ``responses`` entries so the generated client knows the error shape."""
-    return {status: {"model": ErrorResponse} for status in statuses}
+    responses: dict[int | str, dict[str, Any]] = {}
+    for status in statuses:
+        entry: dict[str, Any] = {"model": ErrorResponse}
+        if status in _STABLE_DESCRIPTIONS:
+            entry["description"] = _STABLE_DESCRIPTIONS[status]
+        responses[status] = entry
+    return responses
 
 
 def not_found(code: str, what: str, identifier: object) -> AppError:

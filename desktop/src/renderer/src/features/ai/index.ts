@@ -1,1 +1,1 @@
-export { GenerateDialog } from './GenerateDialog'
+export { GenerateDialog, type GenerateDialogProps } from './GenerateDialog'

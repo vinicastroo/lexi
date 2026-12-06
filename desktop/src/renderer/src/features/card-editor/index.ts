@@ -1,1 +1,1 @@
-export { CardEditorDialog } from './CardEditorDialog'
+export { CardEditorDialog, type CardEditorDialogProps } from './CardEditorDialog'

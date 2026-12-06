@@ -48,7 +48,7 @@ export default defineConfig({
     },
     {
       // A production build served by `vite preview`: closest to what Electron loads.
-      command: `npx vite build --outDir out/e2e --emptyOutDir && npx vite preview --outDir out/e2e --port ${webPort}`,
+      command: `npx vite build --outDir ../../out/e2e --emptyOutDir && npx vite preview --outDir ../../out/e2e --port ${webPort}`,
       url: `http://127.0.0.1:${webPort}`,
       env: { ...baseEnv, VITE_API_URL: `http://127.0.0.1:${enginePort}` },
       reuseExistingServer: false,

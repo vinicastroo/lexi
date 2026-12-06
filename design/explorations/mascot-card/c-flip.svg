@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Lexi">
+  <ellipse cx="60" cy="118" rx="34" ry="5" fill="var(--color-illo-shadow)"/>
+  <path d="M30 14L88 24Q96 25.5 96 34V94Q96 102.5 88 104L30 114Q18 116 18 104V24Q18 12 30 14Z" fill="var(--mascot-body, var(--color-accent))"/>
+  <ellipse cx="44" cy="58" rx="6" ry="9" fill="var(--mascot-face, var(--color-surface))"/>
+  <ellipse cx="68" cy="60" rx="5.5" ry="8.5" fill="var(--mascot-face, var(--color-surface))"/>
+  <path d="M48 77Q56 84 64 78" fill="none" stroke="var(--mascot-face, var(--color-surface))" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="32" cy="73" r="5.5" fill="var(--color-illo-blush)" opacity=".85"/>
+  <circle cx="80" cy="75" r="5" fill="var(--color-illo-blush)" opacity=".85"/>
+  <path d="M106 40Q114 64 106 88" fill="none" stroke="var(--mascot-body, var(--color-accent))" stroke-width="4.5" stroke-linecap="round" opacity=".55"/>
+  <path d="M117 50Q122 64 117 78" fill="none" stroke="var(--mascot-body, var(--color-accent))" stroke-width="4" stroke-linecap="round" opacity=".3"/>
+</svg>

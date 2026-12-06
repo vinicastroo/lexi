@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Lexi">
+  <ellipse cx="62" cy="119" rx="38" ry="5" fill="var(--color-illo-shadow)"/>
+  <rect x="38" y="8" width="70" height="92" rx="16" transform="rotate(12 73 54)" fill="var(--mascot-back, var(--color-illo-peach))"/>
+  <g transform="rotate(-5 58 66)">
+    <rect x="18" y="18" width="78" height="96" rx="17" fill="var(--mascot-body, var(--color-accent))"/>
+    <ellipse cx="45" cy="62" rx="6.5" ry="9" fill="var(--mascot-face, var(--color-surface))"/>
+    <ellipse cx="71" cy="62" rx="6.5" ry="9" fill="var(--mascot-face, var(--color-surface))"/>
+    <path d="M49 78Q58 85 67 78" fill="none" stroke="var(--mascot-face, var(--color-surface))" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="33" cy="75" r="5.5" fill="var(--color-illo-blush)" opacity=".85"/>
+    <circle cx="83" cy="75" r="5.5" fill="var(--color-illo-blush)" opacity=".85"/>
+  </g>
+</svg>

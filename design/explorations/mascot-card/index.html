@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Lexi · mascote card · 3 direções</title>
+<script>const t=new URLSearchParams(location.search).get('theme'); if(t) document.documentElement.dataset.theme=t</script>
+<link rel="stylesheet" href="../../guide.css">
+<style>
+  .opts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+  .opt{background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-lg);padding:20px}
+  .opt h3{margin:0 0 4px;font-family:var(--font-display);font-size:var(--text-title)}
+  .opt p{margin:0 0 14px;color:var(--color-fg-muted);font-size:var(--text-small);line-height:var(--leading-small)}
+  .row{display:flex;align-items:flex-end;gap:14px;flex-wrap:wrap}
+  .m{width:112px;height:112px}.s{width:48px;height:48px}.xs{width:28px;height:28px}
+  .ink{--mascot-body:var(--color-fg)}
+  .tile{width:96px;height:96px;border-radius:24px;background:var(--color-illo-cream);display:grid;place-items:center}.tile .s2{width:72px;height:72px}
+  .lock{display:flex;align-items:center;gap:8px;margin-top:16px;font-family:var(--font-display);font-weight:800;font-size:26px;letter-spacing:-.03em}.lock span{width:36px;height:36px}
+  .rec{display:inline-block;margin-left:6px;padding:2px 8px;border-radius:999px;background:var(--color-accent-bg);color:var(--color-accent-text);font-size:12px;font-family:var(--font-sans);font-weight:600;vertical-align:middle}
+  svg{width:100%;height:100%;display:block}
+</style></head>
+<body><main class="board">
+<p class="board-kicker">craft-explore · mascote · o dono pediu "pode ser um card"</p>
+<h1 class="board-title" style="font-size:var(--text-heading)">Mascote como flashcard · 3 direções</h1>
+<p class="legend">Mesmo rosto e cores; muda a forma e o que ela conta. Cada uma em 112, 48 e 28 px, em tinta, no ícone do app e ao lado do nome.</p>
+<div class="opts">
+  <section class="opt"><h3>A · Card em pé</h3><p>Um flashcard só, levemente inclinado, com a orelha dobrada. O mais simples, mas pode lembrar ícone de arquivo.</p><div class="row" data-src="a-upright.svg"></div></section>
+  <section class="opt"><h3>B · Pilha de cards <span class="rec">recomendada</span></h3><p>O card da frente com rosto e outro atrás, como um deck. É a que mais diz "flashcards" e conversa com o logo antigo de dois cards.</p><div class="row" data-src="b-stack.svg"></div></section>
+  <section class="opt"><h3>C · Card virando</h3><p>O card em perspectiva no meio do flip, com traços de movimento. Mais dinâmico, menos legível pequeno.</p><div class="row" data-src="c-flip.svg"></div></section>
+</div>
+</main>
+<script>
+document.querySelectorAll('[data-src]').forEach(async (row) => {
+  const svg = await (await fetch(row.dataset.src)).text()
+  row.innerHTML = `<span class="m">${svg}</span><span class="m ink">${svg}</span><span class="s">${svg}</span><span class="xs ink">${svg}</span><span class="tile"><span class="s2">${svg}</span></span>`
+  row.insertAdjacentHTML('afterend', `<div class="lock"><span>${svg}</span>Lexi</div>`)
+})
+</script>
+</body></html>

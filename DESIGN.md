@@ -20,7 +20,7 @@ Proposed by Claude and approved by the owner on 2026-12-06, with the accent chan
 - Accent: turquoise green, for the logo, progress and highlights. Orange is kept only for the streak flame.
 - One colour per deck, from an 8 hue palette, like Arc's colour per space.
 - Fonts: Plus Jakarta Sans for the interface; Bricolage Grotesque for the word on a card and big numbers. Both bundled with the app, no CDN.
-- Mascot and logo: Lexi, a cute speech bubble flashcard with a face. A bold, minimal silhouette with expressions (idea from a kettlebell mascot reference the owner shared), turquoise or ink. Appears in the logo, the app icon and a few moments only: starting, empty states, session complete.
+- Mascot and logo: Lexi, a cute flashcard standing on its little feet in front of another card (a deck), with a face. A bold, minimal silhouette with expressions (idea from a kettlebell mascot reference the owner shared), turquoise or ink, peach card behind. Appears in the logo, the app icon and a few moments only: starting, empty states, session complete.
 - Deck covers: a cozy illustration set (flat, chunky, rounded objects, own palette `--color-illo-*`), one per environment plus extras for custom decks. No faces on covers, so the mascot stays special.
 - UI icons: Lucide, outline, 1.75 stroke. Illustrations and UI icons never mix.
 - Design system source: `desktop/src/renderer/src/styles/tokens.css` (guide: `design/guide-foundations.html`).
@@ -28,7 +28,7 @@ Proposed by Claude and approved by the owner on 2026-12-06, with the accent chan
 ## References
 - Noji · take: decks as visual cards with a colour and today's counts; full screen study, one big card with rating buttons below; quick card creation with audio and an example sentence; progress and streak · avoid: upsell and paywalls; an overloaded card editor.
 - Duolingo · take: streak, daily goal and a celebration at the end of a session · avoid: the mascot everywhere and the childish look.
-- Kettlebell mascot (a fitness brand's mascot set, screen recording shared by the owner) · take: one object of the theme turned into a cute character; bold silhouette; a row of expressions; one colour variant · avoid: copying the shape; ours is a speech bubble flashcard.
+- Kettlebell mascot (a fitness brand's mascot set, screen recording shared by the owner) · take: one object of the theme turned into a cute character; bold silhouette; a row of expressions; one colour variant · avoid: copying the shape; ours is a flashcard.
 - Linear · take: crispness, keyboard shortcuts, zero noise · avoid: everything dark and dense.
 - Arc Browser · take: one colour per space (here, per deck); modern and cheerful · avoid: strong gradients.
 
@@ -65,12 +65,14 @@ Proposed by Claude and approved by the owner on 2026-12-06, with the accent chan
 - 2026-12-06 · Study keeps the answered card on screen until the next one arrives, inside one fixed card height · the card never jumps while saving.
 - 2026-12-06 · Shortcuts keep working while a radio or checkbox has focus · they aren't places you type.
 - 2026-12-06 · Thin scrollbars in token colours · the platform's grey bars looked like the dated apps we avoid.
+- 2026-12-06 · Mascot redrawn as a flashcard: direction B "card stack" from three options, standing on little feet (replaces the speech bubble) · owner: "the chat bubble reads as a chat app; it could be a card". Pending the owner's look at the full expression set.
 
 ## Open questions
 - A native speaker should review the 360 library cards (translations and IPA were checked by the content agents and spot-checked, not by a human teacher).
 - The Library subtitle counts the filtered decks ("8 ready decks" under Intermediate); say "8 of 24"?
 - Phrasal verbs and job interview as their own decks, besides the environments? (assumed no; they live inside Work and Everyday)
 - The mascot's name: Lexi, like the app? (assumed yes)
+- Mascot details: feet size, the peach back card, expressions (owner reviews them tomorrow).
 - Turquoise is deep in light mode (#0d9e8f) to keep 3:1 contrast for icons and bars, and bright in dark mode (#2dd4bf). Is the light shade too dark?
 - A public deck library or community: out of the first version? (assumed out)
 - How much celebration motion is too much? (assumed: one short burst in deck colours, off with reduced motion)

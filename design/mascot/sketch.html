@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Lexi mascot sketch</title>
+<script>const t=new URLSearchParams(location.search).get('theme'); if(t) document.documentElement.dataset.theme=t</script>
+<link rel="stylesheet" href="../guide.css">
+<style>
+  .row{display:flex;gap:24px;align-items:end;padding:32px;background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-lg)}
+  .m{width:120px;height:120px} .s{width:48px;height:48px} .xs{width:28px;height:28px}
+  .ink{--mascot-body:var(--color-fg)}
+  .icon-tile{width:120px;height:120px;border-radius:28px;background:var(--color-illo-cream);display:grid;place-items:center}
+  .icon-tile .m{width:92px;height:92px}
+</style></head>
+<body><main class="board">
+<h1 class="board-title" style="font-size:var(--text-heading)">Lexi · mascot base sketch</h1>
+<p class="legend">Reference for the illustration agent: speech bubble flashcard, bold silhouette, face in negative space, blush. Brand (turquoise) and ink colourways, sizes 120 / 48 / 28, app icon tile.</p>
+<div class="row">
+  <div id="a" class="m"></div><div id="b" class="m ink"></div><div id="c" class="s"></div><div id="d" class="xs ink"></div>
+  <div class="icon-tile"><div id="e" class="m"></div></div>
+  <span class="logo" style="font-size:28px"><span id="f" style="width:40px;height:40px;display:inline-block"></span>Lexi</span>
+</div>
+</main>
+<script>
+fetch('lexi-base.svg').then(r=>r.text()).then(svg=>{for(const id of 'abcdef'){document.getElementById(id).innerHTML=svg}
+document.querySelectorAll('svg').forEach(s=>{s.style.width='100%';s.style.height='100%'})})
+</script>
+</body></html>

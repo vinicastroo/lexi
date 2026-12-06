@@ -1,0 +1,230 @@
+/*
+ * Lexi design tokens: the single source of truth for colour, type, space,
+ * radius, shadow, layout and motion.
+ *
+ * Rules (see DESIGN.md and design/guide-foundations.html):
+ *   1. Components only use roles (var(--color-fg-muted)), never raw values.
+ *   2. Every value is defined once, here. Light and dark live side by side
+ *      through light-dark(), so a role can never exist in only one theme.
+ *   3. Theme follows the OS. <html data-theme="light|dark"> forces one.
+ *
+ * Tailwind maps these roles to utilities in styles/app.css
+ * (bg-surface, text-fg-muted, border-border, ...).
+ */
+
+:root {
+  color-scheme: light dark;
+}
+
+:root[data-theme='light'] {
+  color-scheme: light;
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+}
+
+:root {
+  /* ---------- Neutrals: warm paper (light) and warm ink (dark) ---------- */
+  --color-bg: light-dark(#faf8f5, #121114); /* app background, behind panels */
+  --color-surface: light-dark(#ffffff, #1b1a1f); /* cards, panels, content */
+  --color-fill-1: light-dark(#f4f1ec, #24232a); /* inputs, secondary buttons, inset areas */
+  --color-fill-2: light-dark(#ebe6df, #2d2b33); /* tracks, pressed fills */
+  --color-border: light-dark(#e6e0d8, #302e36); /* one weight of line */
+  --color-border-hover: light-dark(#cbc3b8, #4b4752); /* the quiet hover of bordered pieces */
+  --color-divider: light-dark(#efeae4, #26252b); /* between rows, lighter than border */
+
+  --color-fg: light-dark(#1c1a17, #f3f1ec); /* main text */
+  --color-fg-muted: light-dark(#6b645b, #a9a39a); /* secondary text, captions */
+  --color-fg-placeholder: light-dark(#a39b90, #6f6a64); /* lighter than muted, never reads as typed */
+  --color-fg-disabled: light-dark(#bfb8ae, #55515a);
+
+  /* Translucent overlays for borderless pieces; they work on any ground */
+  --color-tint-hover-soft: light-dark(rgb(28 26 23 / 0.03), rgb(255 255 255 / 0.03));
+  --color-tint-hover: light-dark(rgb(28 26 23 / 0.05), rgb(255 255 255 / 0.06));
+  --color-tint-selected: light-dark(rgb(28 26 23 / 0.09), rgb(255 255 255 / 0.12));
+  --color-tint-pressed: light-dark(rgb(28 26 23 / 0.12), rgb(255 255 255 / 0.16));
+
+  /* ---------- The one primary action: ink on paper, paper on ink ---------- */
+  --color-primary: light-dark(#1c1a17, #f3f1ec);
+  --color-primary-hover: light-dark(#35312b, #ffffff);
+  --color-primary-pressed: light-dark(#4a453d, #dcd8d0);
+  --color-on-primary: light-dark(#ffffff, #121114);
+
+  /* ---------- Brand accent: turquoise green ----------
+   * Logo, progress fills, the selected nav icon, highlights. Fills, icons and
+   * large text only; small text uses --color-accent-text. */
+  --color-accent: light-dark(#0d9e8f, #2dd4bf);
+  --color-accent-bg: light-dark(#e0f7f4, #0f2a28);
+  --color-accent-text: light-dark(#0b6e66, #5eead4);
+
+  /* ---------- Streak: the flame stays orange (a game convention) ---------- */
+  --color-streak: light-dark(#f2662e, #ff7a45);
+  --color-streak-bg: light-dark(#fff0e8, #33201a);
+  --color-streak-text: light-dark(#a83b0c, #ffa274);
+
+  --color-focus: light-dark(#2563eb, #7aa2ff); /* keyboard focus ring, same everywhere */
+  --color-overlay: light-dark(rgb(28 26 23 / 0.4), rgb(0 0 0 / 0.6)); /* behind dialogs */
+
+  /* ---------- Status: -bg tinted area, -text readable on it, -strong emphasis ---------- */
+  --color-success-strong: light-dark(#16a34a, #4ade80);
+  --color-success-bg: light-dark(#e8f6ec, #10261a);
+  --color-success-text: light-dark(#166534, #86efac);
+
+  --color-warn-strong: light-dark(#d97706, #fbbf24);
+  --color-warn-bg: light-dark(#fdf3e1, #2b2110);
+  --color-warn-text: light-dark(#8a3c0b, #fcd34d);
+
+  --color-danger-strong: light-dark(#dc2626, #f87171);
+  --color-danger-bg: light-dark(#fdecec, #2e1515);
+  --color-danger-text: light-dark(#a51d16, #fca5a5);
+
+  --color-info-strong: light-dark(#2563eb, #7aa2ff);
+  --color-info-bg: light-dark(#e8effd, #142038);
+  --color-info-text: light-dark(#1d4ed8, #a5c0ff);
+
+  /* ---------- Ratings: the four answers in Study ---------- */
+  --color-rate-again-bg: var(--color-danger-bg);
+  --color-rate-again-text: var(--color-danger-text);
+  --color-rate-again-strong: var(--color-danger-strong);
+  --color-rate-hard-bg: var(--color-warn-bg);
+  --color-rate-hard-text: var(--color-warn-text);
+  --color-rate-hard-strong: var(--color-warn-strong);
+  --color-rate-good-bg: var(--color-success-bg);
+  --color-rate-good-text: var(--color-success-text);
+  --color-rate-good-strong: var(--color-success-strong);
+  --color-rate-easy-bg: var(--color-info-bg);
+  --color-rate-easy-text: var(--color-info-text);
+  --color-rate-easy-strong: var(--color-info-strong);
+
+  /* ---------- Deck palette: one colour per deck ----------
+   * -bg tile ground, -text readable on -bg, -strong for icons, bars and dots. */
+  --color-deck-tomato-bg: light-dark(#ffe5df, #3a1a16);
+  --color-deck-tomato-text: light-dark(#a51d16, #ff9a8a);
+  --color-deck-tomato-strong: light-dark(#f0503a, #f0503a);
+
+  --color-deck-tangerine-bg: light-dark(#ffe9d9, #3a2416);
+  --color-deck-tangerine-text: light-dark(#983c08, #ffab7a);
+  --color-deck-tangerine-strong: light-dark(#f2662e, #f2662e);
+
+  --color-deck-sunflower-bg: light-dark(#fff4c7, #352b10);
+  --color-deck-sunflower-text: light-dark(#7a5200, #ffd556);
+  --color-deck-sunflower-strong: light-dark(#f5b700, #f5b700);
+
+  --color-deck-lime-bg: light-dark(#ecf7d1, #1f2a12);
+  --color-deck-lime-text: light-dark(#406510, #b9e86a);
+  --color-deck-lime-strong: light-dark(#84cc16, #84cc16);
+
+  --color-deck-mint-bg: light-dark(#d8f5ea, #0f2b22);
+  --color-deck-mint-text: light-dark(#0a6a4e, #64e3b8);
+  --color-deck-mint-strong: light-dark(#10b981, #10b981);
+
+  --color-deck-sky-bg: light-dark(#dfeeff, #13253b);
+  --color-deck-sky-text: light-dark(#1a5ea8, #86c4ff);
+  --color-deck-sky-strong: light-dark(#3b9eff, #3b9eff);
+
+  --color-deck-grape-bg: light-dark(#efe7ff, #271d3f);
+  --color-deck-grape-text: light-dark(#6236bd, #bba2ff);
+  --color-deck-grape-strong: light-dark(#8b5cf6, #8b5cf6);
+
+  --color-deck-rose-bg: light-dark(#ffe4ef, #3a1628);
+  --color-deck-rose-text: light-dark(#a51f55, #ff94c6);
+  --color-deck-rose-strong: light-dark(#ec4899, #ec4899);
+
+  /* ---------- Illustration palette: the cozy deck covers ----------
+   * Only the cover illustrations (components/covers) use these. They are
+   * decorative (aria-hidden), slightly dimmed in dark mode to avoid glare.
+   * UI icons stay Lucide and use the text roles. */
+  --color-illo-ink: light-dark(#4a3b33, #3a2e28); /* soft warm outline */
+  --color-illo-cream: light-dark(#fff6e5, #efe2cb);
+  --color-illo-butter: light-dark(#ffd66b, #f0c65d);
+  --color-illo-peach: light-dark(#ffb38a, #eea57e);
+  --color-illo-terracotta: light-dark(#e8714a, #d8673f);
+  --color-illo-blush: light-dark(#ff9fb2, #ec91a4);
+  --color-illo-sage: light-dark(#9cc89a, #8dba8b);
+  --color-illo-teal: light-dark(#3cc7b4, #35b8a6);
+  --color-illo-sky: light-dark(#8ec5ff, #80b7f0);
+  --color-illo-lilac: light-dark(#b9a3f5, #aa95e6);
+  --color-illo-cocoa: light-dark(#a7745a, #9a6a52);
+  --color-illo-highlight: light-dark(#ffffff, #f7f0e6);
+  --color-illo-shade: light-dark(rgb(74 59 51 / 0.16), rgb(0 0 0 / 0.28)); /* overlay for depth on any fill */
+  --color-illo-shadow: light-dark(rgb(74 59 51 / 0.14), rgb(0 0 0 / 0.35));
+
+  /* ---------- Shadows: floating things only, two strengths ---------- */
+  --shadow: 0 1px 2px light-dark(rgb(28 26 23 / 0.06), rgb(0 0 0 / 0.4)),
+    0 8px 24px -6px light-dark(rgb(28 26 23 / 0.12), rgb(0 0 0 / 0.5));
+  --shadow-strong: 0 2px 6px light-dark(rgb(28 26 23 / 0.08), rgb(0 0 0 / 0.45)),
+    0 24px 56px -12px light-dark(rgb(28 26 23 / 0.22), rgb(0 0 0 / 0.65));
+
+  /* ---------- Type ---------- */
+  --font-sans: 'Plus Jakarta Sans Variable', 'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif;
+  --font-display: 'Bricolage Grotesque Variable', 'Bricolage Grotesque', var(--font-sans);
+  /* IPA needs glyphs most UI fonts lack (ə ʃ ˈ ʊ) */
+  --font-phonetic: 'Segoe UI', 'Noto Sans', 'DejaVu Sans', 'Lucida Sans Unicode', sans-serif;
+  --font-mono: 'Cascadia Mono', 'JetBrains Mono', ui-monospace, 'SF Mono', monospace;
+
+  --text-caption: 12px; /* counters, kbd hints, timestamps */
+  --leading-caption: 16px;
+  --text-small: 13px; /* secondary labels, table meta */
+  --leading-small: 18px;
+  --text-body: 15px; /* default */
+  --leading-body: 22px;
+  --text-lead: 17px; /* the meaning on the back of a card */
+  --leading-lead: 24px;
+  --text-title: 20px; /* section and dialog titles */
+  --leading-title: 28px;
+  --text-heading: 26px; /* page titles */
+  --leading-heading: 32px;
+  --text-hero: 34px; /* big numbers: streak, counts */
+  --leading-hero: 40px;
+  --text-word: 48px; /* the English word on a study card */
+  --leading-word: 56px;
+
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+
+  /* ---------- Space: 4px base, only the steps we use ---------- */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  /* ---------- Radius: generous, it is a playful app ---------- */
+  --radius-sm: 8px; /* chips, small buttons, kbd */
+  --radius-md: 12px; /* buttons, inputs, list rows */
+  --radius-lg: 16px; /* deck tiles, panels */
+  --radius-xl: 24px; /* study card, dialogs */
+  --radius-full: 9999px; /* pills, avatars, progress */
+
+  /* ---------- Layout ---------- */
+  --layout-sidebar: 240px;
+  --layout-content: 1040px;
+  --layout-study-card: 680px;
+  --layout-dialog: 520px;
+  --layout-dialog-wide: 680px;
+  --layout-control-height: 40px; /* buttons and inputs */
+  --layout-control-height-lg: 48px; /* rating buttons, Study now */
+
+  /* ---------- Motion: opening is slower than closing ---------- */
+  --duration-quick: 150ms; /* hover, press, closing */
+  --duration-fast: 250ms; /* opening menus and dialogs, toasts */
+  --duration-medium: 350ms; /* card flip, celebration */
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --ease-pop: cubic-bezier(0.34, 1.56, 0.64, 1); /* celebration only */
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-quick: 0ms;
+    --duration-fast: 0ms;
+    --duration-medium: 0ms;
+  }
+}

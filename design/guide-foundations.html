@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Lexi · Foundations</title>
+    <script>
+      const theme = new URLSearchParams(location.search).get('theme')
+      if (theme) document.documentElement.dataset.theme = theme
+    </script>
+    <link rel="stylesheet" href="guide.css" />
+  </head>
+  <body>
+    <svg width="0" height="0" style="position: absolute">
+      <!-- icons come from the Lucide sprite, the app's only icon set -->
+    </svg>
+    <main class="board">
+      <header class="board-header">
+        <div>
+          <p class="board-kicker">Design system · guide 1 of n · proposal for approval</p>
+          <h1 class="board-title">
+            <span class="logo"><span class="logo-mark"><span></span><span></span></span>Lexi</span>
+            · Foundations
+          </h1>
+        </div>
+        <p class="board-note">
+          Name, colours and fonts are proposals (assumed in DESIGN.md) until approved. Every value
+          here is read live from <code>tokens.css</code>, so this page can't drift from the app.
+        </p>
+      </header>
+
+      <!-- ================= Colour ================= -->
+      <section class="section">
+        <h2 class="section-title">Colour</h2>
+        <p class="legend">
+          Roles, not values. Each swatch shows light (left) and dark (right). Warm paper neutrals keep
+          it calm; colour comes from the decks and the ratings, so the app is playful without neon or
+          gradients. Ink is the one primary action, turquoise green is the brand, and orange is kept for
+          the streak flame.
+        </p>
+
+        <h3 class="subhead">Neutrals and text</h3>
+        <div class="swatch-grid" data-swatches>
+          <div class="swatch" style="--c: var(--color-bg)" data-role="bg" data-job="App background"></div>
+          <div class="swatch" style="--c: var(--color-surface)" data-role="surface" data-job="Cards, panels"></div>
+          <div class="swatch" style="--c: var(--color-fill-1)" data-role="fill-1" data-job="Inputs, inset areas"></div>
+          <div class="swatch" style="--c: var(--color-fill-2)" data-role="fill-2" data-job="Tracks, pressed fills"></div>
+          <div class="swatch" style="--c: var(--color-border)" data-role="border" data-job="One weight of line"></div>
+          <div class="swatch" style="--c: var(--color-border-hover)" data-role="border-hover" data-job="Hover of bordered pieces"></div>
+          <div class="swatch" style="--c: var(--color-divider)" data-role="divider" data-job="Between rows"></div>
+          <div class="swatch" style="--c: var(--color-fg)" data-role="fg" data-job="Main text"></div>
+          <div class="swatch" style="--c: var(--color-fg-muted)" data-role="fg-muted" data-job="Secondary text"></div>
+          <div class="swatch" style="--c: var(--color-fg-placeholder)" data-role="fg-placeholder" data-job="Placeholders"></div>
+          <div class="swatch" style="--c: var(--color-fg-disabled)" data-role="fg-disabled" data-job="Unavailable"></div>
+          <div class="swatch" style="--c: var(--color-overlay)" data-role="overlay" data-job="Behind dialogs"></div>
+        </div>
+
+        <h3 class="subhead">Action, accent and focus</h3>
+        <div class="swatch-grid" data-swatches>
+          <div class="swatch" style="--c: var(--color-primary)" data-role="primary" data-job="The one primary action"></div>
+          <div class="swatch" style="--c: var(--color-primary-hover)" data-role="primary-hover" data-job="Primary on hover"></div>
+          <div class="swatch" style="--c: var(--color-primary-pressed)" data-role="primary-pressed" data-job="Primary pressed"></div>
+          <div class="swatch" style="--c: var(--color-accent)" data-role="accent" data-job="Logo, progress, highlights"></div>
+          <div class="swatch" style="--c: var(--color-accent-bg)" data-role="accent-bg" data-job="Accent tinted area"></div>
+          <div class="swatch" style="--c: var(--color-accent-text)" data-role="accent-text" data-job="Small accent text"></div>
+          <div class="swatch" style="--c: var(--color-streak)" data-role="streak" data-job="Streak flame only"></div>
+          <div class="swatch" style="--c: var(--color-streak-bg)" data-role="streak-bg" data-job="Streak chip ground"></div>
+          <div class="swatch" style="--c: var(--color-streak-text)" data-role="streak-text" data-job="Streak chip text"></div>
+          <div class="swatch" style="--c: var(--color-focus)" data-role="focus" data-job="Keyboard focus ring"></div>
+        </div>
+
+        <h3 class="subhead">Status</h3>
+        <div class="chip-row">
+          <span class="status status-success"><span class="dot"></span>Saved. 12 cards added</span>
+          <span class="status status-warn"><span class="dot"></span>Dictionary is slow today</span>
+          <span class="status status-danger"><span class="dot"></span>Couldn't save the card</span>
+          <span class="status status-info"><span class="dot"></span>New: import from Anki CSV</span>
+        </div>
+
+        <h3 class="subhead">Ratings (Study)</h3>
+        <p class="legend">
+          The four answers reuse the status roles, so red always means "forgot". The interval sits under
+          each label; the key hint matches the keyboard.
+        </p>
+        <div class="rate-row">
+          <button class="rate rate-again"><b>Again</b><small>&lt;1 min · <span class="kbd">1</span></small></button>
+          <button class="rate rate-hard"><b>Hard</b><small>6 min · <span class="kbd">2</span></small></button>
+          <button class="rate rate-good"><b>Good</b><small>1 day · <span class="kbd">3</span></small></button>
+          <button class="rate rate-easy"><b>Easy</b><small>4 days · <span class="kbd">4</span></small></button>
+        </div>
+
+        <h3 class="subhead">Deck palette</h3>
+        <p class="legend">
+          One colour per deck, picked when the deck is created (like Arc's colour per space). Tile ground,
+          readable text and a strong fill for the badge and progress.
+        </p>
+        <div class="deck-grid">
+          <div class="deck-swatch" style="--deck-bg: var(--color-deck-tomato-bg); --deck-text: var(--color-deck-tomato-text); --deck-strong: var(--color-deck-tomato-strong)"><span class="badge">Aa</span><span><b>Phrasal verbs</b><small>tomato</small></span></div>
+          <div class="deck-swatch" style="--deck-bg: var(--color-deck-tangerine-bg); --deck-text: var(--color-deck-tangerine-text); --deck-strong: var(--color-deck-tangerine-strong)"><span class="badge">Aa</span><span><b>Job interview</b><small>tangerine</small></span></div>
+          <div class="deck-swatch" style="--deck-bg: var(--color-deck-sunflower-bg); --deck-text: var(--color-deck-sunflower-text); --deck-strong: var(--color-deck-sunflower-strong)"><span class="badge">Aa</span><span><b>Idioms</b><small>sunflower</small></span></div>
+          <div class="deck-swatch" style="--deck-bg: var(--color-deck-lime-bg); --deck-text: var(--color-deck-lime-text); --deck-strong: var(--color-deck-lime-strong)"><span class="badge">Aa</span><span><b>Travel</b><small>lime</small></span></div>
+          <div class="deck-swatch" style="--deck-bg: var(--color-deck-mint-bg); --deck-text: var(--color-deck-mint-text); --deck-strong: var(--color-deck-mint-strong)"><span class="badge">Aa</span><span><b>Tech vocabulary</b><small>mint</small></span></div>
+          <div class="deck-swatch" style="--deck-bg: var(--color-deck-sky-bg); --deck-text: var(--color-deck-sky-text); --deck-strong: var(--color-deck-sky-strong)"><span class="badge">Aa</span><span><b>False friends</b><small>sky</small></span></div>
+          <div class="deck-swatch" style="--deck-bg: var(--color-deck-grape-bg); --deck-text: var(--color-deck-grape-text); --deck-strong: var(--color-deck-grape-strong)"><span class="badge">Aa</span><span><b>Business email</b><small>grape</small></span></div>
+          <div class="deck-swatch" style="--deck-bg: var(--color-deck-rose-bg); --deck-text: var(--color-deck-rose-text); --deck-strong: var(--color-deck-rose-strong)"><span class="badge">Aa</span><span><b>Slang</b><small>rose</small></span></div>
+        </div>
+      </section>
+
+      <!-- ================= Type ================= -->
+      <section class="section">
+        <h2 class="section-title">Type</h2>
+        <p class="legend">
+          Plus Jakarta Sans for the interface: modern and crisp. Bricolage Grotesque for the word on a card
+          and big numbers: the playful voice. Both ship inside the app (no internet needed). IPA uses a
+          system font with the phonetic glyphs.
+        </p>
+        <div class="panel">
+          <div class="type-row"><div class="type-meta"><b>word</b><span>48/56 · Bricolage 700</span></div><div style="font-family: var(--font-display); font-size: var(--text-word); line-height: var(--leading-word); font-weight: var(--weight-bold); letter-spacing: -0.02em">serendipity</div></div>
+          <div class="type-row"><div class="type-meta"><b>phonetic</b><span>17/24 · system IPA</span></div><div class="phonetic" style="font-size: var(--text-lead); line-height: var(--leading-lead)">/ˌsɛr.ənˈdɪp.ɪ.ti/ · /ˈθʌn.dər.stɔːm/ · /ʃʊd əv/</div></div>
+          <div class="type-row"><div class="type-meta"><b>hero</b><span>34/40 · Bricolage 700</span></div><div style="font-family: var(--font-display); font-size: var(--text-hero); line-height: var(--leading-hero); font-weight: var(--weight-bold)">12 day streak</div></div>
+          <div class="type-row"><div class="type-meta"><b>heading</b><span>26/32 · Jakarta 700</span></div><div style="font-size: var(--text-heading); line-height: var(--leading-heading); font-weight: var(--weight-bold); letter-spacing: -0.01em">Good evening, Vinicius</div></div>
+          <div class="type-row"><div class="type-meta"><b>title</b><span>20/28 · Jakarta 600</span></div><div style="font-size: var(--text-title); line-height: var(--leading-title); font-weight: var(--weight-semibold)">Phrasal verbs for meetings and stand-ups</div></div>
+          <div class="type-row"><div class="type-meta"><b>lead</b><span>17/24 · Jakarta 500</span></div><div style="font-size: var(--text-lead); line-height: var(--leading-lead); font-weight: var(--weight-medium)">Uma coincidência feliz; descobrir algo bom sem procurar.</div></div>
+          <div class="type-row"><div class="type-meta"><b>body</b><span>15/22 · Jakarta 400</span></div><div>"Finding that bug while fixing another one was pure serendipity." Example sentences sit under the meaning, in body size.</div></div>
+          <div class="type-row"><div class="type-meta"><b>small</b><span>13/18 · Jakarta 500</span></div><div style="font-size: var(--text-small); line-height: var(--leading-small); font-weight: var(--weight-medium); color: var(--color-fg-muted)">Last reviewed 3 days ago · next in 1 week</div></div>
+          <div class="type-row"><div class="type-meta"><b>caption</b><span>12/16 · Jakarta 500 · mono for keys</span></div><div style="font-size: var(--text-caption); line-height: var(--leading-caption); color: var(--color-fg-muted)">Press <span class="kbd">Space</span> to flip, <span class="kbd">1</span>–<span class="kbd">4</span> to answer, <span class="kbd">P</span> to listen</div></div>
+        </div>
+      </section>
+
+      <!-- ================= Space / Radius / Shadow ================= -->
+      <section class="section">
+        <h2 class="section-title">Space, radius and shadow</h2>
+        <p class="legend">
+          4px base, only the steps we use. Generous radii keep it friendly. Shadows only on things that
+          float (menus, toasts, dialogs), in two strengths; everything else uses a border.
+        </p>
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-6)">
+          <div class="panel">
+            <div class="space-row"><code>--space-1</code><span>4</span><span class="space-bar" style="width: 4px"></span></div>
+            <div class="space-row"><code>--space-2</code><span>8</span><span class="space-bar" style="width: 8px"></span></div>
+            <div class="space-row"><code>--space-3</code><span>12</span><span class="space-bar" style="width: 12px"></span></div>
+            <div class="space-row"><code>--space-4</code><span>16</span><span class="space-bar" style="width: 16px"></span></div>
+            <div class="space-row"><code>--space-5</code><span>20</span><span class="space-bar" style="width: 20px"></span></div>
+            <div class="space-row"><code>--space-6</code><span>24</span><span class="space-bar" style="width: 24px"></span></div>
+            <div class="space-row"><code>--space-8</code><span>32</span><span class="space-bar" style="width: 32px"></span></div>
+            <div class="space-row"><code>--space-10</code><span>40</span><span class="space-bar" style="width: 40px"></span></div>
+            <div class="space-row"><code>--space-12</code><span>48</span><span class="space-bar" style="width: 48px"></span></div>
+            <div class="space-row"><code>--space-16</code><span>64</span><span class="space-bar" style="width: 64px"></span></div>
+          </div>
+          <div style="display: grid; gap: var(--space-6)">
+            <div class="radius-grid">
+              <div class="radius-box" style="border-radius: var(--radius-sm)">sm · 8<br />chips, kbd</div>
+              <div class="radius-box" style="border-radius: var(--radius-md)">md · 12<br />buttons, inputs</div>
+              <div class="radius-box" style="border-radius: var(--radius-lg)">lg · 16<br />tiles, panels</div>
+              <div class="radius-box" style="border-radius: var(--radius-xl)">xl · 24<br />study card, dialogs</div>
+            </div>
+            <div class="shadow-grid">
+              <div class="shadow-card" style="box-shadow: var(--shadow)"><b>shadow</b>Menus, popovers, toasts</div>
+              <div class="shadow-card" style="box-shadow: var(--shadow-strong)"><b>shadow-strong</b>Dialogs</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= Layout & motion ================= -->
+      <section class="section">
+        <h2 class="section-title">Layout and motion</h2>
+        <p class="legend">
+          Window 1280×800 by default, never smaller than 960×640. Sidebar 240, content up to 1040, the study
+          card 680 wide. Opening is slower than closing; reduced motion turns movement off.
+        </p>
+        <div style="display: grid; grid-template-columns: 1.1fr 1fr; gap: var(--space-6); align-items: start">
+          <div class="layout-sketch">
+            <div class="side">sidebar 240<br /><br />Today<br />Decks<br />Stats<br />Settings</div>
+            <div class="main"><div class="content"><div class="card">study card 680</div></div></div>
+          </div>
+          <table class="table">
+            <tr><th>Token</th><th>Value</th><th>Used for</th></tr>
+            <tr><td><code>--duration-quick</code></td><td>150ms</td><td>Hover, press, closing</td></tr>
+            <tr><td><code>--duration-fast</code></td><td>250ms</td><td>Opening menus, dialogs, toasts</td></tr>
+            <tr><td><code>--duration-medium</code></td><td>350ms</td><td>Card flip, celebration</td></tr>
+            <tr><td><code>--ease-standard</code></td><td class="mono">0.2, 0, 0, 1</td><td>Almost everything</td></tr>
+            <tr><td><code>--ease-pop</code></td><td class="mono">0.34, 1.56, 0.64, 1</td><td>Celebration only</td></tr>
+          </table>
+        </div>
+      </section>
+
+      <!-- ================= How we write ================= -->
+      <section class="section">
+        <h2 class="section-title">How we write</h2>
+        <p class="legend">
+          Fun and gamified, never childish. English and Portuguese (Brazil) side by side; every string has
+          both. Sentence case, verbs on buttons, numbers first, at most one exclamation and one emoji per
+          message.
+        </p>
+        <div class="write-grid">
+          <div class="write-card">
+            <h4>Celebrate, never scold</h4>
+            <p class="say"><svg class="icon"><use href="../desktop/node_modules/lucide-static/sprite.svg#check" /></svg><span>"Nice! 12 cards done. That's a 5 day streak 🔥" · "Mandou bem! 12 cards feitos. Sequência de 5 dias 🔥"</span></p>
+            <p class="say"><svg class="icon"><use href="../desktop/node_modules/lucide-static/sprite.svg#check" /></svg><span>"Streak reset. Today is day 1, let's go" · "Sequência zerada. Hoje é o dia 1, bora"</span></p>
+            <p class="dont"><svg class="icon"><use href="../desktop/node_modules/lucide-static/sprite.svg#x" /></svg><span>"You lost your streak!!! 😭😭" · guilt, double punctuation, emoji pile</span></p>
+          </div>
+          <div class="write-card">
+            <h4>Say what failed and what to do</h4>
+            <p class="say"><svg class="icon"><use href="../desktop/node_modules/lucide-static/sprite.svg#check" /></svg><span>"Couldn't reach the dictionary. Check your connection and try again." · "Não deu pra acessar o dicionário. Confira a internet e tente de novo."</span></p>
+            <p class="dont"><svg class="icon"><use href="../desktop/node_modules/lucide-static/sprite.svg#x" /></svg><span>"Lookup paused" · reads like someone chose it</span></p>
+          </div>
+          <div class="write-card">
+            <h4>Verbs on buttons, numbers first</h4>
+            <p class="say"><svg class="icon"><use href="../desktop/node_modules/lucide-static/sprite.svg#check" /></svg><span>"Study now" · "Add card" · "Look up" / "Estudar agora" · "Adicionar card" · "Buscar"</span></p>
+            <p class="say"><svg class="icon"><use href="../desktop/node_modules/lucide-static/sprite.svg#check" /></svg><span>"18 due · 5 new" · "18 pra revisar · 5 novos"</span></p>
+            <p class="dont"><svg class="icon"><use href="../desktop/node_modules/lucide-static/sprite.svg#x" /></svg><span>"Submit", "OK", "Click here"</span></p>
+          </div>
+          <div class="write-card">
+            <h4>Teach the keyboard quietly</h4>
+            <p class="say"><svg class="icon"><use href="../desktop/node_modules/lucide-static/sprite.svg#check" /></svg><span>Key hints sit next to the action they trigger: <span class="kbd">Space</span> flip, <span class="kbd">1</span>–<span class="kbd">4</span> answer, <span class="kbd">N</span> new card</span></p>
+            <p class="dont"><svg class="icon"><use href="../desktop/node_modules/lucide-static/sprite.svg#x" /></svg><span>A shortcuts cheat sheet modal on first launch</span></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= Interaction rules ================= -->
+      <section class="section">
+        <h2 class="section-title">Interaction rules</h2>
+        <p class="legend">
+          Defined once; every component follows them. Bordered pieces only darken the border on hover.
+          Borderless pieces use translucent tints, and hover is always subtler than selected. Selecting never
+          changes the font weight. The focus ring only shows from the keyboard. Loading keeps the exact size.
+          One primary action per screen.
+        </p>
+        <table class="table matrix">
+          <tr><th>Piece</th><th>Normal</th><th>Hover</th><th>Pressed</th><th>Focus (keyboard)</th><th>Disabled</th><th>Loading</th><th>Selected</th></tr>
+          <tr>
+            <td><b>Primary</b><br /><span class="na">ink ladder</span></td>
+            <td><button class="btn btn-primary"><span>Study now</span></button></td>
+            <td><button class="btn btn-primary is-hover"><span>Study now</span></button></td>
+            <td><button class="btn btn-primary is-pressed"><span>Study now</span></button></td>
+            <td><button class="btn btn-primary is-focus"><span>Study now</span></button></td>
+            <td><button class="btn btn-primary is-disabled"><span>Study now</span></button></td>
+            <td><button class="btn btn-primary is-loading"><span>Study now</span></button></td>
+            <td><span class="na">n/a: an action, not a choice</span></td>
+          </tr>
+          <tr>
+            <td><b>Bordered</b><br /><span class="na">secondary button</span></td>
+            <td><button class="btn btn-secondary"><span>Add card</span></button></td>
+            <td><button class="btn btn-secondary is-hover"><span>Add card</span></button></td>
+            <td><button class="btn btn-secondary is-pressed"><span>Add card</span></button></td>
+            <td><button class="btn btn-secondary is-focus"><span>Add card</span></button></td>
+            <td><button class="btn btn-secondary is-disabled"><span>Add card</span></button></td>
+            <td><button class="btn btn-secondary is-loading"><span>Add card</span></button></td>
+            <td><button class="btn btn-secondary is-selected"><span>Dark</span></button></td>
+          </tr>
+          <tr>
+            <td><b>Bordered</b><br /><span class="na">text field</span></td>
+            <td><input class="input" placeholder="English word" /></td>
+            <td><input class="input is-hover" placeholder="English word" /></td>
+            <td><span class="na">same as focus</span></td>
+            <td><input class="input is-focus" value="thunderstorm" /></td>
+            <td><input class="input is-disabled" value="thunderstorm" /></td>
+            <td><span class="na">n/a: fields don't load</span></td>
+            <td><input class="input is-error" value="" placeholder="Required" /><br /><span class="na" style="color: var(--color-danger-text)">error</span></td>
+          </tr>
+          <tr>
+            <td><b>Borderless</b><br /><span class="na">ghost button</span></td>
+            <td><button class="btn btn-ghost"><svg class="icon"><use href="../desktop/node_modules/lucide-static/sprite.svg#volume-2" /></svg><span>Listen</span></button></td>
+            <td><button class="btn btn-ghost is-hover"><svg class="icon"><use href="../desktop/node_modules/lucide-static/sprite.svg#volume-2" /></svg><span>Listen</span></button></td>
+            <td><button class="btn btn-ghost is-pressed"><svg class="icon"><use href="../desktop/node_modules/lucide-static/sprite.svg#volume-2" /></svg><span>Listen</span></button></td>
+            <td><button class="btn btn-ghost is-focus"><svg class="icon"><use href="../desktop/node_modules/lucide-static/sprite.svg#volume-2" /></svg><span>Listen</span></button></td>
+            <td><button class="btn btn-ghost is-disabled"><svg class="icon"><use href="../desktop/node_modules/lucide-static/sprite.svg#volume-2" /></svg><span>Listen</span></button></td>
+            <td><button class="btn btn-ghost is-loading"><svg class="icon"><use href="../desktop/node_modules/lucide-static/sprite.svg#volume-2" /></svg><span>Listen</span></button></td>
+            <td><button class="btn btn-ghost is-selected"><svg class="icon"><use href="../desktop/node_modules/lucide-static/sprite.svg#volume-2" /></svg><span>Listen</span></button></td>
+          </tr>
+          <tr>
+            <td><b>Borderless</b><br /><span class="na">nav item</span></td>
+            <td><button class="nav-item"><svg class="icon"><use href="../desktop/node_modules/lucide-static/sprite.svg#layers" /></svg>Decks</button></td>
+            <td><button class="nav-item is-hover"><svg class="icon"><use href="../desktop/node_modules/lucide-static/sprite.svg#layers" /></svg>Decks</button></td>
+            <td><button class="nav-item is-pressed"><svg class="icon"><use href="../desktop/node_modules/lucide-static/sprite.svg#layers" /></svg>Decks</button></td>
+            <td><button class="nav-item is-focus"><svg class="icon"><use href="../desktop/node_modules/lucide-static/sprite.svg#layers" /></svg>Decks</button></td>
+            <td><button class="nav-item is-disabled"><svg class="icon"><use href="../desktop/node_modules/lucide-static/sprite.svg#layers" /></svg>Decks</button></td>
+            <td><span class="na">n/a: navigation is instant</span></td>
+            <td><button class="nav-item is-selected"><svg class="icon"><use href="../desktop/node_modules/lucide-static/sprite.svg#layers" /></svg>Decks</button></td>
+          </tr>
+        </table>
+      </section>
+    </main>
+
+    <script>
+      // Fill each swatch with its role, job and the live light/dark values from tokens.css.
+      const toHex = (rgb) => {
+        const m = rgb.match(/\d+(\.\d+)?/g)
+        if (!m) return rgb
+        const [r, g, b, a] = m.map(Number)
+        const hex = '#' + [r, g, b].map((v) => Math.round(v).toString(16).padStart(2, '0')).join('')
+        return a !== undefined && a < 1 ? `${hex} ${Math.round(a * 100)}%` : hex
+      }
+      document.querySelectorAll('[data-swatches] .swatch').forEach((el) => {
+        el.innerHTML = `<div class="swatch-chip"><span class="l"></span><span class="d"></span></div>
+          <div class="swatch-meta"><span class="swatch-name">--color-${el.dataset.role}</span>
+          <span class="swatch-job">${el.dataset.job}</span><span class="swatch-values"></span></div>`
+        const light = getComputedStyle(el.querySelector('.l')).backgroundColor
+        const dark = getComputedStyle(el.querySelector('.d')).backgroundColor
+        el.querySelector('.swatch-values').textContent = `${toHex(light)} / ${toHex(dark)}`
+      })
+    </script>
+  </body>
+</html>
